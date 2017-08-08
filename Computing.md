@@ -35,3 +35,10 @@ To limit clutter on this page, we've assembled a list of software currently inst
 - [Lab Software](https://github.com/RobertsLab/resources/wiki/Lab-Software)
 
 If you need/want any particular software installed that isn't on the list, please submit a [GitHub Issue](https://github.com/RobertsLab/resources/issues). Please consider that we prefer to use free, open-source software.
+
+### Reproducibility
+Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
+
+The easiest and most robust means that we've found to aid in this goal is through the use of a [Jupyter Notebook](http://jupyter.org/). A Jupyter Notebook serves as a substitute for your Terminal (i.e. the place where you normally run your commands) and documents all commands that you run in a given session.
+
+- [Review our guide for using Jupyter Notebooks]()
