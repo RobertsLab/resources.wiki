@@ -17,7 +17,9 @@ You will need accounts with the following services in order to minimally functio
 
 ### Local (i.e. in lab) Computers
 Here is a link to a list of computers we have in the lab that are available for use (Google Sheet): [Roberts Lab Computers](https://docs.google.com/spreadsheets/d/1mtIITcjqZVEQtynYZFdOdx51uXTiXP7Jvvzv_SnWCDY/edit?usp=sharing)
-- The Apple Xserve computers are suitable for most tasks.
+- The Xserve computers are suitable for most tasks.
+- Two Xserve computers run on Mac OS(X).
+- Two Xserve computers run on Ubuntu (Linux).
 - The Dell T5500 is dedicated for Windows-only programs.
 
 ### Remote Computers
@@ -29,3 +31,7 @@ Due to the initial steep learning curve, we have a dedicated wiki to document ho
 - [Mox Wiki](https://github.com/RobertsLab/hyak_mox/wiki)
 
 ### Software
+To limit clutter on this page, we've assembled a list of software currently installed on each lab computer (including our Mox node):
+- [Lab Software](https://github.com/RobertsLab/resources/wiki/Lab-Software)
+
+If you need/want any particular software installed that isn't on the list, please submit a [GitHub Issue](https://github.com/RobertsLab/resources/issues). Please consider that we prefer to use free, open-source software.
