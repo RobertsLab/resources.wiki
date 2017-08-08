@@ -2,7 +2,12 @@
 
 The core list is below, but we are always open to trying out new tools (e.g. Slack, Gitter). If you're interested in something new, feel free to start it up, share it with the rest of the lab, and we'll kick the tires!
 
+### Expectations
 An overarching philosophy on lab communication is inclusivity and leveraging the common wisdom. Further, the intent is that prior conversations and issues (hopefully resolved) can be found by others (and future you). To that end, email is often considered a last resort. A side benefit is this should reduce email anxiety and overload. 
+
+Periodically, you may notice communications that take place outside of the standard workday time frame (Monday - Friday, 8AM - 5PM). 
+
+<em>There is no expectation of response/communication outside of the standard workday time frame.</em>
 
 ---
 
