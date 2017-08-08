@@ -27,3 +27,5 @@ We have a node (a fancy name for a computer) in the University of Washington sup
 
 Due to the initial steep learning curve, we have a dedicated wiki to document how to use our Mox node:
 - [Mox Wiki](https://github.com/RobertsLab/hyak_mox/wiki)
+
+### Software
