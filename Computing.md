@@ -14,8 +14,9 @@ You will need accounts with the following services in order to minimally functio
 - [Google](google.com): Needed for participation in the [Roberts Lab Google+ Community](https://plus.google.com/u/0/communities/113620706114893538778)
 
 ## Computers
-
+You're free to use your own computer for any computing task that you wish. However, some of the computing work that you will perform will require lengthy run times. As such, we have computers available for you to use. Plus, Roberts Lab computers have better processors and much more RAM, which will allow you to keep your computer free for doing fun stuff, like reading Facebook (or scientific papers).
 ### Local (i.e. in lab) Computers
+
 Here is a link to a list of computers we have in the lab that are available for use (Google Sheet): [Roberts Lab Computers](https://docs.google.com/spreadsheets/d/1mtIITcjqZVEQtynYZFdOdx51uXTiXP7Jvvzv_SnWCDY/edit?usp=sharing)
 - The Xserve computers are suitable for most tasks.
 - Two Xserve computers run on Mac OS(X).
@@ -35,6 +36,8 @@ To limit clutter on this page, we've assembled a list of software currently inst
 - [Lab Software](https://github.com/RobertsLab/resources/wiki/Lab-Software)
 
 If you need/want any particular software installed that isn't on the list, please submit a [GitHub Issue](https://github.com/RobertsLab/resources/issues). Please consider that we prefer to use free, open-source software.
+
+##### Note: By default, a command line shell (i.e. Terminal program on Macs) comes with MacOS and Linux, so is not listed. Windows does not. Windows users wishing to have access to Bash on their computer should follow the installation instructions provided in the section entitled "Setup" from this [Software Carpentry page](https://uwescience.github.io/2017-03-27-uw/).
 
 ### Reproducibility
 Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
