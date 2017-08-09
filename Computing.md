@@ -37,7 +37,7 @@ To limit clutter on this page, we've assembled a list of software currently inst
 
 If you need/want any particular software installed that isn't on the list, please submit a [GitHub Issue](https://github.com/RobertsLab/resources/issues). Please consider that we prefer to use free, open-source software.
 
-##### Note: By default, a command line shell (i.e. Terminal program on Macs) comes with MacOS and Linux, so is not listed. Windows does not. Windows users wishing to have access to Bash on their computer should follow the installation instructions provided in the section entitled "Setup" from this [Software Carpentry page](https://uwescience.github.io/2017-03-27-uw/).
+##### Note: By default, a Bash command line shell (i.e. Terminal program on Macs) comes with MacOS and Linux, so is not listed. Windows does not. Windows users wishing to have access to Bash on their computer should follow the installation instructions provided in the section entitled "Setup" from this [Software Carpentry page](https://uwescience.github.io/2017-03-27-uw/).
 
 ### Reproducibility
 Reproducibility is of the utmost importance to your, and the Roberts Lab, success! This means that someone (ironically, usually yourself) should be able to look at your notebook and get the same results you did by executing the same commands with the same files you used.
