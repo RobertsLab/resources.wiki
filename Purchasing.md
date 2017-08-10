@@ -1,0 +1,71 @@
+# Roberts Lab Purchasing
+
+Here is the procedure for purchases.
+
+### 1. Submit initial request as [GitHub Issue](https://github.com/RobertsLab/resources/issues).
+  1. Please be sure to add the "Purchasing" label to the issue
+  2. Provide link(s) to desired product(s)
+      - University of Washington preferred vendors should always be given priority (i.e. don't default to buying from Amazon.com)
+  3. Purchasing approval will be confirmed by Steven and he will provide the appropriate budget number to use
+
+### 2. Fill and submit appropriate form(s).
+
+##### There are three basic means by which to submit a purchase. They are listed in order (top to bottom) of preferred usage:
+
+- [SAFS Purchasing Form](https://fish.uw.edu/wp-content/uploads/sites/4/2014/08/Purchasing_Form.pdf)
+
+  1. Fill out the following fields:
+      
+      - Budget
+      
+      - Date Desired
+      
+      - Ordered By
+      
+      - Phone
+      
+      - Email
+      
+      - Delivery Info (select Fishery Science, Room \#116)
+      
+      - Vendor Information
+      
+      - Required fields in table at bottom
+      
+   2. Have Steven sign the ```Authorization``` field.
+   
+   3. Email completed form to Jessica Roshan (or print and put in mailbox).
+
+- [eProcurement (Ariba)](https://ar.admin.washington.edu/AribaBuyer/uw/login.asp)
+
+	- Requires pre-authorization from Steven and the department to use. Instructions, training, and tutorials are available from [UW Procurement Services](http://finance.uw.edu/ps/).
+
+- [ProCard](http://finance.uw.edu/fm/ps/how-to-buy/procurement-card)
+
+	- ProCard is a credit card issued to specific users via the University of Washington.
+	
+	- Graduate students are not elligible for ProCard use.
+	
+	- Sam is the only current lab member who has a ProCard.
+	
+	- Obtaining a ProCard requires completing a [University of Washington training course](http://f2.washington.edu/fm/ps/upcoming-events).
+	
+	- ProCards cannot be used for travel or meal expenses.
+	
+### 3. Fill out [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
+
+- Spreadsheet is organized by date ordered.
+
+- Each row represents an order submitted to a single vendor; list all items, quantities, and catalogue numbers in a single cell for a given order.
+
+### 4. Close GitHub Issue from Step 1.
+### 5. Receiving Orders
+
+1. Compare contents of box(es) and compare to packing slips.
+2. Sign and date all packing slips.
+	
+	- If no packing slip is provided, email Jessica Roshan indicating the vendor and date the items were received.
+	
+3. Put packing slips in designated main office inbox (FSH 116).
+4. Indicate date order was received in [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
+4. Add lab storage location of item(s) to appropriate fields in [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing) <em>and</em> [Roberts Lab Inventory](https://github.com/RobertsLab/onboarding/wiki/Lab-Inventory) Google Sheets.
