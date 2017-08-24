@@ -64,7 +64,7 @@ Here is the procedure for purchases.
 1. Compare contents of box(es) and compare to packing slips.
 2. Sign and date all packing slips.
 	
-	- If no packing slip is provided, email Jessica Roshan indicating the vendor and date the items were received.
+	- If no packing slip is provided, email Lisa Smith indicating the vendor and date the items were received.
 	
 3. Put packing slips in designated main office inbox (FSH 116).
 4. Indicate date order was received in [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
