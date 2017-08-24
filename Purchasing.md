@@ -34,7 +34,7 @@ Here is the procedure for purchases.
       
    2. Have Steven sign the ```Authorization``` field.
    
-   3. Email completed form to Jessica Roshan (or print and put in mailbox).
+   3. Email completed form to Lisa Smith (or print and put in mailbox in FHS116).
 
 - [eProcurement (Ariba)](https://ar.admin.washington.edu/AribaBuyer/uw/login.asp)
 
