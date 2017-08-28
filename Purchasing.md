@@ -1,6 +1,6 @@
 # Roberts Lab Purchasing
 
-Here is the procedure for purchases.
+Here is the procedure for purchases. Generally, we are shifting to have SAFS admin staff handling purchasing as default (SAFS Purchasing Form). 
 
 ### 1. Submit initial request as [GitHub Issue](https://github.com/RobertsLab/resources/issues).
   1. Please be sure to add the "Purchasing" label to the issue
