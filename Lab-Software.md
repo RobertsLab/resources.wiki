@@ -186,7 +186,8 @@ XInteract (v5.0, part of the Trans-Proteomic Pipeline)
      path = /usr/tpp_install/tpp/bin/
 ---
 ### Computer: Mox (Hyak)
-#### OS: Red Hat Enterprise 7.2
+#### OS: Red Hat Enterprise 7.2 (login nodes)
+#### OS: CentOS Linux 7.2.1511
 
 
 
