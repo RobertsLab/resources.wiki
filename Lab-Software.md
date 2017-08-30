@@ -187,7 +187,7 @@ XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 ---
 ### Computer: Mox (Hyak)
 #### OS: Red Hat Enterprise 7.2 ([login nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#login-node))
-#### OS: CentOS Linux 7.2.1511 ([build](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#build-node) & [interactive nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#interactive-node))
+#### OS: CentOS Linux 7.2.1511 ([build](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#build-node),  [interactive nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#interactive-node), & [execute nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#execute-node))
 
 
 
