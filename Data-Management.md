@@ -18,6 +18,7 @@ Primary should be stored in several locations with canonical versions on Owl (se
 
 ## Daily Data on Owl
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
+_Owl (Synology DS1812+) uses 4TB HDDs (n = 8) & Extension unit (Synology DX513-2) uses 8TB HDDs (n =5)_
 
 
 
