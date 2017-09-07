@@ -1,7 +1,22 @@
-This page is intended to document all aspects of data management, from the day-to-day, formal NGS and proteomics plans, and general archiving options.
+This page is intended to document all aspects of data management, from the day-to-day, formal NGS and proteomics plans, and general archiving options. Inspiration for this has been provided by Tim Essington and Gordon Holtrieve who have developed similar documentation.
 
 
-# Daily Data on Owl
+
+Data must be 1) adequately described via metadata, 2) managed for data quality, 3) backed up in a secure manner, and 4) archived in an easily reproducible format.
+ 
+# Metadata     
+All research data must be accompanied with a thorough description of that data from the beginning of the work. Metadata describes information about a dataset, such that a dataset can be understood, reused, and integrated with other datasets. Information described in a metadata record includes where the data were collected, who is responsible for the dataset, why the dataset was created, and how the data are organized.   
+
+# Data Quality Standards.     
+Students must take care that protocols and methods are employed to ensure that data are properly collected, handled, processed, used, and maintained, and that this process is documented in the metadata.
+
+
+# Backup and Storage     
+Primary should be stored in several locations with canonical versions on Owl (see below). 
+
+
+
+## Daily Data on Owl
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
 
 
@@ -33,7 +48,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 ---
 
-# NGS Data Management Plan
+## NGS Data Management Plan
 
 **Raw Data**    
 1. As sequencing facility provdes data, files are downloaded to our local NAS (owl), in the correct species subdirectory within `nightingales`.  http://owl.fish.washington.edu/nightingales/
@@ -67,7 +82,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 ---
 
-# Proteomics Data Management Plan
+## Proteomics Data Management Plan
 
 **Raw Data**    
 1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/
@@ -76,3 +91,24 @@ As opposed to the NGS data, these data will be organized based on date.
 
 2) The [Spreadsheet](https://docs.google.com/) is updated.
 
+
+
+
+---
+
+# Data Archiving
+The goal for data archiving is to make your research easily understandable and reproducible in the future. It is therefore incumbent upon the researcher that, by the end of a project, care and effort is given to providing a highly organized and traceable accounting of the research that is archived in perpetuity.  At a minimum, this archive should include: raw and full processed data, complete metadata, all computer code, and any research products (manuscripts, published articles, figures, etc.).
+You will find that creating a usable data archiveis much easier to do as you go, rather than waiting until the end of your project!
+
+
+## Options include     
+- GitHub -> Zenodo.     
+- Figshare
+- UW ResearchWorks
+- Open Science Framework
+
+
+
+---
+
+Finally, data will be most usable if it is as flexible as possible.  So an excel spreadsheet with different information on different tabs is not very flexible.  Much better to have a text file, with the data in “long form”.  This means rather than have a ton of columns, have a ton of rows.
