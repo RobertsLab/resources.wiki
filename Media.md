@@ -1,0 +1,3 @@
+Media including photos, videos and audio can really fall into two categories. In some instances they might fall under **data**. In that case treat them as such and follow [Data Management guidelines](). Another category might be considered **candids**. 
+
+Candid media should be place in this [Team Drive](). If you need access please [submit an issue](). This has been developed in order to populate social media platforms, grant reports, and otherwise share in the adventures in science. 
