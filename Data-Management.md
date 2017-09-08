@@ -18,6 +18,7 @@ Primary should be stored in several locations with canonical versions on Owl (se
 
 ## Daily Data on Owl
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
+_Owl (Synology DS1812+) uses 4TB HDDs (n = 8) & Extension unit (Synology DX513-2) uses 8TB HDDs (n =5)_
 
 
 
@@ -112,3 +113,6 @@ You will find that creating a usable data archiveis much easier to do as you go,
 ---
 
 Finally, data will be most usable if it is as flexible as possible.  So an excel spreadsheet with different information on different tabs is not very flexible.  Much better to have a text file, with the data in “long form”.  This means rather than have a ton of columns, have a ton of rows.
+
+see    
+Broman KW, Woo KH. (2017) Data organization in spreadsheets. PeerJ Preprints 5:e3183v1 [https://doi.org/10.7287/peerj.preprints.3183v](https://doi.org/10.7287/peerj.preprints.3183v)
