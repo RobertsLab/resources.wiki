@@ -5,6 +5,7 @@ TOC
 * [Emu](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-emu)
 * [Woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
 * [Mox](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-mox-hyak)
+* [swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
 
 ---
 
@@ -236,3 +237,10 @@ Proteowizard v3.0.10577
 Skyline v3.6
 
           path = 
+
+---
+
+### Computer: Woodpecker  
+#### OS: Windows 7 Enterprise (64-bit)
+
+Skyline v3.7.0.11317
