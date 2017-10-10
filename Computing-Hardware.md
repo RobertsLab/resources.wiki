@@ -26,7 +26,13 @@ Here is a link to a list of computers we have in the lab that are available for 
 ### Remote Computers
 #### Mox (Hyak)
 
-We have a node (a fancy name for a computer) in the University of Washington super-computing cluster, called Mox (formerly Hyak). This computer has 512GB of RAM. It's well-suited for resource-intensive computing, like genome assemblies and shotgun proteomics analyses.
+We have a node (a fancy name for a computer) in the University of Washington super-computing cluster, called Mox (formerly Hyak). It's well-suited for resource-intensive computing, like genome assemblies and shotgun proteomics analyses.
+
+Computer specs:
+
+| Model | CPU (dual) | Cores | RAM (GB) |
+| ----- | ---------- |----- | -------- |
+| Lenovo NextScale | E5-2680 v4 | 28 | 512 |
 
 Due to the initial steep learning curve, we have a dedicated wiki to document how to use our Mox node:
 - [Mox Wiki](https://github.com/RobertsLab/hyak_mox/wiki)
