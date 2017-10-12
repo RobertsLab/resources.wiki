@@ -244,3 +244,12 @@ Skyline v3.6
 #### OS: Windows 7 Enterprise (64-bit)
 
 Skyline v3.7.0.11317
+
+---
+
+### Computer: Swan
+
+Skyline v3.7.0.11317
+Skyline Daily v3.7.1.11446
+
+R v3.4.2.
