@@ -5,7 +5,7 @@ TOC
 * [Emu](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-emu)
 * [Woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
 * [Mox](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-mox-hyak)
-* [swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
+* [Swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
 
 ---
 
