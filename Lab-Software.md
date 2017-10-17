@@ -248,8 +248,18 @@ Skyline v3.7.0.11317
 ---
 
 ### Computer: Swan
+#### OS: Windows 7 Enterprise (64-bit)
+Microsoft Office Professional 2016 64-bit
+- Access
+- Excel
+- Power Point
+- Word
+
+R v3.4.2
+
+R Studio 1.1383
 
 Skyline v3.7.0.11317
+
 Skyline Daily v3.7.1.11446
 
-R v3.4.2.
