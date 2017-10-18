@@ -16,7 +16,7 @@ Primary should be stored in several locations with canonical versions on Owl (se
 
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
 
-Owl is a Synology DS1812+ NA with a Synology DX513-2 extension unit:
+Owl is a Synology DS1812+ NAS with a Synology DX513-2 extension unit:
 
 - DS1812+ uses 4TB HDDs (n = 8) & DX513-2 uses 8TB HDDs (n =5)
 
