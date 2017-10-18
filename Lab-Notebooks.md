@@ -50,11 +50,11 @@ Claire Olson:
 
 Hollie Putnam: [GitHub](https://hputnam.github.io/Putnam_Lab_Notebook/)
 
-Emma Timmins-Schiffman:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Emma%27s+Notebook)
-
 Caroline Storer:
 - [genefish.wikispaces.com](http://genefish.wikispaces.com/Caroline%27s+notebook)
+
+Emma Timmins-Schiffman:
+- [genefish.wikispaces.com](http://genefish.wikispaces.com/Emma%27s+Notebook)
 
 ### Staff
 Sean Bennett:
