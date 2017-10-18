@@ -1,15 +1,15 @@
 TOC   
-* [Hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
-* [RoadRunner](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
-* [Ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
-* [Emu](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-emu)
-* [Woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
+* [hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
+* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
+* [ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
+* [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-emu)
+* [woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
 * [Mox](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-mox-hyak)
-* [Swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
+* [swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
 
 ---
 
-### Computer: Hummingbird  
+### Computer: hummingbird  
 #### OS: OS X (10.9.5)  
 
 FastQC (0.11.2)
@@ -90,7 +90,7 @@ Geneious (5.3.6)
 
 ----
 
-### Computer: RoadRunner/Ostrich  
+### Computer: roadrunner/ostrich  
 #### OS: OS X (10.11.6)  
 
 FastQC (0.11.5)
@@ -153,7 +153,7 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-### Computer: Emu  
+### Computer: emu  
 #### OS: Ubuntu 16.04  
 
 Bismark (0.16.3)
@@ -201,7 +201,7 @@ XInteract (v5.0, part of the Trans-Proteomic Pipeline)
 #### OS: CentOS Linux 7.2.1511 ([build](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#build-node),  [interactive nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#interactive-node), & [execute nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#execute-node))
 
 ```
-$/gscratch/srlab/programs 
+$/gscratch/srlab/programs
 argparse	    gcc		       pecan	       setuptools-36.0.1
 argparse-1.4.0	    get-pip.py	       perl	       signalp-4.1
 bowtie2-2.1.0	    git-sym	       picard-2.9.1    smrtanalysis_2.3.0.140936.run
@@ -219,8 +219,8 @@ GATK		    PBSuite	       scripts	       trinotate
 
 
 ---
-### Computer: Woodpecker  
-#### OS: Windows 7
+### Computer: woodpecker  
+#### OS: Windows 7 Enterprise (64-bit)
 
 Microsoft Office 2016 Pro Plus
 
@@ -236,18 +236,11 @@ Proteowizard v3.0.10577
 
 Skyline v3.6
 
-          path = 
+          path =
 
 ---
 
-### Computer: Woodpecker  
-#### OS: Windows 7 Enterprise (64-bit)
-
-Skyline v3.7.0.11317
-
----
-
-### Computer: Swan
+### Computer: swan
 #### OS: Windows 7 Enterprise (64-bit)
 Microsoft Office Professional 2016 64-bit
 - Access
@@ -264,4 +257,3 @@ Skyline v3.7.0.11317
 Skyline Daily v3.7.1.11446
 
 Virtual Clonedrive v5.5.0.0
-
