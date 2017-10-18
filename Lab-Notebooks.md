@@ -30,7 +30,7 @@ Sam White: [ONS Network (Wordpress)](http://onsnetwork.org/kubu4/)
 ## ALUMNI NOTEBOOKS
 
 ### Graduate Students/Post-Docs
-Rhonad Elliot: [GitHub](https://ellior2.github.io/)
+Rhonda Elliot: [GitHub](https://ellior2.github.io/)
 
 Mackenzie Gavery:
 - [genefish.wikispaces.com](http://genefish.wikispaces.com/Mac%27s+Notebook)
