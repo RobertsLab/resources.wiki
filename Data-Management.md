@@ -3,7 +3,7 @@ This page is intended to document all aspects of data management, from the day-t
 
 
 Data must be 1) adequately described via metadata, 2) managed for data quality, 3) backed up in a secure manner, and 4) archived in an easily reproducible format.
- 
+
 # Metadata     
 All research data must be accompanied with a thorough description of that data from the beginning of the work. Metadata describes information about a dataset, such that a dataset can be understood, reused, and integrated with other datasets. Information described in a metadata record includes where the data were collected, who is responsible for the dataset, why the dataset was created, and how the data are organized.   
 
@@ -12,14 +12,37 @@ Students must take care that protocols and methods are employed to ensure that d
 
 
 # Backup and Storage     
-Primary should be stored in several locations with canonical versions on Owl (see below). 
+Primary should be stored in several locations with canonical versions on Owl (see below).
+
+Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
+
+Owl is a Synology DS1812+ NA with a Synology DX513-2 extension unit:
+
+- DS1812+ uses 4TB HDDs (n = 8) & DX513-2 uses 8TB HDDs (n =5)
+
+Data on Owl is backed up in the following ways:
+
+- Synology Hybrid RAID
+
+    - Mirrors data across HDDs, which reduces total storage capacity by 50%
+    - Allows for up to two concurrent HDD failures before data loss occurs
+
+
+- Owl/web folder
+
+    - One-way sync from Owl to [UW Google Drive](https://drive.google.com/open?id=0BzKkDWZ6tIK4eXV4VFB3VHN2ZUk) via the Synology Cloud Sync app.
+    - Backup frequency: Daily
+    - Access: Public (read-only)
+
+
+- Owl/nightingales folder
+    - One-way sync from Owl to [Amazon Glacier](https://aws.amazon.com/glacier/) via the Synology Glacier Backup app.
+    - Backup frequency: Weekly
+    - Access: Private (requires Amazon AWS credentials)
 
 
 
 ## Daily Data on Owl
-Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
-_Owl (Synology DS1812+) uses 4TB HDDs (n = 8) & Extension unit (Synology DX513-2) uses 8TB HDDs (n =5)_
-
 
 
 Using the Owl NAS to store your data:
@@ -39,9 +62,9 @@ Files that you have uploaded to your_folder are publicly viewable: http://owl.fi
 
 You can use the URLs for your files for linking in your notebook.
 
-### IMPORTANT! 
+### IMPORTANT!
 
-_All folders need to contain a readme file._ 
+_All folders need to contain a readme file._
 
 The readme files should be plain text (i.e. do not create/edit the file with a word processor like Microsoft Word or LibreOffice Writer) and should describe the contents of the folder. If there are directories in the same folder as your readme file, the directory names should be listed and a brief description of their contents should be provided.
 
