@@ -1,6 +1,6 @@
 # Links to Roberts Lab Notebooks
 
-This provides links to notebooks of current and past Roberts Lab members, as well as archived notebooks.
+This provides links to notebooks of [current](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#current-members-notebooks) and [past Roberts Lab members](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#alumni-notebooks), as well as [archived notebooks](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#backups--archives).
 
 ## CURRENT MEMBERS NOTEBOOKS
 
