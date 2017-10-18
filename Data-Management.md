@@ -96,8 +96,6 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 **Backup**    
 * The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
 
-* The nightingales directory on owl is backed up to Amazon Glacier. This is accessible by .......?
-
 
 
 **SRA Upload**
@@ -122,7 +120,7 @@ As opposed to the NGS data, these data will be organized based on date.
 
 # Data Archiving
 The goal for data archiving is to make your research easily understandable and reproducible in the future. It is therefore incumbent upon the researcher that, by the end of a project, care and effort is given to providing a highly organized and traceable accounting of the research that is archived in perpetuity.  At a minimum, this archive should include: raw and full processed data, complete metadata, all computer code, and any research products (manuscripts, published articles, figures, etc.).
-You will find that creating a usable data archiveis much easier to do as you go, rather than waiting until the end of your project!
+You will find that creating a usable data archive is much easier to do as you go, rather than waiting until the end of your project!
 
 
 ## Options include     
