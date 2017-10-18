@@ -20,22 +20,22 @@ Owl is a Synology DS1812+ NA with a Synology DX513-2 extension unit:
 
 - DS1812+ uses 4TB HDDs (n = 8) & DX513-2 uses 8TB HDDs (n =5)
 
-Data on Owl is backed up in the following ways:
+## Data on Owl is backed up in the following ways:
 
-- Synology Hybrid RAID
+- #### Synology Hybrid RAID
 
     - Mirrors data across HDDs, which reduces total storage capacity by 50%
     - Allows for up to two concurrent HDD failures before data loss occurs
 
 
-- Owl/web folder
+- #### Owl/web folder
 
     - One-way sync from Owl to [UW Google Drive](https://drive.google.com/open?id=0BzKkDWZ6tIK4eXV4VFB3VHN2ZUk) via the Synology Cloud Sync app.
     - Backup frequency: Daily
     - Access: Public (read-only)
 
 
-- Owl/nightingales folder
+- #### Owl/nightingales folder
     - One-way sync from Owl to [Amazon Glacier](https://aws.amazon.com/glacier/) via the Synology Glacier Backup app.
     - Backup frequency: Weekly
     - Access: Private (requires Amazon AWS credentials)
