@@ -48,9 +48,7 @@ Owl is a Synology DS1812+ NAS with a Synology DX513-2 extension unit:
 Using the Owl NAS to store your data:
 
 1. Ask Steven or Sam to generate a user account for you. A folder will be created for you in: ```owl/web/``` Ask Steven/Sam for the name of the folder, as well as your username and password.
-
 2. Upload data to your Owl web folder:
-
   1. Navigate to <http://owl.fish.washington.edu/>
   2. Click on `Web Browser login`.
     1. If it's your first time visiting this page, your browser will present you with a warning about an insecure site or bad certificate. That's OK. Click on the option to add an exception for this site.
