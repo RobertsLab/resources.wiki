@@ -88,8 +88,8 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 4. Update the Nightingales Google Fusion Table with new information from the Nightingales Google Spreadsheet.  This is accomplished by:
 
-  1. Deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
-  2. Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
+    1. Deleting all rows in the Nightingales Google Fusion Table (Edit > Delete all rows)
+    2. Importing data from the Nightingales Google Spreadsheet (File > Import more rows...)
 
 **Backup**    
 * The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
