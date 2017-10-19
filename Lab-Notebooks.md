@@ -100,6 +100,8 @@ Christina Miller: [genefish.wikispaces.com](http://genefish.wikispaces.com/Chris
 
 Lexie Miller: [genefish.wikispaces.com](http://genefish.wikispaces.com/Lexie%27s+Notebook)
 
+Tushara Saint Vitus: NA
+
 Stephannie Spurr: NA
 
 Cullen Taplin: NA
@@ -112,6 +114,5 @@ Rachel Thompson: [genefish.wikispaces.com](http://genefish.wikispaces.com/Rachel
 
 Hannah Wear: [genefish.wikispaces.com](http://genefish.wikispaces.com/Hannah%27s+notebook)
 
-Tashara Williamson: NA
 
 ## BACKUPS & ARCHIVES
