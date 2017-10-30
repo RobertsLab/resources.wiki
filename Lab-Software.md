@@ -120,6 +120,10 @@ bowtie2 (2.2.9)
 
      path = /Users/Shared/bioinformatics/bowtie2-2.2.9
 
+celera assembler (8.3rc2)
+
+    path = /Users/Shared/bioinformatics/wgs-8.3rc2
+
 cufflinks (2.2.1.OSX_x86_64)
 
      path = /Users/Shared/bioinformatics/cufflinks-2.2.1.OSX_x86_64
