@@ -1,8 +1,8 @@
 TOC   
 * [hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
-* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
+* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/_edit#computer-emuroadrunner)
 * [ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
-* [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-emu)
+* [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software/_edit#computer-emuroadrunner)
 * [woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
 * [Mox](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-mox-hyak)
 * [swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
@@ -90,7 +90,7 @@ Geneious (5.3.6)
 
 ----
 
-### Computer: roadrunner/ostrich  
+### Computer: ostrich  
 #### OS: OS X (10.11.6)  
 
 FastQC (0.11.5)
@@ -157,7 +157,7 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-### Computer: emu  
+### Computer: emu/roadrunner  
 #### OS: Ubuntu 16.04  
 
 Bismark (0.16.3)
