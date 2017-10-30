@@ -160,6 +160,10 @@ Bismark (0.16.3)
 
      path = /home/shared/Bismark
 
+Blasr (5.0.994e5fc)
+
+    path = /home/shared/bin/blasr
+
 BSMap (2.90)
 
      path = /home/shared/bsmap
@@ -175,6 +179,10 @@ FastQC (0.11.5)
 kallisto (0.43.1)
 
     path = /usr/local/bin/kallisto
+
+PB Jelly (15.8.24)
+
+    path = /home/shared/PBSuite_15.8.24/bin/Jelly.py
 
 Pecan (?)
 
