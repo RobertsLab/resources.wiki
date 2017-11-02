@@ -267,3 +267,4 @@ ProteoWizard 3.0.11516 64-bit
 - MSConvert
 - SeeMS
 
+LabX v. 8.0.0 Build 3444
