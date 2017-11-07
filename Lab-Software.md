@@ -268,3 +268,5 @@ ProteoWizard 3.0.11516 64-bit
 - SeeMS
 
 LabX v. 8.0.0 Build 3444
+
+Protein Digest Simulator v2.2.6471; September 19, 2017
