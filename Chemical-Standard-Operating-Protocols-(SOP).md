@@ -4,6 +4,8 @@
 
 ### Chemical Material Safety Data Sheets (MSDS) on [MyChem website](https://www.ehs.washington.edu/epomychem/index.shtm).
 
+### [UW Hazardous Waste Online Collection Request](https://depts.washington.edu/ehas/pubcookie/prod/mychemwaste/index.php)
+
 ---
 
 ### [RNAzol RT](#rnazol_rt)
