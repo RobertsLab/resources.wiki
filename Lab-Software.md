@@ -1,8 +1,8 @@
 TOC   
 * [hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
-* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/#computer-emuroadrunner)
-* [ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
-* [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software/_edit#computer-emuroadrunner)
+* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/#computer-roadrunner)
+* [ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-ostrich)
+* [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software/#computer-emu)
 * [woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
 * [Mox](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-mox-hyak)
 * [swan](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-swan)
@@ -157,56 +157,20 @@ trinity (2.3.2)
      path = /Users/Shared/bioinformatics/trinityrnaseq-Trinity-V2.3.2
 
 ----
-### Computer: emu/roadrunner  
+### Computer: emu
+#### OS: Ubuntu 16.04
+
+----
+### Computer: roadrunner  
 #### OS: Ubuntu 16.04  
 
-Bismark (0.16.3)
+```
+/home/shared
+alpaca   bowtie2-2.3.3.1-linux-x86_64  IGVTools                Log-Log4perl-1.49  PBSuite_15.8.24  tmp
+Bismark  BSMap                         jellyfish-2.2.6         meraculous-2.2.5   pecan            trimgalore
+BisSNP   ectools-0.1                   kallisto_linux-v0.43.1  Meraculous-v2.2.5  samtools-1.6     wgs-assembler
 
-     path = /home/shared/Bismark
-
-Blasr (5.0.994e5fc)
-
-    path = /home/shared/bin/blasr
-
-BSMap (2.90)
-
-     path = /home/shared/bsmap
-
-Comet (2016.01 rev2)
-
-     path = /home/shared/comet/comet.2016012.linux.exe
-
-FastQC (0.11.5)
-
-     path = /home/shared/fastQC/fastqc/
-
-kallisto (0.43.1)
-
-    path = /usr/local/bin/kallisto
-
-PB Jelly (15.8.24)
-
-    path = /home/shared/PBSuite_15.8.24/bin/Jelly.py
-
-Pecan (?)
-
-     path = /usr/local/bin/pecan
-
-ProteinDigestionSimulator (2.2.6318.19320)
-
-     path = /home/shared/ProtDigSim (note: This only works for the srlab user account)
-
-ReAdW (4.3.1)
-
-     path = /home/shared/ReAdW/ReAdW.2016012.msfilereader.exe
-
-Trim Galore (0.4.2)
-
-     path = /home/shared/trimgalore
-
-XInteract (v5.0, part of the Trans-Proteomic Pipeline)
-
-     path = /usr/tpp_install/tpp/bin/
+```
 ---
 ### Computer: Mox (Hyak)
 #### OS: Red Hat Enterprise 7.2 ([login nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#login-node))
