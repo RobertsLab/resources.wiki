@@ -1,6 +1,6 @@
 TOC   
 * [hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
-* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/_edit#computer-emuroadrunner)
+* [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/#computer-emuroadrunner)
 * [ostrich](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-roadrunnerostrich)
 * [emu](https://github.com/RobertsLab/resources/wiki/Lab-Software/_edit#computer-emuroadrunner)
 * [woodpecker](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-woodpecker)
