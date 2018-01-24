@@ -159,10 +159,30 @@ trinity (2.3.2)
 ----
 ### Computer: emu
 #### OS: Ubuntu 16.04
+#### CPU(s): 16
+#### Memory: 48GB
+#### HDD Capacity: 1.8TB
+
+```
+/home/shared
+abacus       doc                             kallisto             pitchfork     sra-toolkit
+BerkleyDB    etc                             last-658             ProtDigSim    src
+bin          fastQC                          lib                  proteowiz     tmhmm-2.0c
+Bismark      FastQC                          macau                ReAdW         TransDecoder-3.0.1
+bissnp       gsl                             methpipe             RepeatMasker  TRF
+BisSNP       hmmer-2.3                       MethylExtract_1.9.1  RMBlast       trimgalore
+blastdb      hmmer-3.1b2-linux-intel-x86_64  MSFileReader         RNAMMER       Trimmomatic-0.36
+bsmap        igvtools                        ncbi-blast-2.6.0+    SGE6.2u5p2    trinityrnaseq-Trinity-v2.4.0
+BUSCO_v1.22  include                         PBSuite_15.8.24      share         Trinotate-3.0.2
+comet        jellyfish-2.2.6                 pecan                signalp-4.1   var
+```
 
 ----
 ### Computer: roadrunner  
 #### OS: Ubuntu 16.04  
+#### CPU(s): 16
+#### Memory: 48GB
+#### HDD Capacity: 1.8TB
 
 ```
 /home/shared
