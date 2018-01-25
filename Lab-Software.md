@@ -186,10 +186,13 @@ comet        jellyfish-2.2.6                 pecan                signalp-4.1   
 
 ```
 /home/shared
-alpaca   bowtie2-2.3.3.1-linux-x86_64  IGVTools                Log-Log4perl-1.49  PBSuite_15.8.24  tmp
-Bismark  BSMap                         jellyfish-2.2.6         meraculous-2.2.5   pecan            trimgalore
-BisSNP   ectools-0.1                   kallisto_linux-v0.43.1  Meraculous-v2.2.5  samtools-1.6     wgs-assembler
+alpaca     Bismark  bowtie2-2.3.3.1-linux-x86_64  bwa-0.7.17   IGVTools         kallisto_linux-v0.43.1  meraculous-2.2.5  PBSuite_15.8.24  samtools-1.6  wgs-assembler
+anaconda3  BisSNP   BSMap                         ectools-0.1  jellyfish-2.2.6  Log-Log4perl-1.49       MultiQC           pecan            trimgalore
+```
 
+```
+/usr/bin
+fastqc
 ```
 ---
 ### Computer: Mox (Hyak)
