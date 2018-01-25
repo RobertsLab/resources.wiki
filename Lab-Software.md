@@ -192,7 +192,7 @@ anaconda3  BisSNP   BSMap                         ectools-0.1  jellyfish-2.2.6  
 
 ```
 /usr/bin
-fastqc
+fastqc      cutadapt
 ```
 ---
 ### Computer: Mox (Hyak)
