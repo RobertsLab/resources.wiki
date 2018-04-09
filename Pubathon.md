@@ -6,9 +6,18 @@ _list of papers_
 repo-URL: https://osf.io/3xf6m/     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+2) **Geoduck Outplant, pH/DNR**   
+[Working Draft](https://docs.google.com/document/d/1LEzRkAWbgG62Ju3qxKnpDVLUAPlknxGWsARVRzEzvMg/edit?usp=sharing)   
+[Repo](https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+3) **Polydora risk to WA aquaculture**   
+[Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-
+4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
+_No draft yet_  
+[Repo](https://github.com/laurahspencer/O.lurida_Stress) 
 
 ---
 
