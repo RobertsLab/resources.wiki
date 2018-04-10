@@ -29,7 +29,7 @@ repo-URL: https://github.com/sr320/paper-Cvirg-oil
 7) **Effects of temperature change and Hematodinium sp. infection (Bitter Crab Disease) on Tanner crab
 (Chionoecetes bairdi)**
 [Working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit?usp=sharing)
-repo-URL: 
+repo-URL: https://github.com/grace-ac/paper-bitter-crab
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 8) **Gigas DNR**
