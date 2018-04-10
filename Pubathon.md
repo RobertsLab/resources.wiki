@@ -26,6 +26,12 @@ _Repo coming soon_
 repo-URL: https://github.com/sr320/paper-Cvirg-oil   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+7) **Effects of temperature change and Hematodinium sp. infection (Bitter Crab Disease) on Tanner crab
+(Chionoecetes bairdi)**
+[Working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit?usp=sharing)
+repo-URL: 
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
 ---
 
 # Pub-a-thon 2017
@@ -229,4 +235,3 @@ preprint (PDF): https://osf.io/cdj7m/
 Review Response: [on GoogleDocs](https://docs.google.com/document/d/10opU5XFNcTvRuRPdF9RyJ4Rb450-xFbdeYcZo-y4Wuk/edit?usp=sharing)           
 Journal: Scientific Data
 ---
-
