@@ -22,6 +22,10 @@ _No draft yet_
 5) **Response of DNA methylation to experimental transplantation in _Porites astreoides_**
 _Repo coming soon_
 
+6) **Oil Exposure and DNA methylation in oysters**    
+repo-URL: https://github.com/sr320/paper-Cvirg-oil   
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
 ---
 
 # Pub-a-thon 2017
