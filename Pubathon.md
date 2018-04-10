@@ -47,7 +47,7 @@ repo-URL: https://github.com/grace-ac/paper-bitter-crab
 
 11) **Oyster larval proteomics - 2015** (Grace...?)         
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) 
 ---
 
 # Pub-a-thon 2017
