@@ -38,18 +38,21 @@ repo-URL: https://github.com/grace-ac/paper-bitter-crab
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)      
 
 9) **Gigas pre-gametogenic exposure**     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)     
+
+10) **Virginica gonad methylation**     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)       
 
-10) **C.gigas methylation analysis**     
+11) **C.gigas methylation analysis**     
 [Working draft](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)         
 [Repo](https://github.com/RobertsLab/paper-gigas-metaanalysis)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
 
-11) **Oyster larval proteomics - 2015** (Grace...?)         
+12) **Oyster larval proteomics - 2015** (Grace...?)         
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) 
 
-12) **2016 Temperature treated C.gigas larvae**      
+13) **2016 Temperature treated C.gigas larvae**      
 [Early Draft](https://docs.google.com/document/d/1taIeD9-HTINlhKcrIP2rxFfFxERP8PTNoQ5IVZTYY3E/edit)    
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)     
