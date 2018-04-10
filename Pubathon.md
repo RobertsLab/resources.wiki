@@ -32,18 +32,18 @@ repo-URL: https://github.com/sr320/paper-Cvirg-oil
 repo-URL: https://github.com/grace-ac/paper-bitter-crab
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-8) **Gigas DNR**
-[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)
-[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+8) **Gigas DNR**        
+[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
+[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)      
 
-9) **Gigas pre-gametogenic exposure**
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)   
+9) **Gigas pre-gametogenic exposure**     
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)       
 
-10) **C.gigas methylation analysis**
-[Working draft](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)       
-[Repo](https://github.com/RobertsLab/paper-gigas-metaanalysis) 
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+10) **C.gigas methylation analysis**     
+[Working draft](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)         
+[Repo](https://github.com/RobertsLab/paper-gigas-metaanalysis)    
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)      
 
 ---
 
