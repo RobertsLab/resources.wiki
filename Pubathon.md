@@ -32,6 +32,19 @@ repo-URL: https://github.com/sr320/paper-Cvirg-oil
 repo-URL: 
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
+8) **Gigas DNR**
+[Working draft](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)
+[Repo]()
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+9) **Gigas pre-gametogenic exposure**
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)   
+
+10) **C.gigas methylation analysis**
+[Working draft](https://docs.google.com/a/uw.edu/document/d/17_xe0w9g3wjLEDaE0B_CTBNI3HKtSQG248MrZdwe8p8/edit?usp=sharing)       
+[Repo](https://github.com/RobertsLab/paper-gigas-metaanalysis) 
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
 ---
 
 # Pub-a-thon 2017
