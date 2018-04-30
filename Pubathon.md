@@ -16,6 +16,12 @@ _No draft yet_
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg) 
 
+1) **Geoduck epigenetics and genome sequencing**  
+Sam  
+[Draft (Overleaf)](https://www.overleaf.com/15293056rgdshqfrqgfk#/57888783/)  
+Repo (URL needed)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
+
 
 1) **Geoduck Transcriptome**        
 repo-URL: https://osf.io/3xf6m/     
