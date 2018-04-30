@@ -1,11 +1,10 @@
 # Pub-a-thon 2018
 _list of papers_
 
-1) **Early gametogenic pH exposure induces larval carryover effect in Pacific oysters (_Crassostrea gigas_)**   
+1) **Adult low pH exposure influences larval abundance in Pacific oysters (_Crassostrea gigas_)**   
 [Working draft](https://docs.google.com/document/d/1r7N2d_ax8xp5slTgn43E3bmih3lBB8-eQmfg0ICs6Fo/edit#)     
 [Repo](https://github.com/RobertsLab/paper-gigas-pregametogenic-exposure)             
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
-
 
 4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
 _No draft yet_  
