@@ -25,7 +25,7 @@ Repo (URL needed)
 ---
 
 
-1) **Geoduck Transcriptome**        
+99) **Geoduck Transcriptome**        
 repo-URL: https://osf.io/3xf6m/     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
