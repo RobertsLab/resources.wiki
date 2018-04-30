@@ -7,6 +7,11 @@ _list of papers_
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
 
 
+4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
+_No draft yet_  
+[Repo](https://github.com/laurahspencer/O.lurida_Stress) 
+
+
 1) **Geoduck Transcriptome**        
 repo-URL: https://osf.io/3xf6m/     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
@@ -20,9 +25,7 @@ repo-URL: https://osf.io/3xf6m/
 [Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
-_No draft yet_  
-[Repo](https://github.com/laurahspencer/O.lurida_Stress) 
+
 
 5) **Response of DNA methylation to experimental transplantation in _Porites astreoides_**
 _Repo coming soon_
