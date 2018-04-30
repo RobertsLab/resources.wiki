@@ -22,6 +22,8 @@ Sam
 Repo (URL needed)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)  
 
+---
+
 
 1) **Geoduck Transcriptome**        
 repo-URL: https://osf.io/3xf6m/     
