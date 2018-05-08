@@ -46,7 +46,7 @@ repo-URL: https://osf.io/3xf6m/
 [Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-4) **2018 Oly experiment**
+4) **2018 Oly experiment**  
 [Working Draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Temperature)    
 
