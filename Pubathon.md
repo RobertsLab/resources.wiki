@@ -8,7 +8,7 @@ _list of papers_
 Journal: JSR
 
 4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
-_No draft yet_  
+[Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
 
@@ -46,7 +46,9 @@ repo-URL: https://osf.io/3xf6m/
 [Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-
+4) **2018 Oly experiment**
+[Working Draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)  
+[Repo](https://github.com/laurahspencer/O.lurida_Temperature)    
 
 5) **Response of DNA methylation to experimental transplantation in _Porites astreoides_**
 _Repo coming soon_
