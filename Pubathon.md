@@ -29,6 +29,12 @@ Repo (URL needed)
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
 
+14) **Oly DNA methylation and population structure.**      
+Sam    
+[Early Draft (Overleaf)](https://www.overleaf.com/16135925qbdtzpstyyzy#/61679427/)    
+Repo URL Needed       
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+
 
 ---
 
@@ -123,7 +129,7 @@ Submission - Book Chapter
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing), [Scientific Report version google-doc](https://docs.google.com/document/d/18wsGZDM0uC9CvdnC9rGABjhsNzPtkrSKUGiPcdl_oM8/edit?usp=sharing)      
-![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)   - Paperpile      
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   - Paperpile      
 Journal: Scientific Reports    
 
 ---
