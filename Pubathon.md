@@ -123,7 +123,7 @@ Submission - Book Chapter
 4) **Puget Sound Oly Larval Performance**  
 repo-URL: https://github.com/ksil91/PS-Oly-Larvae-Growth  
 draft: [google-doc](https://docs.google.com/document/d/1sx5ARB8pAzIDD9I8zYPgR3NKmfZY_4YXqtkqnGAG2f0/edit?usp=sharing), [Scientific Report version google-doc](https://docs.google.com/document/d/18wsGZDM0uC9CvdnC9rGABjhsNzPtkrSKUGiPcdl_oM8/edit?usp=sharing)      
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   - Paperpile      
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-green.svg)   - Paperpile      
 Journal: Scientific Reports    
 
 ---
