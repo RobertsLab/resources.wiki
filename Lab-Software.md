@@ -165,16 +165,14 @@ trinity (2.3.2)
 
 ```
 /home/shared
-abacus       doc                             kallisto             pitchfork     sra-toolkit
-BerkleyDB    etc                             last-658             ProtDigSim    src
-bin          fastQC                          lib                  proteowiz     tmhmm-2.0c
-Bismark      FastQC                          macau                ReAdW         TransDecoder-3.0.1
-bissnp       gsl                             methpipe             RepeatMasker  TRF
-BisSNP       hmmer-2.3                       MethylExtract_1.9.1  RMBlast       trimgalore
-blastdb      hmmer-3.1b2-linux-intel-x86_64  MSFileReader         RNAMMER       Trimmomatic-0.36
-bsmap        igvtools                        ncbi-blast-2.6.0+    SGE6.2u5p2    trinityrnaseq-Trinity-v2.4.0
-BUSCO_v1.22  include                         PBSuite_15.8.24      share         Trinotate-3.0.2
-comet        jellyfish-2.2.6                 pecan                signalp-4.1   var
+abacus          bowtie2-2.3.4.1-linux-x86_64  hmmer-2.3                       macau                  pecan               samtools-1.8     tmhmm-2.0c
+BerkleyDB       bsmap                         hmmer-3.1b2-linux-intel-x86_64  methpipe               pitchfork           SGE6.2u5p2       TransDecoder-3.0.1
+bin             BUSCO_v1.22                   igvtools                        MethylExtract_1.9.1    ProtDigSim          share            TrimGalore-0.4.5
+Bismark         comet                         include                         miniconda2             proteowiz           signalp-4.1      Trimmomatic-0.36
+Bismark-0.19.1  doc                           jellyfish-2.2.6                 MSFileReader           ReAdW               SparseAssembler  trinityrnaseq-Trinity-v2.4.0
+bissnp          etc                           kallisto                        MultiQC                RepeatMasker-4.0.7  sra-toolkit      Trinotate-3.0.2
+BisSNP          fastqc_0.11.7                 last-658                        ncbi-blast-2.6.0+-src  rmblast_2.6.0       src              var
+blastdb         gsl                           lib                             PBSuite_15.8.24        RNAMMER             test
 ```
 
 ----
@@ -186,13 +184,15 @@ comet        jellyfish-2.2.6                 pecan                signalp-4.1   
 
 ```
 /home/shared
-alpaca     Bismark  bowtie2-2.3.3.1-linux-x86_64  bwa-0.7.17   IGVTools         kallisto_linux-v0.43.1  meraculous-2.2.5  PBSuite_15.8.24  samtools-1.6  wgs-assembler
-anaconda3  BisSNP   BSMap                         ectools-0.1  jellyfish-2.2.6  Log-Log4perl-1.49       MultiQC           pecan            trimgalore
+alpaca     BisSNP                        bwa-0.7.17      jellyfish-2.2.6         meraculous-2.2.5       parallel-20180422  RepeatMasker-4.0.7  SOAPdenovo2-r241
+anaconda3  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1     kallisto_linux-v0.43.1  Meraculous-v2.2.5      PBSuite_15.8.24    rmblast_2.6.0       tmp
+bin        bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7  kmergenie-1.7044        MultiQC                pecan              samtools-1.6        TrimGalore-0.4.5
+Bismark    BSMap                         IGVTools        Log-Log4perl-1.49       ncbi-blast-2.6.0+-src  pyfaidx-0.5.3.1    samtools-1.8        wgs-assembler
 ```
 
 ```
 /usr/bin
-fastqc      cutadapt
+cutadapt
 ```
 ---
 ### Computer: Mox (Hyak)
