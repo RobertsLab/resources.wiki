@@ -114,6 +114,14 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 ---
 
+## Histology Data Management Plan
+
+1) Before histology cassettes are sent off for processing, fill out the [Histology-databank]() with all relevant information at the organism level except for image-location. Reserve space for blocks and slides by adding block-location and slide-location information.
+2) After histology blocks are returned, image each organism's tissue. Use the following convention for saving images: FULLTIMESTAMP-[unique-organism-ID]-[magnification].jpeg
+3) Add image-location information to the spreadsheet
+
+---
+
 # Data Archiving
 The goal for data archiving is to make your research easily understandable and reproducible in the future. It is therefore incumbent upon the researcher that, by the end of a project, care and effort is given to providing a highly organized and traceable accounting of the research that is archived in perpetuity.  At a minimum, this archive should include: raw and full processed data, complete metadata, all computer code, and any research products (manuscripts, published articles, figures, etc.).
 You will find that creating a usable data archive is much easier to do as you go, rather than waiting until the end of your project!
