@@ -105,9 +105,9 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 ## Proteomics Data Management Plan
 
 **Raw Data**    
-1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/ These data are organized by species, then by mass spectrometer run date. For each run date, all `RAW` files (including blanks, sample, and QC files) should be included in the `phainopepla` directory with their original names.
+1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/ These data are organized by species, then by mass spectrometer run date (e.g. YYYY-MM-DD). For each run date, all `RAW` files (including blanks, sample, and QC files) should be included in the directory with their original names.
 
-2) The [Spreadsheet]() is updated.
+2) The [Spreadsheet](https://docs.google.com/spreadsheets/d/151KPj22gf1M11otKwLfFbSjfZrY2zXDKUE1N3_mopyw/edit?usp=sharing) is then updated. Each "mass spectrometer run date" will be a new row in the sheet.
 
 
 
