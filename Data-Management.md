@@ -117,8 +117,8 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 ## Histology Data Management Plan
 
 1) Before histology cassettes are sent off for processing, fill out the [Histology-databank]() with all relevant information at the organism level except for image-location. Reserve space for blocks and slides by adding block-location and slide-location information.
-2) After histology blocks are returned, image each organism's tissue. Use the following convention for saving images: FULLTIMESTAMP-[unique-organism-ID]-[magnification].jpeg
-3) Add image-location information to the spreadsheet
+2) After histology blocks are returned, image each tissue. Use the following convention for saving images: FULLTIMESTAMP-[unique-sample-ID]-[magnification].jpeg
+3) Add image-location information to the spreadsheet. If multiple images are taken of the same tissue, add all image links in separate cells.
 
 ---
 
