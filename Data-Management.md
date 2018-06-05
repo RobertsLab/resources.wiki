@@ -116,7 +116,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 ## Histology Data Management Plan
 
-1) Before histology cassettes are sent off for processing, fill out the [Histology-databank](https://docs.google.com/spreadsheets/d/1Dsfkam_h5hXvPAWWHiaI4ph-hUC4idL7ZZou41He9wU/edit?usp=sharing) with all relevant information at the sample(tissue). Reserve space for blocks and slides by adding block-location and slide-location information. Each sample should have a `unique-sample-ID` which is experiment-date_sample_tissue.
+1) Before histology cassettes are sent off for processing, fill out the [Histology-databank](https://docs.google.com/spreadsheets/d/1Dsfkam_h5hXvPAWWHiaI4ph-hUC4idL7ZZou41He9wU/edit?usp=sharing) with all relevant information at the sample(tissue). Reserve space for blocks and slides by adding block-location and slide-location information. Each sample should have a `unique-sample-ID` which is experiment-date_organism-label_tissue.
 ![sheet](https://d.pr/i/hfmMlt+)
 
 2) After histology blocks are returned, image each tissue. Use the following convention for saving images: FULLTIMESTAMP-[unique-sample-ID]-[magnification].jpeg
