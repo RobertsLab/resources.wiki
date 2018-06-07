@@ -1,3 +1,5 @@
+Here we try to compile genomic resources such that they are readily available and somewhat described. An effort will be made to keep respective index files in this same directory so these files can be directly used in IGV _etc_.
+
 
 # _Crassostrea gigas_
 
@@ -10,6 +12,12 @@
 [NCBI FTP](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/)
 
 ### Genome:
+
+* [Cvirginica_v300.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa`
+
+MD5 = f9135e323583dc77fc726e9df2677a32
+
+
 
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
 
