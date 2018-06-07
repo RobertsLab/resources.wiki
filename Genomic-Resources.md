@@ -1,23 +1,23 @@
 
-## _Crassostrea gigas_
+# _Crassostrea gigas_
 
 
 
 ---
 
-## _Crassostrea virginica_
+# _Crassostrea virginica_
 
 [NCBI FTP](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/)
 
-#### Genome:
+### Genome:
 
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
 
 ---
 
-## _Ostrea lurida_
+# _Ostrea lurida_
 
-#### Genome:
+### Genome:
 
 * [Olurida_v081.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa`
 
@@ -35,13 +35,15 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 ---
 
-## _Panopea generosa_
+# _Panopea generosa_
+
+### Genome:    
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
 MD5 =
 
-Version of genome provided by Phase Genomics, where Hi-C added to 10X.
+Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
 
 
