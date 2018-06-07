@@ -1,4 +1,3 @@
-Genomic Resources
 
 ## _Crassostrea gigas_
 
