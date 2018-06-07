@@ -23,7 +23,7 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Olurida_v081.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa`
 
-
+MD5 (Olurida_v081.fa) = 3ac56372bd62038f264d27eef0883bd3
 
 Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
 
