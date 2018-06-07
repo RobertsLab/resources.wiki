@@ -3,6 +3,8 @@
 
 ## _Crassostrea virginica_
 
+[NCBI FTP](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/)
+
 #### Genome:
 
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
@@ -10,6 +12,10 @@
 
 
 ## _Ostrea lurida_
+
+
+
+
 
 ## _Panopeo generosa_
 
