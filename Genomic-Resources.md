@@ -41,7 +41,7 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
-MD5 =
+MD5 = cd5fa3821e7ce54541320d5b26ad324b
 
 Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
