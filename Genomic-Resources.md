@@ -1,6 +1,10 @@
 
 ## _Crassostrea gigas_
 
+
+
+---
+
 ## _Crassostrea virginica_
 
 [NCBI FTP](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/)
@@ -9,7 +13,7 @@
 
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
 
-
+---
 
 ## _Ostrea lurida_
 
@@ -29,10 +33,11 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 
 
-
+---
 
 ## _Panopeo generosa_
 
+---
 
 ## _QPX_
 
