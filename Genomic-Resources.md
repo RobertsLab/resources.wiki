@@ -17,8 +17,7 @@ Genomic Resources
 
 CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
 
-*
-[QPX_v017.fasta](https://ndownloader.figshare.com/files/3085550) : `https://ndownloader.figshare.com/files/3085550`
+* [QPX_v017.fasta](https://ndownloader.figshare.com/files/3085550) : `https://ndownloader.figshare.com/files/3085550`
 
 CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
 
