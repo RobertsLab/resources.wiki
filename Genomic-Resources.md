@@ -1,4 +1,4 @@
-Here we try to compile genomic resources such that they are readily available and somewhat described. An effort will be made to keep respective index files in this same directory so these files can be directly used in IGV _etc_.
+Here we try to compile genomic resources such that they are readily available and somewhat described. An effort will be made to keep respective index files in `halfshell/genomic-databank` so these files can be directly used in IGV _etc_.
 
 
 # _Crassostrea gigas_
