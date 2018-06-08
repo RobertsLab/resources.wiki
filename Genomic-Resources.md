@@ -30,17 +30,14 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 !head analyses/C_virginica-3.0_CG-motif.bed
 
-
-
-!cp data/ref_C_virginica-3.0_intron-mrna.merged.bed /Volumes/web/Cvirg_tracks/C_virginica-3.0_intron.bed
+* [C_virginica-3.0_Gnomon_mRNA.gff3](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_mRNA.gff3) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_mRNA.gff3`
 
 
 * [C_virginica-3.0_Gnomon_exon.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_exon.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_exon.bed`
 
+* [C_virginica-3.0_intron.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed`
 
 
-
-!cp data/ref_C_virginica-3.0_Gnomon_mRNA.gff3 /Volumes/web/Cvirg_tracks/C_virginica-3.0_Gnomon_mRNA.gff3
 
 ---
 
