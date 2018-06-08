@@ -19,12 +19,28 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 
 
-
-
-
-
-
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
+
+
+
+
+### Genome Feature Tracks
+
+* [C_virginica-3.0_Gnomon_mRNA.gff3]()
+
+!head analyses/C_virginica-3.0_CG-motif.bed
+
+
+
+!cp data/ref_C_virginica-3.0_intron-mrna.merged.bed /Volumes/web/Cvirg_tracks/C_virginica-3.0_intron.bed
+
+
+* [C_virginica-3.0_Gnomon_exon.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_exon.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_Gnomon_exon.bed`
+
+
+
+
+!cp data/ref_C_virginica-3.0_Gnomon_mRNA.gff3 /Volumes/web/Cvirg_tracks/C_virginica-3.0_Gnomon_mRNA.gff3
 
 ---
 
