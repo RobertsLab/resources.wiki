@@ -11,11 +11,16 @@ Here we try to compile genomic resources such that they are readily available an
 
 [NCBI FTP](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/)
 
-### Genome:
+## Genome:
 
 * [Cvirginica_v300.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa`
 
 MD5 = f9135e323583dc77fc726e9df2677a32
+
+
+
+
+
 
 
 
@@ -25,7 +30,7 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 # _Ostrea lurida_
 
-### Genome:
+## Genome:
 
 * [Olurida_v081.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa`
 
@@ -45,7 +50,7 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 # _Panopea generosa_
 
-### Genome:    
+## Genome:    
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
@@ -59,9 +64,9 @@ Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
 ---
 
-## _QPX_
+# _QPX_
 
-#### Genome:
+## Genome:
 
  * [QPX_v017.fasta](http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta) : `http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta`
 
