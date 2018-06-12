@@ -35,7 +35,7 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 * [C_virginica-3.0_intron.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed`
 
-* [C_virginica-3.0_CG-motif.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed`
+* [C_virginica-3.0_CG-motif.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed` ; MD5 = f88c171bccf45a6f3afcf455b6be810f
 
 ---
 
