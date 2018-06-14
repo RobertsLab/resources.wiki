@@ -143,7 +143,7 @@ You will find that creating a usable data archive is much easier to do as you go
 ---
 # Easy file upload for Collaborators
 
-![screencast_eagle](../img/File_upload.gif)
+![screencast_eagle](https://raw.githubusercontent.com/wiki/RobertsLab/resources/img/File_upload.gif)
 
 
 
