@@ -141,6 +141,14 @@ You will find that creating a usable data archive is much easier to do as you go
 
 
 ---
+# Easy file upload for Collaborators
+
+![screencast_eagle](../img/File_upload.gif)
+
+
+
+
+---
 
 Finally, data will be most usable if it is as flexible as possible.  So an excel spreadsheet with different information on different tabs is not very flexible.  Much better to have a text file, with the data in “long form”.  This means rather than have a ton of columns, have a ton of rows.
 
