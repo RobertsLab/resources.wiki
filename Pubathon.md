@@ -76,7 +76,7 @@ repo-URL: https://github.com/grace-ac/paper-bitter-crab
 
 10) **Virginica gonad methylation**     
 [Working draft](https://docs.google.com/document/d/1gOMJrnhs4D-jCKWlJK2tm0Z27IrSqMkmc7K1pDBmqi0/edit?usp=sharing)
-[Repo](https://github.com/RobertsLab/paper-virginica-gonad-methylation)
+[Repo](https://github.com/RobertsLab/paper-virginica-gonad-methylation)   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)       
 
 11) **C.gigas methylation analysis**     
