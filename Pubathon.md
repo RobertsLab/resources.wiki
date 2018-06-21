@@ -38,7 +38,7 @@ Repo URL Needed
 
 ---
 
-8) **Gigas DNR**        
+7) **Gigas DNR**        
 [Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
 [Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
