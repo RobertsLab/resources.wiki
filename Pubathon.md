@@ -38,6 +38,11 @@ Repo URL Needed
 
 ---
 
+8) **Gigas DNR**        
+[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
+[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal: Marine Ecological Progress Series  
 
 10) **Geoduck Transcriptome**        
 repo-URL: https://osf.io/3xf6m/     
@@ -67,14 +72,7 @@ repo-URL: https://github.com/sr320/paper-Cvirg-oil
 (Chionoecetes bairdi)** (Grace)      
 [Working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit?usp=sharing)     
 repo-URL: https://github.com/grace-ac/paper-bitter-crab       
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
-
-8) **Gigas DNR**        
-[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
-[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)      
-
-    
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  
 
 10) **Virginica gonad methylation**     
 [Working draft](https://docs.google.com/document/d/1gOMJrnhs4D-jCKWlJK2tm0Z27IrSqMkmc7K1pDBmqi0/edit?usp=sharing)
