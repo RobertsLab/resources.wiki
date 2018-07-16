@@ -55,7 +55,11 @@ MD5 = 9258398f554493e08fdc30e9c1409864
 
 Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
 
+## Transcriptome:
 
+* [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta)
+
+MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ---
 
