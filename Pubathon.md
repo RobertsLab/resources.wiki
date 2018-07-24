@@ -8,8 +8,7 @@ _list of papers_
 [reviews](https://docs.google.com/document/d/1jP-tGtASOIXAhJzVOlDjTGCSbfICgLwehGyYg1GDHUA/edit)      
 Journal: JSR
 
-4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
-[Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
+4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_    [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
