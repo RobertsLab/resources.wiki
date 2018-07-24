@@ -26,9 +26,10 @@ Repo (URL needed)
 
 
 13) **2016 Temperature treated C.gigas larvae**      
-[Early Draft](https://docs.google.com/document/d/1taIeD9-HTINlhKcrIP2rxFfFxERP8PTNoQ5IVZTYY3E/edit)    
+[Early Draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)    
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
 
 14) **Oly DNA methylation and population structure.**      
 Sam    
