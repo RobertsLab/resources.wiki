@@ -25,6 +25,9 @@ Repo (URL needed)
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
+2) **Olympia Oyster WGBS**    
+[Draft](https://github.com/sr320/paper-oly-wgbs/blob/master/submission/Narrative.Rmd)
+
 13) **2016 Temperature treated C.gigas larvae**      
 [Early Draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)    
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
