@@ -11,33 +11,31 @@ Journal: JSR
 4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  
 [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
 12) **Oyster larval proteomics - 2015** (Grace...?)         
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 1) **Geoduck epigenetics and genome sequencing**  
 1-[Authorea](https://www.authorea.com/users/73479/articles/117835-environmental-memory-through-dynamic-dna-methylation-provides-acclimatization-of-geoduck-clams-to-ocean-acidification/_show_article)    
 2-[Draft (Overleaf)](https://www.overleaf.com/15293056rgdshqfrqgfk#/57888783/)  
 Repo (URL needed)  
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
 13) **2016 Temperature treated C.gigas larvae**      
 [Early Draft](https://docs.google.com/document/d/1taIeD9-HTINlhKcrIP2rxFfFxERP8PTNoQ5IVZTYY3E/edit)    
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 14) **Oly DNA methylation and population structure.**      
 Sam    
 [Early Draft (Overleaf)](https://www.overleaf.com/16135925qbdtzpstyyzy#/61679427/)    
 Repo URL Needed       
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress:R1-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-
----
 
 7) **Gigas DNR**        
 [Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
