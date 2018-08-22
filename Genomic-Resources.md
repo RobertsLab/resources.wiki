@@ -66,7 +66,11 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
+* [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
+MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
+
+Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
 ---
 
 # _Panopea generosa_
