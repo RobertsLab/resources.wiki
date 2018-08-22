@@ -67,6 +67,14 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome:    
 
+* [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
+
+MD5 = de0958fec4b9f8845babf3717ce7168c
+
+ of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
+
+
+
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
 MD5 = cd5fa3821e7ce54541320d5b26ad324b
