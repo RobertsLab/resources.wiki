@@ -3,7 +3,9 @@ Here we try to compile genomic resources such that they are readily available an
 
 # _Crassostrea gigas_
 
+## Genome:
 
+## Genome Feature Tracks
 
 ---
 
@@ -24,7 +26,7 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 
 
-### Genome Feature Tracks
+## Genome Feature Tracks
 
 
 
@@ -60,6 +62,10 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta)
 
 MD5 = 9da3242af2be0463051ec7e1f39b2593
+
+
+## Genome Feature Tracks
+
 
 ---
 
@@ -109,7 +115,7 @@ Manuscript: https://doi.org/10.1371/journal.pone.0074196
 
 
 
-#### Transcriptome:
+## Transcriptome:
 
  [QPX_transcriptome_v1_clean.fasta](http://eagle.fish.washington.edu/cnidarian/QPX_transcriptome_v1_clean.fasta)
 
