@@ -71,7 +71,7 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 MD5 = de0958fec4b9f8845babf3717ce7168c
 
- of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
+ Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
 
 
 
