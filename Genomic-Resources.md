@@ -73,6 +73,13 @@ MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
 
 
+* [Olurida_v081.all.gff](http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff)  : `http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff`
+
+MD5 = 2116e8a52b522a498fce88e82be3326b
+
+Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/08/08/genome-annoation-olympia-oyster-genome-annotation-results-02/)
+
+
 ---
 
 # _Panopea generosa_
