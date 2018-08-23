@@ -26,3 +26,9 @@ _See also [Purchase Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnE
 ## Histology 
 
 - [Histology database](https://docs.google.com/spreadsheets/d/1BIbDleJPEiKrmx7JwNIPwg2pM-thuZ39upmenldx4pA/edit#gid=0) _includes information on blocks and slides_
+
+## Primer Databases
+
+- [PrimerDatabase](https://docs.google.com/spreadsheets/d/14m2kkFhxcoKWWIGoAD_7VOVsAg9wilME2UcSLqfnqLI/edit?usp=sharing&authkey=CP736rQK): Descriptive Google Sheet of primers.
+
+- [Primer Stocks](https://docs.google.com/spreadsheets/d/1Tu1c9mzJFjL2vN5xwQctRLGQhLRNB0heha5ZQMrNsOA/edit?usp=sharing): Google Sheets workbook of primer stock tube storage locations within FTR 213 -20<sup>o</sup>C freezer.
