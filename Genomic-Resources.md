@@ -13,6 +13,10 @@ MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 ## Genome Feature Tracks
 
+* [Crassostrea_gigas.oyster_v9.40.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3`
+
+
+
 ---
 
 # _Crassostrea virginica_
