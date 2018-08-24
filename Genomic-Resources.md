@@ -7,7 +7,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa`
 
-MD5 = 
+MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 
 
