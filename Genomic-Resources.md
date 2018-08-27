@@ -131,6 +131,12 @@ MD5 = 69b72a27bd565c0de732fec7dc8c2e4e
 
 Derived from _Olurida_v081.all.gff_
 
+
+## IGV Sessions
+
+`https://raw.githubusercontent.com/sr320/nb-2018/master/O_lurida/analyses/0827_igv_session.xml` comment: split full Maker out
+
+
 ---
 
 # _Panopea generosa_
