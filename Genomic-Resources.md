@@ -112,9 +112,24 @@ MD5 = 518bfb0b00a63cdf1a37b49472d746ce
 
 Derived from _Olurida_v081.all.gff_
 
+* [Olurida_v081.est2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff`
+
+MD5 = fc829d1b22b649ca7692f77b57b4833b
+
+Derived from _Olurida_v081.all.gff_
+
+* [Olurida_v081.repeatrunner.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff`
+
+MD5 = 0ea4dfb59c3a8b81144f330e06ddf117
+
+Derived from _Olurida_v081.all.gff_
 
 
+* [Olurida_v081.repeatmasker.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff`
 
+MD5 = 69b72a27bd565c0de732fec7dc8c2e4e
+
+Derived from _Olurida_v081.all.gff_
 
 ---
 
