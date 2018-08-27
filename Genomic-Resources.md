@@ -80,7 +80,7 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
-* [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
+* [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
 MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 
