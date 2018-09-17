@@ -16,6 +16,9 @@ Journal: JSR
 5) **Hatchery Microbiome**   - Emma     
 [Working Draft](https://docs.google.com/document/d/1amaNX86VUDcXi0UGzgmHYt8QVe6fSuVcT1oYohlFCDM/edit?ts=5b918dab)
 
+5) **Geoduck pH proteomic**   - Emma     
+[Working Draft](https://docs.google.com/document/d/1mqRv-o27dJ7rvVW-QWemBVMR5pZHhTkUmkt4oRRhMpo/edit?ts=5b9189c6#)
+
 
 12) **Oyster larval proteomics - 2015**  -   _Grace_            
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
