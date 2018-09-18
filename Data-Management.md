@@ -12,15 +12,15 @@ Students must take care that protocols and methods are employed to ensure that d
 
 
 # Backup and Storage     
-Primary should be stored in several locations with canonical versions on Owl (see below).
+Primary should be stored in several locations with canonical versions on Gannet (see below).
 
 Data, including intermediate analysis, needs to have a url. This most often means it will live on a Network Attached Storage Device (NAS; aka a server).
 
-Owl is a Synology DS1812+ NAS with a Synology DX513-2 extension unit:
+Gannet is a Synology RS3618xs NAS :
 
-- DS1812+ uses 4TB HDDs (n = 8) & DX513-2 uses 8TB HDDs (n =5)
+- RS3618xs uses 8TB HDDs (n = 6; expandable to n = 12)
 
-## Data on Owl is backed up in the following ways:
+## Data on Gannet is backed up in the following ways:
 
 - #### Synology Hybrid RAID
 
@@ -28,35 +28,28 @@ Owl is a Synology DS1812+ NAS with a Synology DX513-2 extension unit:
     - Allows for up to two concurrent HDD failures before data loss occurs
 
 
-- #### Owl/web folder
+- #### Gannet/web folder
 
-    - One-way sync from Owl to [UW Google Drive](https://drive.google.com/open?id=0BzKkDWZ6tIK4eXV4VFB3VHN2ZUk) via the Synology Cloud Sync app.
+    - One-way sync from Gannet to [UW Google Drive](https://drive.google.com/open?id=0BzKkDWZ6tIK4eXV4VFB3VHN2ZUk) via the Synology Cloud Sync app.
     - Backup frequency: Daily
     - Access: Public (read-only)
 
 
-- #### Owl/nightingales folder
-    - One-way sync from Owl to [Amazon Glacier](https://aws.amazon.com/glacier/) via the Synology Glacier Backup app.
-    - Backup frequency: Weekly
-    - Access: Private (requires Amazon AWS credentials)
+## Daily Data on Gannet
 
 
+Using the Gannet NAS to store your data:
 
-## Daily Data on Owl
-
-
-Using the Owl NAS to store your data:
-
-1. Ask Steven or Sam to generate a user account for you. A folder will be created for you in: ```owl/web/``` Ask Steven/Sam for the name of the folder, as well as your username and password.
-2. Upload data to your Owl web folder:
-    1. Navigate to <http://owl.fish.washington.edu/>
+1. Ask Steven or Sam to generate a user account for you. A folder will be created for you in: ```gannet/web/``` Ask Steven/Sam for the name of the folder, as well as your username and password.
+2. Upload data to your Gannet web folder:
+    1. Navigate to <http://gannet.fish.washington.edu/>
     2. Click on `Web Browser login`.
         1. If it's your first time visiting this page, your browser will present you with a warning about an insecure site or bad certificate. That's OK. Click on the option to add an exception for this site.
     3. Enter username and password. (NOTE: If it's your first time accessing your account, please change your password by clicking on the silhouette in the upper right corner, then "Personal" in the dropdown menu).
     4. Navigate to File Station > web > your_folder (If you don't see the File Station icon, click on the icon of four squares in the upper left corner and select File Station from the subsequent menu).
-    5. Click-and-drag files from your computer to your ```owl/web``` folder.
+    5. Click-and-drag files from your computer to your ```gannet/web``` folder.
 
-Files that you have uploaded to your_folder are publicly viewable: http://owl.fish.washington.edu/your_folder
+Files that you have uploaded to your_folder are publicly viewable: http://gannet.fish.washington.edu/your_folder
 
 You can use the URLs for your files for linking in your notebook.
 
@@ -105,7 +98,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 ## Proteomics Data Management Plan
 
 **Raw Data**    
-1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/ These data are organized by species, then by mass spectrometer run date (e.g. YYYY-MM-DD). For each run date, all `RAW` files (including blanks, sample, and QC files) should be included in the directory with their original names. Inside of the YYYY-MM-DD directory there **should be a Readme file with the following information**: Description of each file (eg. treatment, blank, etc), experimental design, link to more information. 
+1) As sequencing facility provides data, files are downloaded to our local NAS (owl), in the root `phainopepla` directory.  http://owl.fish.washington.edu/phainopepla/ These data are organized by species, then by mass spectrometer run date (e.g. YYYY-MM-DD). For each run date, all `RAW` files (including blanks, sample, and QC files) should be included in the directory with their original names. Inside of the YYYY-MM-DD directory there **should be a Readme file with the following information**: Description of each file (eg. treatment, blank, etc), experimental design, link to more information.
 
 2) The [Spreadsheet](https://docs.google.com/spreadsheets/d/151KPj22gf1M11otKwLfFbSjfZrY2zXDKUE1N3_mopyw/edit?usp=sharing) is then updated. Each "mass spectrometer run date" will be a new row in the sheet.
 
@@ -118,7 +111,7 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 
 1) Before histology cassettes are sent off for processing, fill out the [Histology-databank](https://docs.google.com/spreadsheets/d/1BIbDleJPEiKrmx7JwNIPwg2pM-thuZ39upmenldx4pA/edit#gid=0) with all relevant information at the sample(tissue) level. Reserve space for blocks and slides by adding block-location and slide-location information. Each sample should have a `unique-sample-ID` which is experiment-date_organism-label_tissue.
 
-2) After histology blocks are returned, photograph blocks and slides and label such that the location of each sample(tissue) can be readily understood. 
+2) After histology blocks are returned, photograph blocks and slides and label such that the location of each sample(tissue) can be readily understood.
 
 3) Image each sample(tissue). Use the following convention for saving images: FULLTIMESTAMP-[unique-sample-ID]-[magnification].jpeg. All images should be stored in the proper species directory at http://owl.fish.washington.edu/hesperornis/
 
