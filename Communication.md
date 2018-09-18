@@ -17,8 +17,6 @@ A critical form of lab communication is via [RobertsLab/resources GitHub Issues]
 ### Lab Meetings
 We generally have weekly lab meetings. These can be attended in person or remotely via video/audio chat. Steven will post link(s) for joining the chats in the [Roberts Lab Google+ Community](https://plus.google.com/u/0/communities/113620706114893538778) and/or in the event on the [Roberts Lab Google Calendar](https://calendar.google.com/calendar/embed?src=mrc305%40gmail.com&ctz=America/Los_Angeles). All lab meetings are recorded and archived.
 
-### Gitter
-We also have a [Gitter](https://gitter.im/RobertsLab/Lobby) chat room. As of this posting (20170808), it is something that is rarely used, but may be useful for project-specific repo discussions in the future. Feel free to test it out!
 
 ### Slack
-We have a [Slack team](genefish.slack.com) as well. Similar to Gitter, we rarely use it, but we are willing to dive into it deeper.
+We have a [Slack team](genefish.slack.com) as well. Currently not used.
