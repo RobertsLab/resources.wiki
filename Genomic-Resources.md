@@ -5,7 +5,21 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome:
 
+* [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa`
+
+MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
+
+
+
 ## Genome Feature Tracks
+
+* [Crassostrea_gigas.oyster_v9.40.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3`
+
+MD5 = 90a747fbc94a0a9225c43f75cc40b9db
+
+* [Crassostrea_gigas.oyster_v9.40.abinitio.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3`
+
+MD5 = c2a8c388f5a8afb22a115d61dee3dda0
 
 ---
 
@@ -37,7 +51,22 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 * [C_virginica-3.0_intron.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_intron.bed`
 
-* [C_virginica-3.0_CG-motif.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed` ; MD5 = f88c171bccf45a6f3afcf455b6be810f
+* [C_virginica-3.0_CG-motif.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed`      
+
+MD5 = f88c171bccf45a6f3afcf455b6be810f
+
+* [C_virginica-3.0_TE-all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff`      
+
+MD5 = d0d81fc6cf7525bc2c61984bee23521b    
+
+[Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
+
+* [C_virginica-3.0_TE-Cg.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-Cg.gff`      
+
+MD5 = 83cd753c171076464fee1165b7e1c6ba
+
+[Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
+
 
 ---
 
@@ -66,7 +95,7 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
-* [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
+* [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
 MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 
@@ -78,6 +107,49 @@ Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.
 MD5 = 2116e8a52b522a498fce88e82be3326b
 
 Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/08/08/genome-annoation-olympia-oyster-genome-annotation-results-02/)
+
+* [Olurida_v081.protein2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff`
+
+MD5 = a152bf7401fa1a5158c0c6a14c2add9
+
+Derived from _Olurida_v081.all.gff_
+
+* [Olurida_v081.blastx.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff`
+
+MD5 = 35596fa126fbd234c0b1e9311d5d8abc
+
+Derived from _Olurida_v081.all.gff_
+
+
+* [Olurida_v081.blastn.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff`
+
+MD5 = 518bfb0b00a63cdf1a37b49472d746ce
+
+Derived from _Olurida_v081.all.gff_
+
+* [Olurida_v081.est2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff`
+
+MD5 = fc829d1b22b649ca7692f77b57b4833b
+
+Derived from _Olurida_v081.all.gff_
+
+* [Olurida_v081.repeatrunner.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff`
+
+MD5 = 0ea4dfb59c3a8b81144f330e06ddf117
+
+Derived from _Olurida_v081.all.gff_
+
+
+* [Olurida_v081.repeatmasker.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff`
+
+MD5 = 69b72a27bd565c0de732fec7dc8c2e4e
+
+Derived from _Olurida_v081.all.gff_
+
+
+## IGV Sessions
+
+`https://raw.githubusercontent.com/sr320/nb-2018/master/O_lurida/analyses/0827_igv_session.xml` comment: split full Maker out
 
 
 ---
