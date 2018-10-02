@@ -175,6 +175,15 @@ BisSNP          fastqc_0.11.7                 last-658                        nc
 blastdb         gsl                           lib                             PBSuite_15.8.24        RNAMMER             test
 ```
 
+```
+/usr/bin
+R
+```
+
+```
+/opt/microsoft/ropen/3.4.3/lib64/R/bin/R
+```
+
 ----
 ### Computer: roadrunner  
 #### OS: Ubuntu 16.04  
@@ -193,6 +202,11 @@ Bismark    BSMap                         IGVTools        Log-Log4perl-1.49      
 ```
 /usr/bin
 cutadapt
+R
+```
+
+```
+/opt/microsoft/ropen/3.4.3/lib64/R/bin/R
 ```
 ---
 ### Computer: Mox (Hyak)
