@@ -111,6 +111,8 @@ MD5 = 2116e8a52b522a498fce88e82be3326b
 
 Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/08/08/genome-annoation-olympia-oyster-genome-annotation-results-02/)
 
+* [Olurida_v081.all.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.sorted.gff)  :  `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.sorted.gff`
+
 * [Olurida_v081.protein2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff`
 
 MD5 = a152bf7401fa1a5158c0c6a14c2add9
