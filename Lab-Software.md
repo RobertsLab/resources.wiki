@@ -208,6 +208,11 @@ R
 ```
 /opt/microsoft/ropen/3.4.3/lib64/R/bin/R
 ```
+
+##### [JBrowse Genome Viewer v1.15.4](https://jbrowse.org/)
+
+http://roadrunner.fish.washington.edu/jbrowse/
+
 ---
 ### Computer: Mox (Hyak)
 #### OS: Red Hat Enterprise 7.2 ([login nodes](https://github.com/RobertsLab/hyak_mox/wiki/Node-Types#login-node))
