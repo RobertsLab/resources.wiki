@@ -2,11 +2,10 @@
 
 Here is the procedure for purchases. Generally, we are shifting to have SAFS admin staff handling purchasing as default (SAFS Purchasing Form). 
 
-### 1. Submit initial request as [GitHub Issue](https://github.com/RobertsLab/resources/issues).
-  1. Please be sure to add the "Purchasing" label to the issue
-  2. Provide link(s) to desired product(s)
+### 1. Submit initial request in `#purchasing` channel on Slack.
+  1. Provide link(s) to desired product(s)
       - University of Washington preferred vendors should always be given priority (i.e. don't default to buying from Amazon.com)
-  3. Purchasing approval will be confirmed by Steven and he will provide the appropriate budget number to use
+  2. Purchasing approval will be confirmed by Steven and he will provide the appropriate budget number & name to use
 
 ### 2. Fill and submit appropriate form(s).
 
@@ -16,8 +15,8 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
 
   1. Fill out the following fields:
       
-      - Budget
-      
+      - Budget & Budget Name
+ 
       - Date Desired
       
       - Ordered By
@@ -32,7 +31,7 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
       
       - Required fields in table at bottom
       
-   2. Have Steven sign the ```Authorization``` field.
+   2. Have Steven sign the ```Authorization``` field by submitting form on `#purchasing` channel on Slack. 
    
    3. <a name="SubmitRequest"></a> Email completed form to Lisa Smith (or print and put in mailbox in FHS116).
 
@@ -58,8 +57,7 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
 
 - Each row represents an order submitted to a single vendor; list all items, quantities, and catalogue numbers in a single cell for a given order.
 
-### 4. Close GitHub Issue from Step 1.
-### 5. Receiving Orders
+### 4. Receiving Orders
 
 1. Compare contents of box(es) and compare to packing slips.
 2. Sign and date all packing slips.
