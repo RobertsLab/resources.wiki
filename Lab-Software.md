@@ -177,11 +177,7 @@ blastdb         gsl                           lib                             PB
 
 ```
 /usr/bin
-R
-```
-
-```
-/opt/microsoft/ropen/3.4.3/lib64/R/bin/R
+R (Microsoft Open R 3.5.1)
 ```
 
 ----
@@ -202,11 +198,7 @@ Bismark    BSMap                         IGVTools        Log-Log4perl-1.49      
 ```
 /usr/bin
 cutadapt
-R
-```
-
-```
-/opt/microsoft/ropen/3.4.3/lib64/R/bin/R
+R (Microsoft Open R 3.5.1)
 ```
 
 ##### [JBrowse Genome Viewer v1.15.4](https://jbrowse.org/)
