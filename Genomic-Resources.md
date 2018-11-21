@@ -98,6 +98,13 @@ MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
+* [Olurida_v081-ks-blastn](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff`
+
+MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
+
+Gene track developed from blasting Silliman big transcriptome to genome.
+
+
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
 MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
