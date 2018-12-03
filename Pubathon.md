@@ -26,7 +26,7 @@ Journal: JSR
 
 1) **Geoduck epigenetics and genome sequencing**  
 1-[Authorea](https://www.authorea.com/users/73479/articles/117835-environmental-memory-through-dynamic-dna-methylation-provides-acclimatization-of-geoduck-clams-to-ocean-acidification/_show_article)    
-2-[Draft (Overleaf)](https://www.overleaf.com/15293056rgdshqfrqgfk#/57888783/)  
+2-[Draft - Genome Sequencing (G Docs)](https://docs.google.com/document/d/1qPZfx9BQE8TOiQ_KIAriDcIsQENnngYVaWhYCGQy2SY/edit?usp=sharing)  
 Repo (URL needed)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
