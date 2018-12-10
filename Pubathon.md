@@ -2,6 +2,11 @@
 _list of papers_
 
 
+1) **Geoduck epigenetics and genome sequencing**  
+1-[Authorea](https://www.authorea.com/users/73479/articles/117835-environmental-memory-through-dynamic-dna-methylation-provides-acclimatization-of-geoduck-clams-to-ocean-acidification/_show_article)    
+2-[Draft - Genome Sequencing (G Docs)](https://docs.google.com/document/d/1qPZfx9BQE8TOiQ_KIAriDcIsQENnngYVaWhYCGQy2SY/edit?usp=sharing)  
+Repo (URL needed)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
 [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
@@ -17,12 +22,6 @@ _list of papers_
 
 12) **Oyster larval proteomics - 2015**  -   _Grace_            
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
-
-1) **Geoduck epigenetics and genome sequencing**  
-1-[Authorea](https://www.authorea.com/users/73479/articles/117835-environmental-memory-through-dynamic-dna-methylation-provides-acclimatization-of-geoduck-clams-to-ocean-acidification/_show_article)    
-2-[Draft - Genome Sequencing (G Docs)](https://docs.google.com/document/d/1qPZfx9BQE8TOiQ_KIAriDcIsQENnngYVaWhYCGQy2SY/edit?usp=sharing)  
-Repo (URL needed)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
@@ -42,32 +41,17 @@ Repo URL Needed
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
-7) **Gigas DNR**        
-[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
-[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
-[reviews](https://docs.google.com/document/d/1dD2MAVqWWR4CLrTz4n_l4Oa81JdTvm8CDDTdd9qzRQI/edit)    
-Journal: Marine Ecological Progress Series  
-
-10) **Geoduck Transcriptome**        
-repo-URL: https://osf.io/3xf6m/     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
-
 2) **Geoduck Outplant, pH/DNR**   
 [Working Draft](https://docs.google.com/document/d/1LEzRkAWbgG62Ju3qxKnpDVLUAPlknxGWsARVRzEzvMg/edit?usp=sharing)   
 [Repo](https://github.com/RobertsLab/Paper-DNR-Geoduck-Proteomics)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-3) **Polydora risk to WA aquaculture**   
-[Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 4) **2018 Oly experiment**  
 [Working Draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Temperature)    
 
-5) **Response of DNA methylation to experimental transplantation in _Porites astreoides_**
-_Repo coming soon_
+
 
 6) **Oil Exposure and DNA methylation in oysters**    
 repo-URL: https://github.com/sr320/paper-Cvirg-oil   
@@ -89,7 +73,10 @@ repo-URL: https://github.com/grace-ac/paper-bitter-crab
 [Repo](https://github.com/RobertsLab/paper-gigas-metaanalysis)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
 
+5) **Response of DNA methylation to experimental transplantation in _Porites astreoides_**
+_Repo coming soon_
 
+---
 
 1) **Adult low pH exposure influences larval abundance in Pacific oysters (_Crassostrea gigas_)**  - _Yaamini_     
 [Working draft](https://docs.google.com/document/d/1r7N2d_ax8xp5slTgn43E3bmih3lBB8-eQmfg0ICs6Fo/edit#)     
@@ -98,8 +85,23 @@ repo-URL: https://github.com/grace-ac/paper-bitter-crab
 [reviews](https://docs.google.com/document/d/1jP-tGtASOIXAhJzVOlDjTGCSbfICgLwehGyYg1GDHUA/edit)      
 Journal: JSR
 
+7) **Gigas DNR**        
+[Working draft](https://docs.google.com/document/d/1giP16iXWPE7oDSNI7fyLV3p_1jqsXuuxlH7cJQAwhLM/edit#heading=h.rqehjwme14cw)    
+[Repo](https://github.com/RobertsLab/paper-gigas-DNR-proteomics)       
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+[reviews](https://docs.google.com/document/d/1dD2MAVqWWR4CLrTz4n_l4Oa81JdTvm8CDDTdd9qzRQI/edit)    
+Journal: Marine Ecological Progress Series  
 
 
+3) **Polydora risk to WA aquaculture**   
+[Working Draft](https://docs.google.com/document/d/1EPa0o8SRgIHp6u-T6nzoPgN7LyeyE1XykMOVw9p8z-c/edit?usp=sharing)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+
+
+10) **Geoduck Transcriptome**        
+repo-URL: https://osf.io/3xf6m/     
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 ---
 
 # Pub-a-thon 2017
@@ -137,7 +139,7 @@ repo-URL:
 draft: [googledoc](https://docs.google.com/document/d/1DdXcX2yvFB89unKV2nFdXAwYnq4cOUz5OdmsHLkYXL0/edit)   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)       
 Submission - Book Chapter    
-   
+
 
 ---
 4) **Puget Sound Oly Larval Performance**  
@@ -243,7 +245,7 @@ draft: [on GoogleDocs](https://docs.google.com/document/d/11DGq91_NVYl-h0tKXBdTm
 8) **Oly Pop Gen (2bRAD - BS)**      
 repo-URL:    
 draft:    
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg) 
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
 ---
 
 
@@ -276,7 +278,7 @@ repo-URL:https://github.com/sr320/supp-geoduck-proteomics
 draft:         
 preprint: https://doi.org/10.1101/094615   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)     
-Journal: Journal of Proteome Research 
+Journal: Journal of Proteome Research
 
 ---
 
