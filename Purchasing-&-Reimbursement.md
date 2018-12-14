@@ -79,6 +79,12 @@ It is recommended that the form and receipt are combined into a single PDF and e
 
 Upon receipt, Lisa will often confirm she has submitted the request in 1-2 business days.
 
+Fill out [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
+
+- Spreadsheet is organized by date ordered.
+
+- Each row represents an order submitted to a single vendor; list all items, quantities, and catalogue numbers in a single cell for a given order.
+
 ---
 
 # Travel Reimbursement
