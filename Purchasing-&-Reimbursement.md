@@ -75,7 +75,9 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
 
 Complete [this form](http://gannet.fish.washington.edu/seashell/snaps/new_ereimbursement_form_.pdf) and attach copies of receipts.
 
-It is recommended that the form and receipt are combined into a single PDF and email to Lisa Smith. Lisa will often confirm she has submitted the request in 1-2 business days.
+
+It is recommended that the form and receipt are combined into a single PDF and emailed to Lisa Smith. You will need to have Steven sign the form, preferably via Slack.
+Lisa will often confirm she has submitted the request in 1-2 business days.
 
 ---
 
