@@ -75,9 +75,18 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
 
 Complete [this form](http://gannet.fish.washington.edu/seashell/snaps/new_ereimbursement_form_.pdf) and attach copies of receipts.
 
+It is recommended that the form and receipt are combined into a single PDF and emailed to Lisa Smith. You will need to first have Steven sign the form, preferably via Slack.   
 
-It is recommended that the form and receipt are combined into a single PDF and emailed to Lisa Smith. You will need to have Steven sign the form, preferably via Slack.
-Lisa will often confirm she has submitted the request in 1-2 business days.
+Upon receipt, Lisa will often confirm she has submitted the request in 1-2 business days.
 
 ---
+
+# Travel Reimbursement
+
+Complete [this form](http://gannet.fish.washington.edu/seashell/snaps/Newest-Travel-Worksheet_-10-21-13.pdf) and attach copies of receipts if required.
+
+Note for local travel you should provide a map that shows distance in miles. 
+
+It is recommended that the form and receipt are combined into a single PDF and emailed to Robyn Brooks. You will need to first have Steven sign the form, preferably via Slack.   
+
 
