@@ -1,4 +1,4 @@
-# Roberts Lab Purchasing
+# SAFS Purchasing
 
 Here is the procedure for purchases. Generally, we are shifting to have SAFS admin staff handling purchasing as default (SAFS Purchasing Form). 
 
@@ -67,3 +67,15 @@ Here is the procedure for purchases. Generally, we are shifting to have SAFS adm
 3. Put packing slips in designated main office inbox (FSH 116).
 4. Indicate date order was received in [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing)
 4. Add lab storage location of item(s) to appropriate fields in [Roberts Lab Purchasing Log](https://docs.google.com/spreadsheets/d/1DHXiiEzWhh0XHnEMvKz4TX10e69ErOWHv5Jo-ouk6x8/edit?usp=sharing) <em>and</em> [Roberts Lab Inventory](https://github.com/RobertsLab/onboarding/wiki/Lab-Inventory) Google Sheets. <em>NOTE:</em> If a chemical, the chemical also needs to be added to [MyChem inventory](https://cspc.admin.washington.edu/mychem/uwnetid/home/greeting.aspx).
+
+
+---
+
+# Personal Purchases (reimbursed by SAFS Budget)
+
+Complete [this form](http://gannet.fish.washington.edu/seashell/snaps/new_ereimbursement_form_.pdf) and attach copies of receipts.
+
+It is recommended that the form and receipt are combined into a single PDF and email to Lisa Smith. Lisa will often confirm she has submitted the request in 1-2 business days.
+
+---
+
