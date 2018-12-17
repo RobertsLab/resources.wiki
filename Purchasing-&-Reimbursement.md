@@ -93,6 +93,6 @@ Complete [this form](http://gannet.fish.washington.edu/seashell/snaps/Newest-Tra
 
 Note for local travel you should provide a map that shows distance in miles. 
 
-It is recommended that the form and receipt are combined into a single PDF and emailed to Robyn Brooks. You will need to first have Steven sign the form, preferably via Slack.   
+It is recommended that the form and receipt are combined into a single PDF and emailed to Robyn Brooks (brooksr@uw.edu). You will need to first have Steven sign the form, preferably via Slack.   
 
 
