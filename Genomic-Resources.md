@@ -93,16 +93,22 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Olurida_transcriptome_v10.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_transcriptome_v10.fasta)
 
-MD5 = cd2d94e2ebd2545f6b2a7eb0172a5476
+  * MD5 = cd2d94e2ebd2545f6b2a7eb0172a5476
 
-- [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html).
+  * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-- [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
+  * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
 
-* [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta)
+* [Olurida_genes_v10.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff) `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff`
 
-MD5 = 9da3242af2be0463051ec7e1f39b2593
+  * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
+  * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
+
+
+* [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta) `http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta`
+
+  MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
