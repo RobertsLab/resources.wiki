@@ -105,6 +105,10 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
   * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
 
+  * Subsetting produced in the following fashion:
+
+    `awk '{ if ($3 == "gene") print $0 }' 20181127_oly_genome_snap02.all.renamed.gff > Olurida_genes_v10.gff`
+
 
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta) `http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta`
 
