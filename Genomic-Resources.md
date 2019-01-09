@@ -91,15 +91,15 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 ## Transcriptome:
 
-* [Olurida_transcriptome_v10.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_transcriptome_v10.fasta)
+* [Olurida_transcriptome_v11.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_transcriptome_v11.fasta) `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_transcriptome_v11.fasta`
 
-  * MD5 = cd2d94e2ebd2545f6b2a7eb0172a5476
+  * MD5 = 298325c9ab1e4dcc5d81f011524a7beb
 
   * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
   * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
 
-* [Olurida_genes_v10.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff) `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff`
+* [Olurida_genes_v11.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v11.gff) `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff`
 
   * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
@@ -107,7 +107,7 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
   * Subsetting produced in the following fashion:
 
-    `awk '{ if ($3 == "gene") print $0 }' 20181127_oly_genome_snap02.all.renamed.gff > Olurida_genes_v10.gff`
+    ` awk '{ if ($3 == "gene") print $0 }' 20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff > Olurida_genes_v11.gff`
 
 
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta) `http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta`
