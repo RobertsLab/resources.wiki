@@ -118,64 +118,49 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Olurida_v081-ks-blastn](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff`
 
-MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
+  MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
 
-Gene track developed from blasting Silliman big transcriptome to genome.
+  Gene track developed from blasting Silliman big transcriptome to genome.
 
 
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
-MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
+  MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 
-Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
-
-
-* [Olurida_v081.all.gff](http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff)  : `http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff`
-
-MD5 = 2116e8a52b522a498fce88e82be3326b
-
-Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/08/08/genome-annoation-olympia-oyster-genome-annotation-results-02/)
-
-* [Olurida_v081.all.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.sorted.gff)  :  `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.sorted.gff`
-
-* [Olurida_v081.protein2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff`
-
-MD5 = a152bf7401fa1a5158c0c6a14c2add9
-
-Derived from _Olurida_v081.all.gff_
-
-* [Olurida_v081.blastx.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff`
-
-MD5 = 35596fa126fbd234c0b1e9311d5d8abc
-
-Derived from _Olurida_v081.all.gff_
+  Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
 
 
-* [Olurida_v081.blastn.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff`
+* [Olurida_v81.all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff`
 
-MD5 = 518bfb0b00a63cdf1a37b49472d746ce
+  [Originally named file](https://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
 
-Derived from _Olurida_v081.all.gff_
+  MD5 = 298325c9ab1e4dcc5d81f011524a7beb
 
-* [Olurida_v081.est2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff`
+  Output from running Maker. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-MD5 = fc829d1b22b649ca7692f77b57b4833b
+* []()``
 
-Derived from _Olurida_v081.all.gff_
+  MD5 =
 
-* [Olurida_v081.repeatrunner.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff`
+  Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-MD5 = 0ea4dfb59c3a8b81144f330e06ddf117
+  Derived from _Olurida_v81.all.gff_
 
-Derived from _Olurida_v081.all.gff_
+  * []()``
 
+    MD5 =
 
-* [Olurida_v081.repeatmasker.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatmasker.sorted.gff`
+    Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-MD5 = 69b72a27bd565c0de732fec7dc8c2e4e
+    Derived from _Olurida_v81.all.gff_
 
-Derived from _Olurida_v081.all.gff_
+    * []()``
 
+      MD5 =
+
+      Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+
+      Derived from _Olurida_v81.all.gff_
 
 ## IGV Sessions
 
