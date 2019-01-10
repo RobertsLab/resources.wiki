@@ -97,17 +97,7 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
   * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-  * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
-
-* [Olurida_genes_v11.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v11.gff) `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_genes_v10.gff`
-
-  * [Produced by one round of MAKER and two rounds of SNAP gene model training](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
-
-  * [New naming scheme generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
-
-  * Subsetting produced in the following fashion:
-
-    ` awk '{ if ($3 == "gene") print $0 }' 20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff > Olurida_genes_v11.gff`
+  * [New IDs generated with MAKER](https://robertslab.github.io/sams-notebook/2019/01/08/Annotation-Olurida_v081-MAKER-ID-Mapping.html)
 
 
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta) `http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta`
@@ -132,35 +122,59 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Olurida_v81.all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff`
 
-  [Originally named file](https://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
+  - [Originally named file](https://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
 
-  MD5 = 298325c9ab1e4dcc5d81f011524a7beb
+  - MD5 = 298325c9ab1e4dcc5d81f011524a7beb
 
-  Output from running Maker. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+  - Output from running Maker. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-* []()``
+* [Olurida_v081_CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_CDS.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_CDS.gff`
 
-  MD5 =
+  - MD5 = 6e98c4bf8d1deeca843ddaf981ef675b
 
-  Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-  Derived from _Olurida_v81.all.gff_
+  - Derived from _Olurida_v81.all.gff_
 
-  * []()``
+* [Olurida_v081_exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_exon.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_exon.gff`
 
-    MD5 =
+  - MD5 = 6745ee3335b4681f402b8c18527e8fc3
 
-    Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-    Derived from _Olurida_v81.all.gff_
+  - Derived from _Olurida_v81.all.gff_
 
-    * []()``
+* [Olurida_v081_five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_five_prime_UTR.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_five_prime_UTR.gff`
 
-      MD5 =
+  - MD5 = 4dd67101ce257f2b5ba95680ce538bde
 
-      Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
 
-      Derived from _Olurida_v81.all.gff_
+  - Derived from _Olurida_v81.all.gff_
+
+* [Olurida_v081_gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_gene.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_gene.gff`
+
+  - MD5 = ee4966b64d6bf118a9be6c831012bcbe
+
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+
+  - Derived from _Olurida_v81.all.gff_
+
+* [Olurida_v081_mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_mRNA.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_mRNA.gff`
+
+  - MD5 = a77fb84e50b418302254fb1ce46e035f
+
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+
+  - Derived from _Olurida_v81.all.gff_
+
+* [Olurida_v081_three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_three_prime_UTR.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_three_prime_UTR.gff`
+
+  - MD5 = 88349f4d1e08912347d8e6e556bde16f
+
+  - Output from running MAKER. Details in [Sam's Notebook](https://robertslab.github.io/sams-notebook/2018/11/27/Annotation-Olurida_v081-MAKER-on-Mox.html)
+
+  - Derived from _Olurida_v81.all.gff_
 
 ## IGV Sessions
 
