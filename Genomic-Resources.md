@@ -10,7 +10,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa`
 
-MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
+  - MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 
 
@@ -18,11 +18,11 @@ MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 * [Crassostrea_gigas.oyster_v9.40.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3`
 
-MD5 = 90a747fbc94a0a9225c43f75cc40b9db
+  - MD5 = 90a747fbc94a0a9225c43f75cc40b9db
 
 * [Crassostrea_gigas.oyster_v9.40.abinitio.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3`
 
-MD5 = c2a8c388f5a8afb22a115d61dee3dda0
+  - MD5 = c2a8c388f5a8afb22a115d61dee3dda0
 
 ---
 
@@ -34,7 +34,7 @@ MD5 = c2a8c388f5a8afb22a115d61dee3dda0
 
 * [Cvirginica_v300.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300.fa`
 
-MD5 = f9135e323583dc77fc726e9df2677a32
+  - MD5 = f9135e323583dc77fc726e9df2677a32
 
 
 
@@ -56,19 +56,19 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 * [C_virginica-3.0_CG-motif.bed](http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed) : `http://eagle.fish.washington.edu/Cvirg_tracks/C_virginica-3.0_CG-motif.bed`      
 
-MD5 = f88c171bccf45a6f3afcf455b6be810f
+  - MD5 = f88c171bccf45a6f3afcf455b6be810f
 
 * [C_virginica-3.0_TE-all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff`      
 
-MD5 = d0d81fc6cf7525bc2c61984bee23521b    
+  - MD5 = d0d81fc6cf7525bc2c61984bee23521b    
 
-[Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
+  - [Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
 
 * [C_virginica-3.0_TE-Cg.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-Cg.gff`      
 
-MD5 = 83cd753c171076464fee1165b7e1c6ba
+  - MD5 = 83cd753c171076464fee1165b7e1c6ba
 
-[Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
+  - [Details](http://onsnetwork.org/kubu4/2018/08/28/transposable-element-mapping-crassostrea-virginica-genome-cvirginica_v300-using-repeatmasker-4-07/)
 
 
 ---
@@ -79,15 +79,15 @@ MD5 = 83cd753c171076464fee1165b7e1c6ba
 
 * [Olurida_v081.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa`
 
-MD5 = 3ac56372bd62038f264d27eef0883bd3
+  - MD5 = 3ac56372bd62038f264d27eef0883bd3
 
-This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
+  - This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
 
 * [Olurida_v080.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa`
 
-MD5 = 9258398f554493e08fdc30e9c1409864
+  - MD5 = 9258398f554493e08fdc30e9c1409864
 
-Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
+  - Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
 
 ## Transcriptome:
 
@@ -102,22 +102,22 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta) `http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta`
 
-  MD5 = 9da3242af2be0463051ec7e1f39b2593
+  - MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 ## Genome Feature Tracks
 
 * [Olurida_v081-ks-blastn](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff`
 
-  MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
+  - MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
 
-  Gene track developed from blasting Silliman big transcriptome to genome.
+  - Gene track developed from blasting Silliman big transcriptome to genome.
 
 
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
-  MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
+  - MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 
-  Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
+  - Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
 
 
 * [Olurida_v81.all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff)`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.all.gff`
@@ -189,17 +189,17 @@ Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/La
 
 * [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
 
-MD5 = de0958fec4b9f8845babf3717ce7168c
+  - MD5 = de0958fec4b9f8845babf3717ce7168c
 
- Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
+   - Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
 
 
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
-MD5 = cd5fa3821e7ce54541320d5b26ad324b
+  - MD5 = cd5fa3821e7ce54541320d5b26ad324b
 
-Version of genome provided by Phase Genomics, with Hi-C added to 10X.
+  - Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
 
 
@@ -211,19 +211,19 @@ Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
 ## Genome:
 
- * [QPX_v017.fasta](http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta) : `http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta`
+* [QPX_v017.fasta](http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta) : `http://eagle.fish.washington.edu/QPX_genome/QPX_v017.fasta`
 
-CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
+  - CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
 
 * [QPX_v017.fasta](https://ndownloader.figshare.com/files/3085550) : `https://ndownloader.figshare.com/files/3085550`
 
-CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
+  - CLC v5.1 Mismatch cost = 2; Perform scaffolding = Yes; Mapping mode = Map reads back to contigs (slow); Deletion cost = 3; Similarity fraction = 0.9; Length fraction = 0.8; Insertion cost = 3; Update contigs = Yes; Automatic word size = Yes; Minimum contig length = 10000; Automatic bubble size = Yes; input: filtered_QPX_DNA_GTGAAA_L001_R1 trimmed.
 
 * [QPX_v015.fasta](https://doi.org/10.1371/journal.pone.0074196.s001) : `https://doi.org/10.1371/journal.pone.0074196.s001`
 
 >De novo assembly was performed with Genomics Workbench v. 5.0 (CLC Bio, Germany) on quality trimmed sequences with the following parameters: mismatch cost = 2, deletion cost = 3, similarity fraction = 0.9, insertion cost = 3, length fraction = 0.8 and minimum contig size of 100 bp for genomic data and 200 bp for transcriptomic data. In order to remove ribosomal RNA sequences from the transcriptome data, consensus sequences were compared to the NCBI nt database using the BLASTn algorithm [59]. Sequences with significant matches (9) were removed and not considered in subsequent analyses.
 
-Manuscript: https://doi.org/10.1371/journal.pone.0074196
+  - Manuscript: https://doi.org/10.1371/journal.pone.0074196
 
 
 
@@ -233,6 +233,6 @@ Manuscript: https://doi.org/10.1371/journal.pone.0074196
 
  [QPX_transcriptome_v1_clean.fasta](http://eagle.fish.washington.edu/cnidarian/QPX_transcriptome_v1_clean.fasta)
 
-QPX_Transcriptome v2.1
-
+> QPX_Transcriptome v2.1
+>
 Subset of version 1 (v1) that only includes sequences with e-value < 1E-20. Based on Swiss-Prot blastx output, all sequences are oriented 5' - 3'. nucleotides between stop codons; minimum size 200.
