@@ -38,6 +38,9 @@ Computer specs:
 Due to the initial steep learning curve, we have a dedicated wiki to document how to use Mox:
 - [Mox Wiki](https://github.com/RobertsLab/hyak_mox/wiki)
 
+### Printers
+You can send print jobs wirelessly to the Brother MFC7460DN printer in rm 209. First, download the [printer driver software](https://support.brother.com/g/b/downloadtop.aspx?c=us&lang=en&prod=mfc7460dn_all) to your computer. Next, add the printer via system preferences-> printers and scanners for Mac or settings-> devices -> printers and scanners for Windows. You'll need to enter the IP address of the printer which is listed on the [Roberts Lab Computers spreadsheet](https://docs.google.com/spreadsheets/d/1mtIITcjqZVEQtynYZFdOdx51uXTiXP7Jvvzv_SnWCDY/edit#gid=0). For Mac, you may need to change the 'Use' drop down menu: choose 'select software' and select 'Brother MFC-7460DN CUPS'. 
+
 ### Software
 To limit clutter on this page, we've assembled a list of software currently installed on each lab computer (including our Mox node):
 - [Lab Software](https://github.com/RobertsLab/resources/wiki/Lab-Software)
