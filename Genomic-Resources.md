@@ -182,7 +182,7 @@ Derived from _Olurida_v081.all.gff_
 * [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) : 
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta`
 
-  - Version of 070 containing contigs >10Kbp ()
+  - Version of 070 containing contigs >10Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
 
   - MD5 = 35b6b653b543ebb7f3631e68523ab595
 
@@ -190,7 +190,7 @@ Derived from _Olurida_v081.all.gff_
 * [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) : 
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta`
 
-  - Version of 070 containing contigs >30Kbp ()
+  - Version of 070 containing contigs >30Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
 
   - MD5 = ce81a0fc127e6cc0cbf216eb85b87749
 
