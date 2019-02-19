@@ -174,11 +174,25 @@ Derived from _Olurida_v081.all.gff_
 
 * [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
 
-MD5 = de0958fec4b9f8845babf3717ce7168c
+- Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
 
- Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
+- MD5 = de0958fec4b9f8845babf3717ce7168c
 
 
+* [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) : 
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta`
+
+- Version of 070 containing contigs >10Kbp ()
+
+- MD5 = 35b6b653b543ebb7f3631e68523ab595
+
+
+* [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) : 
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta`
+
+- Version of 070 containing contigs >30Kbp ()
+
+- MD5 = ce81a0fc127e6cc0cbf216eb85b87749
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
