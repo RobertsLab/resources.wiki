@@ -79,21 +79,24 @@ MD5 = 83cd753c171076464fee1165b7e1c6ba
 
 * [Olurida_v081.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa`
 
-MD5 = 3ac56372bd62038f264d27eef0883bd3
+  - MD5 = 3ac56372bd62038f264d27eef0883bd3
 
-This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
+  - This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
+
+  - FastA Index : 
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa.fai`
 
 * [Olurida_v080.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa`
 
-MD5 = 9258398f554493e08fdc30e9c1409864
+  - MD5 = 9258398f554493e08fdc30e9c1409864
 
-Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
+  - Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
 
 ## Transcriptome:
 
 * [Olurida_transcriptome_v3.fasta](http://eagle.fish.washington.edu/cnidarian/Olurida_transcriptome_v3.fasta)
 
-MD5 = 9da3242af2be0463051ec7e1f39b2593
+  - MD5 = 9da3242af2be0463051ec7e1f39b2593
 
 
 ## Genome Feature Tracks
