@@ -10,7 +10,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa`
 
-MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
+  - MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 
 
@@ -18,11 +18,14 @@ MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
 * [Crassostrea_gigas.oyster_v9.40.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.gff3`
 
-MD5 = 90a747fbc94a0a9225c43f75cc40b9db
+  - MD5 = 90a747fbc94a0a9225c43f75cc40b9db
 
 * [Crassostrea_gigas.oyster_v9.40.abinitio.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40.abinitio.gff3`
 
-MD5 = c2a8c388f5a8afb22a115d61dee3dda0
+  - MD5 = c2a8c388f5a8afb22a115d61dee3dda0
+
+* [Crassostrea_gigas.oyster_v9.40_mRNA.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.40_mRNA.gff3)
+  - ```grep "mRNA" Crassostrea_gigas.oyster_v9.40.gff3 > Crassostrea_gigas.oyster_v9.40_mRNA.gff3```
 
 ---
 
