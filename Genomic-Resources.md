@@ -104,23 +104,31 @@ MD5 = 83cd753c171076464fee1165b7e1c6ba
 
 ## Genome Feature Tracks
 
+* [Olurida_v081.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.mRNA.gff`
+
+  - MD5 = a77fb84e50b418302254fb1ce46e035f
+
+  - Derived from fully annotated genome: [20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff](http://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
+
+  - ```awk '$3 == "mRNA" {print}' 20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff > Olurida_v081.mRNA.gff```
+
 * [Olurida_v081-ks-blastn](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff`
 
-MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
+  - MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
 
-Gene track developed from blasting Silliman big transcriptome to genome.
+  - Gene track developed from blasting Silliman big transcriptome to genome.
 
 
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
-MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
+  - MD5 = 977fd7cdb460cd0b9df5e875e1e880ea
 
-Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
+  - Transposable Element track - more details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/07/03/transposable-element-mapping-olympia-oyster-genome-assembly-olurida_v081-using-repeatmasker-4-07/), including a [summary table](http://owl.fish.washington.edu/Athaliana/20180702_oly_repeatmasker_Cgigas/Olurida_v081.fa.tbl).
 
 
 * [Olurida_v081.all.gff](http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff)  : `http://owl.fish.washington.edu/Athaliana/20180807_wqmaker_run_oly_02/Olurida_v081.all.gff`
 
-MD5 = 2116e8a52b522a498fce88e82be3326b
+  - MD5 = 2116e8a52b522a498fce88e82be3326b
 
 Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kubu4/2018/08/08/genome-annoation-olympia-oyster-genome-annotation-results-02/)
 
@@ -128,28 +136,28 @@ Output from running Maker. Details in [Sam's Notebook](http://onsnetwork.org/kub
 
 * [Olurida_v081.protein2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.protein2genome.sorted.gff`
 
-MD5 = a152bf7401fa1a5158c0c6a14c2add9
+  - MD5 = a152bf7401fa1a5158c0c6a14c2add9
 
-Derived from _Olurida_v081.all.gff_
+  - Derived from _Olurida_v081.all.gff_
 
 * [Olurida_v081.blastx.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastx.sorted.gff`
 
-MD5 = 35596fa126fbd234c0b1e9311d5d8abc
+  - MD5 = 35596fa126fbd234c0b1e9311d5d8abc
 
-Derived from _Olurida_v081.all.gff_
+  - Derived from _Olurida_v081.all.gff_
 
 
 * [Olurida_v081.blastn.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.blastn.sorted.gff`
 
-MD5 = 518bfb0b00a63cdf1a37b49472d746ce
+  - MD5 = 518bfb0b00a63cdf1a37b49472d746ce
 
-Derived from _Olurida_v081.all.gff_
+  - Derived from _Olurida_v081.all.gff_
 
 * [Olurida_v081.est2genome.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.est2genome.sorted.gff`
 
-MD5 = fc829d1b22b649ca7692f77b57b4833b
+  - MD5 = fc829d1b22b649ca7692f77b57b4833b
 
-Derived from _Olurida_v081.all.gff_
+  - Derived from _Olurida_v081.all.gff_
 
 * [Olurida_v081.repeatrunner.sorted.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.repeatrunner.sorted.gff`
 
