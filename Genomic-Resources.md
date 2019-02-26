@@ -214,6 +214,13 @@ Derived from _Olurida_v081.all.gff_
 
   - Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
+## Genome Feature Tracks
+
+* [Pgenerosa_v071_snap02.renamed.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff`
+
+  - MD5 = 2778a3f268040a0b533fa086c6979fd2
+
+  - ```awk '$3 == "mRNA" {print}' Pgenerosa_v071_snap02.all.renamed.gff > Pgenerosa_v071_snap02.renamed.mRNA.gff```
 
 ## Transcriptome:
 
