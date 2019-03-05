@@ -83,7 +83,7 @@ MD5 = 83cd753c171076464fee1165b7e1c6ba
 
   - This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
 
-  - FastA Index : 
+  - FastA Index :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa.fai`
 
 * [Olurida_v080.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa`
@@ -177,12 +177,12 @@ Derived from _Olurida_v081.all.gff_
 
 * [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
 
-  - Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k MP library alignment.
+  - Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k Mate-Pair library alignment.
 
   - MD5 = de0958fec4b9f8845babf3717ce7168c
 
 
-* [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) : 
+* [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta`
 
   - Version of 070 containing contigs >10Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
@@ -190,7 +190,7 @@ Derived from _Olurida_v081.all.gff_
   - MD5 = 35b6b653b543ebb7f3631e68523ab595
 
 
-* [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) : 
+* [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta`
 
   - Version of 070 containing contigs >30Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
