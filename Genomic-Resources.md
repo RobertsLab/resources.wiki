@@ -53,10 +53,10 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 
 ## Bisulfite Genome:
 
-- []() :
-``
-  -
-  -
+- [Cvirginica_v300_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300_bisulfite.tar.gz) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Cvirginica_v300_bisulfite.tar.gz`
+  - Gzipped tarball of bisulfite genome for use with Bismark
+  - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-C.virginica-Bisulfite-Genome-wit-Bismark-on-Mox.html)
 
 
 ## Genome Feature Tracks
