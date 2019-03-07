@@ -229,10 +229,20 @@ Derived from _Olurida_v081.all.gff_
 
 ## Bisulfite Genome:
 
-  - []() :
-  ``
-    -
-    -
+  - [Pgenerosa_v070_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_bisulfite.tar.gz) :
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_bisulfite.tar.gz`
+    - Gzipped tarball of bisulfite genome for use with Bismark
+    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-Geoduck-Bisulfite-Genomes-with-Bismark-on-Mox.html)
+
+  - [Pgenerosa_v071_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_bisulfite.tar.gz) :
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_bisulfite.tar.gz`
+    - Gzipped tarball of bisulfite genome for use with Bismark
+    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-Geoduck-Bisulfite-Genomes-with-Bismark-on-Mox.html)
+
+  - [Pgenerosa_v073_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073_bisulfite.tar.gz) :
+    `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073_bisulfite.tar.gz`
+    - Gzipped tarball of bisulfite genome for use with Bismark
+    - Creation details [here]()
 
 ## Genome Feature Tracks
 
