@@ -12,6 +12,13 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
+## Bisulfite Genome:
+
+  - [Crassostrea_gigas.oyster_v9.dna_sm.toplevel_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel_bisulfite.tar.gz) :
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel_bisulfite.tar.gz`
+
+    - Gzipped tarball of bisulfite genome for use with Bismark
+    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-C.gigas-Bisulfite-Genome-with-Bismark-on-Mox.html)
 
 
 ## Genome Feature Tracks
@@ -44,6 +51,12 @@ MD5 = f9135e323583dc77fc726e9df2677a32
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
 
 
+## Bisulfite Genome:
+
+- []() :
+``
+  -
+  -
 
 
 ## Genome Feature Tracks
@@ -213,6 +226,13 @@ Derived from _Olurida_v081.all.gff_
   - MD5 = cd5fa3821e7ce54541320d5b26ad324b
 
   - Version of genome provided by Phase Genomics, with Hi-C added to 10X.
+
+## Bisulfite Genome:
+
+  - []() :
+  ``
+    -
+    -
 
 ## Genome Feature Tracks
 
