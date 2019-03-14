@@ -194,16 +194,20 @@ jupyter (with R Kernel)
 
 ```
 /home/shared
-alpaca     BisSNP                        bwa-0.7.17      jellyfish-2.2.6         meraculous-2.2.5       parallel-20180422  RepeatMasker-4.0.7  SOAPdenovo2-r241
-anaconda3  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1     kallisto_linux-v0.43.1  Meraculous-v2.2.5      PBSuite_15.8.24    rmblast_2.6.0       tmp
-bin        bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7  kmergenie-1.7044        MultiQC                pecan              samtools-1.6        TrimGalore-0.4.5
-Bismark    BSMap                         IGVTools        Log-Log4perl-1.49       ncbi-blast-2.6.0+-src  pyfaidx-0.5.3.1    samtools-1.8        wgs-assembler
+alpaca     BisSNP                        bwa-0.7.17      jellyfish-2.2.6         meraculous-2.2.5       ncbi-blast-2.7.1+-src  pyfaidx-0.5.3.1     samtools-1.8
+anaconda3  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1     kallisto_linux-v0.43.1  Meraculous-v2.2.5      parallel-20180422      RepeatMasker-4.0.7  SOAPdenovo2-r241
+bin        bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7  kmergenie-1.7044        MultiQC                PBSuite_15.8.24        rmblast_2.6.0       TrimGalore-0.4.5
+Bismark    BSMap                         IGVTools        Log-Log4perl-1.49       ncbi-blast-2.6.0+-src  pecan                  samtools-1.6        wgs-assembler
 ```
 
 ```
 /usr/bin
 cutadapt
 R (Microsoft Open R 3.5.1)
+```
+```
+/home/shared/anaconda3/bin
+jupyter (with R Kernel)
 ```
 
 ##### [JBrowse Genome Viewer v1.15.4](https://jbrowse.org/)
