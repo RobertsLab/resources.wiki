@@ -114,12 +114,20 @@ Here we try to compile genomic resources such that they are readily available an
 
   - This is `v080` with only contigs > 1000bp. Details of how `v080` was reduced found [here](https://github.com/sr320/nb-2018/blob/master/O_lurida/04-Pbjelly-10k-mapping.ipynb).
 
-  - FastA Index :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa.fai`
+  - FastA index (```samtools faidx```)
+
+    - [Olurida_v081.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa.fai) :
+    `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.fa.fai`
+
 
 * [Olurida_v080.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa`
 
   - MD5 = 9258398f554493e08fdc30e9c1409864
+
+  - FastA index (```samtools faidx```)
+
+    - [Olurida_v080.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa.fai) :
+    `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v080.fa.fai`
 
   - Also known as `pbjelly_sjw_01`. Details found [here](https://github.com/sr320/LabDocs/blob/master/jupyter_nbs/sam/20171130_emu_pbjelly.ipynb), though confirmation would be good.
 
@@ -220,6 +228,11 @@ Derived from _Olurida_v081.all.gff_
 
   - MD5 = de0958fec4b9f8845babf3717ce7168c
 
+  - FastA index (```samtools faidx```)
+
+    - [Pgenerosa_v070.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa.fai) :
+    `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa.fai`
+
 
 * [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta`
@@ -228,6 +241,11 @@ Derived from _Olurida_v081.all.gff_
 
   - MD5 = 35b6b653b543ebb7f3631e68523ab595
 
+  - FastA index (```samtools faidx```)
+
+    - [Pgenerosa_v071.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta.fai) :
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta.fai`
+
 
 * [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta`
@@ -235,6 +253,12 @@ Derived from _Olurida_v081.all.gff_
   - Version of 070 containing contigs >30Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
 
   - MD5 = ce81a0fc127e6cc0cbf216eb85b87749
+
+  - FastA index (```samtools faidx```)
+
+    - [Pgenerosa_v073.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai) :
+  http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai``
+
 
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
@@ -271,7 +295,7 @@ Derived from _Olurida_v081.all.gff_
 
 * [Pgenerosa_transcriptome_v5.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_transcriptome_v5.fasta) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_transcriptome_v5.fasta`
 
-MD5 = 5a21424ecbc88c3b01daefe56bed79da
+  - MD5 = 5a21424ecbc88c3b01daefe56bed79da
 
 Transcriptome generated from various libaries - details [here](https://robertslab.github.io/sams-notebook/2018/09/04/transcriptome-assembly-geoduck-rnaseq-data.html)
 
