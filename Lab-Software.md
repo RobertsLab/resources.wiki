@@ -165,19 +165,24 @@ trinity (2.3.2)
 
 ```
 /home/shared
-abacus          bowtie2-2.3.4.1-linux-x86_64  hmmer-2.3                       macau                  pecan               samtools-1.8     tmhmm-2.0c
-BerkleyDB       bsmap                         hmmer-3.1b2-linux-intel-x86_64  methpipe               pitchfork           SGE6.2u5p2       TransDecoder-3.0.1
-bin             BUSCO_v1.22                   igvtools                        MethylExtract_1.9.1    ProtDigSim          share            TrimGalore-0.4.5
-Bismark         comet                         include                         miniconda2             proteowiz           signalp-4.1      Trimmomatic-0.36
-Bismark-0.19.1  doc                           jellyfish-2.2.6                 MSFileReader           ReAdW               SparseAssembler  trinityrnaseq-Trinity-v2.4.0
-bissnp          etc                           kallisto                        MultiQC                RepeatMasker-4.0.7  sra-toolkit      Trinotate-3.0.2
-BisSNP          fastqc_0.11.7                 last-658                        ncbi-blast-2.6.0+-src  rmblast_2.6.0       src              var
-blastdb         gsl                           lib                             PBSuite_15.8.24        RNAMMER             test
+abacus          bowtie2-2.3.4.1-linux-x86_64  hmmer-2.3                       lib                  ncbi-blast-2.6.0+-src  ReAdW                       samtools-1.8     tmhmm-2.0c
+BerkleyDB       bsmap                         hmmer-3.1b2-linux-intel-x86_64  macau                nseg                   RECON-1.08                  seqkit.v0.9.3    TransDecoder-3.0.1
+bin             BUSCO_v1.22                   igvtools                        methpipe             PBSuite_15.8.24        RepeatMasker-4.0.7          SGE6.2u5p2       TrimGalore-0.4.5
+Bismark         comet                         include                         MethylExtract_1.9.1  pecan                  RepeatModeler-open-1.0.11   share            Trimmomatic-0.36
+Bismark-0.19.1  doc                           isb-2.6.0+-changes-vers2.patch  miniconda2           pitchfork              RepeatScout-1.0.5           signalp-4.1      trinityrnaseq-Trinity-v2.4.0
+bissnp          etc                           jellyfish-2.2.6                 miniconda3           ProtDigSim             rmblast_2.6.0               SparseAssembler  trinityrnaseq-Trinity-v2.8.4
+BisSNP          fastqc_0.11.7                 kallisto                        MSFileReader         proteowiz              RNAMMER                     sra-toolkit      Trinotate-3.0.2
+blastdb         gsl                           last-658                        MultiQC              pyfaidx-0.5.5.2        salmon-0.11.3-linux_x86_64  src              var
 ```
 
 ```
 /usr/bin
 R (Microsoft Open R 3.5.1)
+```
+
+```
+/home/shared/miniconda3/bin
+jupyter (with R Kernel)
 ```
 
 ----
