@@ -2,6 +2,29 @@
 
 ### WSG Bracket
 
+a) **Hatchery Microbiome**   - _Emma_     
+[Working Draft](https://docs.google.com/document/d/1amaNX86VUDcXi0UGzgmHYt8QVe6fSuVcT1oYohlFCDM/edit?ts=5b918dab)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+b) **Geoduck pH proteomic**   - _Emma_     
+[Working Draft](https://docs.google.com/document/d/1mqRv-o27dJ7rvVW-QWemBVMR5pZHhTkUmkt4oRRhMpo/edit?ts=5b9189c6#)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+c) **Oyster larval proteomics - 2015**  -   _Grace_            
+[Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+d) **2016 Temperature treated C.gigas larvae**   - _Shelly_   
+[Draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)      
+[Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)      
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+extra) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
+[Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
+[Repo](https://github.com/laurahspencer/O.lurida_Stress)     
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+
 
 ---
 # Pub-a-thon 2018
@@ -14,30 +37,10 @@ _list of papers_
 Repo (URL needed)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-4) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
-[Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
-[Repo](https://github.com/laurahspencer/O.lurida_Stress)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
-
-5) **Hatchery Microbiome**   - Emma     
-[Working Draft](https://docs.google.com/document/d/1amaNX86VUDcXi0UGzgmHYt8QVe6fSuVcT1oYohlFCDM/edit?ts=5b918dab)
-
-5) **Geoduck pH proteomic**   - Emma     
-[Working Draft](https://docs.google.com/document/d/1mqRv-o27dJ7rvVW-QWemBVMR5pZHhTkUmkt4oRRhMpo/edit?ts=5b9189c6#)
-
-
-12) **Oyster larval proteomics - 2015**  -   _Grace_            
-[Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)        
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
 2) **Olympia Oyster WGBS**    
 [Draft](https://github.com/sr320/paper-oly-wgbs/blob/master/submission/Narrative.Rmd)
-
-13) **2016 Temperature treated C.gigas larvae**      
-[Early Draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)    
-[Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
 14) **Oly DNA methylation and population structure.**      
