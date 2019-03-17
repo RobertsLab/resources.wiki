@@ -1,6 +1,6 @@
-# Pub-a-thon 2018
+# Pub-a-thon 2019
 
-## WSG Bracket
+### WSG Bracket
 
 
 ---
