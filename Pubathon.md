@@ -7,7 +7,7 @@ a) **Hatchery Microbiome**   - _Emma_
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 b) **Geoduck pH proteomic**   - _Emma_     
-[Working Draft](https://docs.google.com/document/d/1mqRv-o27dJ7rvVW-QWemBVMR5pZHhTkUmkt4oRRhMpo/edit?ts=5b9189c6#)    
+[Working Draft](https://docs.google.com/document/d/11pOiGF-3NL0828pshievVehNDCFLDO1A879tIx4wJJk/edit?usp=sharing)    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 c) **Oyster larval proteomics - 2015**  -   _Grace_            
