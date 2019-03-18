@@ -19,7 +19,7 @@ d) **2016 Temperature treated C.gigas larvae**   - _Shelly_
 [Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-extra) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
+e) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
 [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
