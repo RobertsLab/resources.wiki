@@ -93,6 +93,10 @@ Geneious (5.3.6)
 ### Computer: ostrich  
 #### OS: OS X (10.11.6)  
 
+Anaconda3 (with R kernel and rpy2 for jupyter)
+
+     path = /Users/Shared/anaconda3
+
 FastQC (0.11.5)
 
      path = /Users/Shared/bioinformatics/FastQC/
