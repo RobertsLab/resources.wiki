@@ -15,9 +15,12 @@ c) **Oyster larval proteomics - 2015**  -   _Grace_
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 d) **2016 Temperature treated C.gigas larvae**   - _Shelly_   
-[Draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)      
-[Repo](https://github.com/kaitlynrm/paper-2016-C.gigas-larvae)      
+[Working Draft](https://docs.google.com/document/d/1OusRSi9W5qLRcc3nuJm-kyQYrTQb7yPFiCBtqZIKNpQ/edit?usp=sharing)      
+[Shelly's Repo (ASCA on avg NSAF values, proportions test and fold change analysis on total num spectra, network analysis)](https://github.com/shellytrigg/OysterSeedProject)
+[Kaitlyn's Repo (with clustering analysis)](https://github.com/kaitlynrm/OysterSeedProject)      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+[Rhonda's Repo (with original survival and development data, and initial analyses)](https://github.com/RobertsLab/project-pacific.oyster-larvae/tree/master/DDA_2016)
+[Rhonda's initial draft paper](https://docs.google.com/document/d/1sIwrquQW02dLlJmRnFe9TZRbyfmFUEQoyLej-O5a978/edit) and [Rhonda's other draft](https://docs.google.com/document/d/1oVgqsODHQFkRwsxuzcv_k-px6AaQ8Dg1w2x5XMOMmMI/edit)
 
 e) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
 [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
