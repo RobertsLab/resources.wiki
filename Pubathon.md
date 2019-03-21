@@ -27,7 +27,9 @@ e) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - 
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-
+d) **Oly larvae food and temp** - _Laura_     
+[draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)     
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 ---
 # Pub-a-thon 2018
