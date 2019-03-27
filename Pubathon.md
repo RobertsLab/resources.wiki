@@ -19,7 +19,7 @@ c) **Oyster larval proteomics - 2015**  -   _Grace_
 d) **2016 Temperature treated C.gigas larvae**   - _Shelly_   
 [Working Draft](https://docs.google.com/document/d/1OusRSi9W5qLRcc3nuJm-kyQYrTQb7yPFiCBtqZIKNpQ/edit?usp=sharing)      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
-[Clean Manuscript Repo](https://github.com/shellytrigg/paper-OysterSeed-TimeXTemp)
+[Clean Manuscript Repo](https://github.com/shellytrigg/paper-OysterSeed-TimeXTemp). 
 [Shelly's Repo (ASCA on NSAF values, proportions test and fold change analysis on total num spectra, network analysis)](https://github.com/shellytrigg/OysterSeedProject)        
 [Kaitlyn's Repo (with clustering analysis)](https://github.com/kaitlynrm/OysterSeedProject)           
 [Rhonda's Repo (with original survival and development data, and initial analyses)](https://github.com/RobertsLab/project-pacific.oyster-larvae/tree/master/DDA_2016)      
