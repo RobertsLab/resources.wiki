@@ -60,6 +60,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [GCF_002022765.2_C_virginica-3.0_genomic.fna](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz) : `ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/022/765/GCF_002022765.2_C_virginica-3.0/GCF_002022765.2_C_virginica-3.0_genomic.fna.gz`
 
+    - compressed version of `Cvirginica_v300.fa` (same files)
 
 ## Bisulfite Genomes:
 
@@ -68,10 +69,7 @@ Here we try to compile genomic resources such that they are readily available an
   - Gzipped tarball of bisulfite genome for use with Bismark
   - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-C.virginica-Bisulfite-Genome-wit-Bismark-on-Mox.html)
 
-- [GCF_002022765.2_C_virginica-3.0_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/GCF_002022765.2_C_virginica-3.0_bisulfite.tar.gz) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/GCF_002022765.2_C_virginica-3.0_bisulfite.tar.gz`
-    - Gzipped tarball of bisulfite genome for use with Bismark
-    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/03/12/Data-Management-Create-C.virginica-Bisulfite-Genome-with-Bismark-on-Mox.html)
+
 
 ## Genome Feature Tracks
 
