@@ -30,7 +30,7 @@ Gannet is a Synology RS3618xs NAS :
 
 - #### Gannet/web folder
 
-    - One-way sync from Gannet to [UW Google Drive](https://drive.google.com/open?id=0BzKkDWZ6tIK4eXV4VFB3VHN2ZUk) via the Synology Cloud Sync app.
+    - One-way sync from Gannet to [UW Google Drive](https://drive.google.com/open?id=1l0jc1Pj7gldNJRrfrM_Ld-T0it5LFyJG) via the Synology Cloud Sync app.
     - Backup frequency: Daily
     - Access: Public (read-only)
 
