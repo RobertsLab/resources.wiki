@@ -197,11 +197,12 @@ jupyter (with R Kernel)
 #### HDD Capacity: 1.8TB
 
 ```
-/home/shared
-alpaca     BisSNP                        bwa-0.7.17      jellyfish-2.2.6         meraculous-2.2.5       ncbi-blast-2.7.1+-src  pyfaidx-0.5.3.1     samtools-1.8
-anaconda3  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1     kallisto_linux-v0.43.1  Meraculous-v2.2.5      parallel-20180422      RepeatMasker-4.0.7  SOAPdenovo2-r241
-bin        bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7  kmergenie-1.7044        MultiQC                PBSuite_15.8.24        rmblast_2.6.0       TrimGalore-0.4.5
-Bismark    BSMap                         IGVTools        Log-Log4perl-1.49       ncbi-blast-2.6.0+-src  pecan                  samtools-1.6        wgs-assembler
+$/home/shared
+alpaca           bin                           bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7          kmergenie-1.7044   MultiQC                PBSuite_15.8.24     rmblast_2.6.0     TrimGalore-0.4.5
+anaconda3        Bismark-v0.17.0               BSMap                         IGVTools                Log-Log4perl-1.49  ncbi-blast-2.6.0+-src  pecan               samtools-1.6      wgs-assembler
+bbmap_38.44      BisSNP                        bwa-0.7.17                    jellyfish-2.2.6         meraculous-2.2.5   ncbi-blast-2.7.1+-src  pyfaidx-0.5.3.1     samtools-1.8
+bedtools-2.28.0  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1                   kallisto_linux-v0.43.1  Meraculous-v2.2.5  parallel-20180422      RepeatMasker-4.0.7  SOAPdenovo2-r241
+
 ```
 
 ```
