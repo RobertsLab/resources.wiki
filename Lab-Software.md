@@ -225,12 +225,22 @@ http://roadrunner.fish.washington.edu/jbrowse/
 
 ```
 $/gscratch/srlab/programs
-argparse         celera            GATK         MaSuRCA-3.2.3      networkx-1.11  pilon           redundans          smrtanalysis_2.3.0.140936.run     supernova-2.0.0
-argparse-1.4.0   decorator-4.0.11  gcc          Metassembler       networkx2      pitchfork       resources          snap                              tmhmm-2.0c
-bcl2fastq-v2.20  FastaIndex        get-pip.py   minimap            PBSuite        platanus_1.2.4  samtools-1.4       SOAPdenovo2                       transdecoder
-bowtie2-2.1.0    FastQC            git-sym      mummer             pecan          pyScaf          scripts            sqlite                            Trimmomatic-0.36
-bwa-0.7.15       gapcloser-1.12    hmmer-3.1b2  MUMmer3.23         perl           quast-4.5       setuptools-36.0.1  SSPACE-LongRead_v1-1              trinity
-canu             GARM_v0.7.5       last-852     ncbi-blast-2.6.0+  picard-2.9.1   racon           signalp-4.1        SSPACE-STANDARD-3.0_linux-x86_64  trinotate
+2bRAD_GATK		      busco-v3		git-sym			mdust					 perl			     samtools-1.4		       supernova-2.0.0
+argparse-1.4.0		      bwa-0.7.15	graphviz-2.40.1		megahit_v1.1.4_LINUX_CPUONLY_x86_64-bin  picard_2.18.4		     samtools-1.9		       tmhmm-2.0c
+Augustus-3.3.2		      bwa-0.7.17	hisat2-2.1.0		MetaGeneMark_linux_64_3.38		 picard-2.9.1		     scripts			       transdecoder
+bamtools-2.5.1		      canu		hmmer-2.3		Metassembler				 pigz-2.4		     seqtk-1.3			       TransDecoder-v5.3.0
+bbmap_38.34		      celera		hmmer-3.1b2		minimap					 pilon			     setuptools-36.0.1		       TransDecoder-v5.5.0
+bcftools-1.9		      cmake-3.12.1	hmmer-3.2.1		mummer					 pitchfork		     signalp-4.1		       TrimGalore-0.4.5
+bcl2fastq-v2.20		      cutadapt-1.16	htslib-1.9		MUMmer3.23				 platanus_1.2.4		     smrtanalysis_2.3.0.140936.run     Trimmomatic-0.36
+bedtools-2.27.1		      decorator-4.0.11	interproscan-5.31-70.0	ncbi-blast-2.6.0+			 pyfaidx-0.5.5.2	     snap			       Trinity-v2.8.3
+bin			      FastaIndex	jellyfish-2.2.10	ncbi-blast-2.8.1+			 pyScaf			     SOAPdenovo2		       Trinotate-v3.1.1
+Bismark-0.19.0		      FastQC-0.11.5	jsoncpp-1.8.4		ncbi-blast-2.8.1+_orginal		 quast-4.5		     SOAPec_bin_v2.03		       wtdbg-2.1_x64-linux
+Bismark-0.21.0		      gapcloser-1.12	kmergenie-1.7048	networkx-1.11				 racon			     SPAdes-3.13.0-Linux
+Bismark-0.21.0_dev	      GARM_v0.7.5	last-852		networkx2				 redundans		     SparseAssembler
+bowtie2-2.1.0		      GATK		likelybin-0.1.0		parallel-20180822			 resources		     sqlite
+bowtie2-2.3.4.1-linux-x86_64  gcc		maker-2.31.10		PBSuite					 RNAMMER-1.2		     SSPACE-LongRead_v1-1
+bsmap-2.89		      get-pip.py	MaSuRCA-3.2.3		pecan					 salmon-0.11.2-linux_x86_64  SSPACE-STANDARD-3.0_linux-x86_64
+
 ```
 
 
