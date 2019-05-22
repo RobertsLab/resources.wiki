@@ -86,6 +86,10 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = f88c171bccf45a6f3afcf455b6be810f
 
+  - Dead link in this Jupyter Notebook obscures details on how this was generated (via Galaxy):
+
+    - https://github.com/sr320/nb-2018/blob/master/C_virginica/22-CG-track.ipynb
+
 
 * [C_virginica-3.0_TE-all.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/C_virginica-3.0_TE-all.gff`      
 
