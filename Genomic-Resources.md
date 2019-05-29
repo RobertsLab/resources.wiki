@@ -295,6 +295,32 @@ Derived from _Olurida_v081.all.gff_
 
 ## Genome Feature Tracks
 
+* [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff`
+
+  - MD5 = 1c4e0bd30579798948c8e1e32c7052e3
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.CDS.gff```
+
+* [Pgenerosa_v070.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff`
+
+  - MD5 = 6ea9360ea24ddfc4ed07486547c3319e
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "exon" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.exon.gff```
+
+* [Pgenerosa_v070.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff`
+
+  - MD5 = cdb2fff32712dd4d9223dd8674b03a92
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.gene.gff```
+
+
+* [Pgenerosa_v070.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff`
+
+  - MD5 = 1a6e0f4d9e515fa2b7d84c07f66cd8da
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "mRNA" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.mRNA.gff```
+
+
 * [Pgenerosa_v071_snap02.renamed.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff`
 
   - MD5 = 2778a3f268040a0b533fa086c6979fd2
