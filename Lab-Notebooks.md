@@ -17,8 +17,6 @@ Grace Crandall:
 
 James Dimond: [ONS Network (Wordpress)](http://onsnetwork.org/jdimond)
 
-Megan Hintz: [Evernote](https://www.evernote.com/pub/meganhintz/labnotebook)
-
 Kaitlyn Mitchell: [genefish.wordpress.com](https://genefish.wordpress.com/author/kaitlynrm/)
 
 Laura Spencer: [GitHub](https://laurahspencer.github.io/LabNotebook/)
@@ -39,6 +37,9 @@ Mackenzie Gavery:
 Jake Heare:
 - [Blogspot](http://heareresearch.blogspot.com/)
 - [genefish.wikispaces.com](http://genefish.wikispaces.com/Jake%27s+Notebook)
+
+Megan Hintz:
+- [Evernote](https://www.evernote.com/pub/meganhintz/labnotebook)
 
 Dave Metzger:
 - [genefish.wikispaces.com](http://genefish.wikispaces.com/Dave%27s+Notebook)
