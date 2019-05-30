@@ -21,9 +21,11 @@ Kaitlyn Mitchell: [genefish.wordpress.com](https://genefish.wordpress.com/author
 
 Laura Spencer: [GitHub](https://laurahspencer.github.io/LabNotebook/)
 
+Shelly Trigg: [GitHub](https://shellytrigg.github.io/)
+
 Yaamini Venkataraman: [GitHub](https://yaaminiv.github.io/)
 
-Sam White: [ONS Network (Wordpress)](http://onsnetwork.org/kubu4/)
+Sam White: [GitHub](https://robertslab.github.io/sams-notebook/)
 
 ## ALUMNI NOTEBOOKS
 
