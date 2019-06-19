@@ -154,7 +154,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = a77fb84e50b418302254fb1ce46e035f
 
-  - Derived from fully annotated genome: [20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff](http://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
+  - Derived from fully annotated genome: [20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.sorted.gff](http://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.sorted.gff)
 
   - ```awk '$3 == "mRNA" {print}' 20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff > Olurida_v081.mRNA.gff```
 
