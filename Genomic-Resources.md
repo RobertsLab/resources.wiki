@@ -219,7 +219,7 @@ Here we try to compile genomic resources such that they are readily available an
   `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai`
 
 
-* [Pgenerosa_v074.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta`
+* [Pgenerosa_v074.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa`
 
   - Version of 070 containing 18 largest scaffolds ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/06/25/Data-Wrangling-FastA-Subsetting-of-Pgenerosa_v070.fa-Using-samtools-faidx.html))
 
@@ -227,7 +227,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   - FastA index (```samtools faidx```)
 
-    - [Pgenerosa_v074.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
+    - [Pgenerosa_v074.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
 
 
 
