@@ -216,20 +216,18 @@ Here we try to compile genomic resources such that they are readily available an
   - FastA index (```samtools faidx```)
 
     - [Pgenerosa_v073.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai) :
-  http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai``
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai`
 
 
-  * [Pgenerosa_v074.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta) :
-  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta`
+* [Pgenerosa_v074.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta`
 
-    - Version of 070 containing 18 largest scaffolds ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/06/25/Data-Wrangling-FastA-Subsetting-of-Pgenerosa_v070.fa-Using-samtools-faidx.html))
+  - Version of 070 containing 18 largest scaffolds ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/06/25/Data-Wrangling-FastA-Subsetting-of-Pgenerosa_v070.fa-Using-samtools-faidx.html))
 
-    - MD5 = 32976550b9030126c07920d5f2db179c
+  - MD5 = 32976550b9030126c07920d5f2db179c
 
-    - FastA index (```samtools faidx```)
+  - FastA index (```samtools faidx```)
 
-      - [Pgenerosa_v074.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta.fai) :
-    http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai``
+    - [Pgenerosa_v074.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
 
 
 
