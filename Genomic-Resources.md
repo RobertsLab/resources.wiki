@@ -219,6 +219,21 @@ Here we try to compile genomic resources such that they are readily available an
   http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai``
 
 
+  * [Pgenerosa_v074.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta) :
+  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta`
+
+    - Version of 070 containing 18 largest scaffolds ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
+
+    - MD5 = 
+
+    - FastA index (```samtools faidx```)
+
+      - [Pgenerosa_v074.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta.fai) :
+    http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fasta.fai``
+
+
+
+
 * [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
 
   - MD5 = cd5fa3821e7ce54541320d5b26ad324b
