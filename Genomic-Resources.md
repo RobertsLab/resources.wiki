@@ -187,6 +187,11 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = de0958fec4b9f8845babf3717ce7168c
 
+  - BUSCO scores:
+
+    - `C:84.2%[S:78.5%,D:5.7%],F:9.4%,M:6.4%,n:978`
+    - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/10/Genome-Assessment-BUSCO-Metazoa-on-Pgenerosa_v070-on-Mox.html)
+
   - FastA index (```samtools faidx```)
 
     - [Pgenerosa_v070.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa.fai) :
