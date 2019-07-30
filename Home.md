@@ -4,15 +4,13 @@ Welcome to the resources wiki! All content is available via the "Pages" links on
 
 [Chemical Standard Operating Protocols (SOP)](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
 
-Communication
-
-Computing Hardware
+[Computing Hardware](https://github.com/RobertsLab/resources/wiki/Computing-Hardware)
 
 [Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
 
-Digital Media
+[Digital Media](https://github.com/RobertsLab/resources/wiki/Digital-Media)
 
-Experiment Database
+[Experiment Database](https://github.com/RobertsLab/resources/wiki/Experiment-Database)
 
 External Communication
 
