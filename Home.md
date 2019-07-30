@@ -1,1 +1,1 @@
-Welcome to the resources wiki!
+Welcome to the resources wiki! All content is available via the "Pages" links on the right sidebar. 
