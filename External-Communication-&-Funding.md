@@ -21,7 +21,7 @@
 10. Plant and Animal Genome Conference. January, San Diego. 
 
 ### General conference funding for UW Students: 
-- [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/) 
+- [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/). $750 for North America, $1,000 for international. Can only receive once during degree.  
 - [UW Graduate School](https://grad.uw.edu/graduate-student-funding/funding-information-for-departments/awards-and-funding-resources/graduate-student-conference-travel-awards/). $300 for domestic, $500 for international.  SAFS provides matching funds. 
 
 # Posters 
