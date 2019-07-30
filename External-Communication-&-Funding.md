@@ -1,29 +1,20 @@
 # Conferences & pertinent travel grants 
 
-[National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). 
-- March, location changes annually 
-- Travel grant: [NSA Student Endowment Fund](https://www.shellfish.org/sef-student-presentation-and-travel-awards) 
+[National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). March, USA, location changes annually.  Travel grant: [NSA Student Endowment Fund](https://www.shellfish.org/sef-student-presentation-and-travel-awards) 
 
-[Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting](https://pcsga.org/annual-conferences/) 
-- September, PNW 
-- Travel grant: Apply for travel award upon submitting poster/presentation abstract. 
+[Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting](https://pcsga.org/annual-conferences/). September, PNW. Travel grant: Apply for travel award upon submitting poster/presentation abstract. 
 
-Aquaculture America (need to google link) 
-- February, location changes annually 
+Aquaculture America (need to google link). February, USA, location changes annually. 
 
-[Salish Sea Ecosystem Conference](https://wp.wwu.edu/salishseaconference/)
-- April, Washington or British Columbia  
+[Salish Sea Ecosystem Conference](https://wp.wwu.edu/salishseaconference/). April, Washington or British Columbia. 
 
-[Western Society of Naturalists](https://www.wsn-online.org/)
--  October/November, U.S. west coast 
-- [Student travel award](https://www.wsn-online.org/student-travel-award-applications/)
+[Western Society of Naturalists](https://www.wsn-online.org/). October/November, U.S. west coast. [Student travel award](https://www.wsn-online.org/student-travel-award-applications/). 
 
-[Association for the Sciences of Limnology and Oceanography (ASLO) Aquatic Sciences](https://www.aslo.org/page/meetings)
-- February/March, international 
+[Association for the Sciences of Limnology and Oceanography (ASLO) Aquatic Sciences](https://www.aslo.org/page/meetings). February/March, international. 
 
-[Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/)
+[Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/). August, USA, location changes annually. 
 
-[American Fisheries Society](https://fisheries.org/events/)
+[American Fisheries Society](https://fisheries.org/events/). Various subchapter meetings. 
 
 WA Sea Grant Conference for Shellfish Growers
 - March, Puget Sound (usually Alderbrook Resort) 
@@ -33,8 +24,7 @@ Plant and Animal Genome Conference
 
 General conference funding for UW Students: 
 - [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/) 
-- UW SAFS 
-- UW Graduate School 
+- [UW Graduate School](https://grad.uw.edu/graduate-student-funding/funding-information-for-departments/awards-and-funding-resources/graduate-student-conference-travel-awards/). $300 for domestic, $500 for international.  SAFS provides matching funds. 
 
 # Posters 
 - [How to print a poster](https://github.com/RobertsLab/resources/blob/master/protocols/poster-printing.md)
@@ -67,8 +57,11 @@ The following are sources of funding, and people in the Roberts Lab who previous
   - Michael Castagna Student Grant for Applied Research, $1,250
   - George R. Abbe Student Research Grant, $1,250 
 
+[Libbie H. Hyman Memorial Scholarship](http://sicb.org/grants/hyman/) 
+ - $1,840 towards invertebrate coursework or research at a field station (e.g. Friday Harbor Labs). Laura Spencer (2017)
+
 ## Undergraduate 
--  
+-  [Libbie H. Hyman Memorial Scholarship](http://sicb.org/grants/hyman/) - _see above_. 
 
 ## Postdoc
 - 
