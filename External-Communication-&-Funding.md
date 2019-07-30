@@ -1,33 +1,33 @@
 # Conferences & pertinent travel grants 
 
-1. [National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). 
+[National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). 
 - March, location changes annually 
 - Travel grant: [NSA Student Endowment Fund](https://www.shellfish.org/sef-student-presentation-and-travel-awards) 
 
-2. [Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting](https://pcsga.org/annual-conferences/) 
+[Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting](https://pcsga.org/annual-conferences/) 
 - September, PNW 
 - Travel grant: Apply for travel award upon submitting poster/presentation abstract. 
 
-3. Aquaculture America (need to google link) 
+Aquaculture America (need to google link) 
 - February, location changes annually 
 
-4. [Salish Sea Ecosystem Conference](https://wp.wwu.edu/salishseaconference/)
+[Salish Sea Ecosystem Conference](https://wp.wwu.edu/salishseaconference/)
 - April, Washington or British Columbia  
 
-5. [Western Society of Naturalists](https://www.wsn-online.org/)
+[Western Society of Naturalists](https://www.wsn-online.org/)
 -  U.S. west coast 
 - [Student travel award](https://www.wsn-online.org/student-travel-award-applications/)
 
-6. [Association for the Sciences of Limnology and Oceanography](https://www.aslo.org/page/meetings)  
+[Association for the Sciences of Limnology and Oceanography](https://www.aslo.org/page/meetings)  
 
-7. [Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/)
+[Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/)
 
-8. [American Fisheries Society](https://fisheries.org/events/)
+[American Fisheries Society](https://fisheries.org/events/)
 
-9. WA Sea Grant Conference for Shellfish Growers
+WA Sea Grant Conference for Shellfish Growers
 - March, Puget Sound (usually Alderbrook Resort) 
 
-10. Plant and Animal Genome Conference 
+Plant and Animal Genome Conference 
 - January, San Diego 
 
 General conference funding for UW Students: 
