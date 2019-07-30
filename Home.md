@@ -4,7 +4,7 @@ Welcome to the resources wiki! Use the following links to navigate to the page o
 
 - [Chemical Standard Operating Protocols (SOP)](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
 
-- [Computing Hardware](https://github.com/RobertsLab/resources/wiki/Computing-Hardware)
+- [Computing Hardware](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) - Computing resources we have available & links to help you begin learning. 
 
 - [Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
 
