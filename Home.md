@@ -12,7 +12,7 @@ Welcome to the resources wiki! Use the following table of contents to navigate t
 
 - [Experiment Database](https://github.com/RobertsLab/resources/wiki/Experiment-Database)
 
-- [External Communication](https://github.com/RobertsLab/resources/wiki/External-Communication)
+- [External Communication & Funding](https://github.com/RobertsLab/resources/wiki/External-Communication-&-Funding)
 
 - [Genomic Resources](https://github.com/RobertsLab/resources/wiki/Genomic-Resources)
 
