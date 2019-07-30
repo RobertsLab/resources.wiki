@@ -62,7 +62,7 @@ The following are sources of funding, and people in the Roberts Lab who previous
 - Recipients: Laura Spencer (2017), Yaamini Venkataraman (2017)
 
 [National Shellfisheries Association research grants](https://www.shellfish.org/student-members): 
-  - The Melbourne R. Carriker Student Research Grant, $1,250. Laura Spencer (2017)
+  - The Melbourne R. Carriker Student Research Grant, $1,250. Recipients: Laura Spencer (2017)
   - Michael Castagna Student Grant for Applied Research, $1,250
   - George R. Abbe Student Research Grant, $1,250 
 
@@ -73,8 +73,6 @@ The following are sources of funding, and people in the Roberts Lab who previous
 - 
 
 ## Grants for study abroad / internships 
-- [NSF Graduate Research Opportunity Worldwide (GROW)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504876); only available to NSF GRFP recipients. 
-  - Laura Spencer (2018) 
-- [Australia-Americas PhD Research Internship program](https://www.science.org.au/opportunities/travel/grants-and-exchange/2018-australia-americas-phd-research-internship-program)  
-  - Laura Spencer (2018) 
+- [NSF Graduate Research Opportunity Worldwide (GROW)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504876); only available to NSF GRFP recipients. Recipients: Laura Spencer (2018) 
+- [Australia-Americas PhD Research Internship program](https://www.science.org.au/opportunities/travel/grants-and-exchange/2018-australia-americas-phd-research-internship-program). Recipients: Laura Spencer (2018) 
 
