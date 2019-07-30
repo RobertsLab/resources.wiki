@@ -1,0 +1,80 @@
+# Conferences & pertinent travel grants 
+
+1. [National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). 
+- March, location changes annually 
+- Travel grant: [NSA Student Endowment Fund](https://www.shellfish.org/sef-student-presentation-and-travel-awards) 
+
+2. [Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting](https://pcsga.org/annual-conferences/) 
+- September, PNW 
+- Travel grant: Apply for travel award upon submitting poster/presentation abstract. 
+
+3. Aquaculture America (need to google link) 
+- February, location changes annually 
+
+4. [Salish Sea Ecosystem Conference](https://wp.wwu.edu/salishseaconference/)
+- April, Washington or British Columbia  
+
+5. [Western Society of Naturalists](https://www.wsn-online.org/)
+-  U.S. west coast 
+- [Student travel award](https://www.wsn-online.org/student-travel-award-applications/)
+
+6. [Association for the Sciences of Limnology and Oceanography](https://www.aslo.org/page/meetings)  
+
+7. [Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/)
+
+8. [American Fisheries Society](https://fisheries.org/events/)
+
+9. WA Sea Grant Conference for Shellfish Growers
+- March, Puget Sound (usually Alderbrook Resort) 
+
+10. Plant and Animal Genome Conference 
+- January, San Diego 
+
+General conference funding for UW Students: 
+- [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/) 
+- UW SAFS 
+- UW Graduate School 
+
+# Posters 
+- [How to print a poster](https://github.com/RobertsLab/resources/blob/master/protocols/poster-printing.md)
+- Traditional poster example HERE
+- Poster 2.0 example HERE 
+
+# Community Outreach & Education 
+- SEAS 
+- Ocean Inquiry Project 
+-  
+
+# Fellowships, Research Grants, & Travel Grants 
+The following are sources of funding, and people in the Roberts Lab who previously received them (with year)  
+
+## Graduate Student 
+
+[National Science Foundation Graduate Research Fellowship Program](https://www.nsfgrfp.org/) (NSF GRFP)
+- 3 years of stipend funding
+- Deadline: ~October annually 
+- **Prospective grad students can apply** 
+- Recipients: Laura Spencer (2016), Yaamini Venkataraman (2018) 
+
+[UW College of the Environment Hall Conservation Genetics Research Fund](https://environment.uw.edu/students/student-resources/scholarships-funding/graduate-scholarships-funding/hall-conservation-genetics-research-award/)
+- $6,000 to be used towards within one year of award.  
+- Deadline: ~March annually 
+- Recipients: Laura Spencer (2017), Yaamini Venkataraman (2017)
+
+[National Shellfisheries Association research grants](https://www.shellfish.org/student-members): 
+  - The Melbourne R. Carriker Student Research Grant, $1,250. Laura Spencer (2017)
+  - Michael Castagna Student Grant for Applied Research, $1,250
+  - George R. Abbe Student Research Grant, $1,250 
+
+## Undergraduate 
+-  
+
+## Postdoc
+- 
+
+## Grants for study abroad / internships 
+- [NSF Graduate Research Opportunity Worldwide (GROW)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504876); only available to NSF GRFP recipients. 
+  - Laura Spencer (2018) 
+- [Australia-Americas PhD Research Internship program](https://www.science.org.au/opportunities/travel/grants-and-exchange/2018-australia-americas-phd-research-internship-program)  
+  - Laura Spencer (2018) 
+
