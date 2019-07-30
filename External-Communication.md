@@ -2,7 +2,7 @@
 - National Shellfisheries Association (NSA) annual meeting 
 - Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting 
 - Aquaculture America 
-- Salish Sea 
+- Salish Sea Ecosystem Conference
 - Western Society of Naturalists
 - Association of the Sciences of Limnology and Oceanography  
 - Ecological Society of America
