@@ -1,4 +1,4 @@
-Welcome to the resources wiki! Pages: 
+Welcome to the resources wiki! Use the following table of contents to navigate to the page of interest. 
 
 - [Alarm Information](https://github.com/RobertsLab/resources/wiki/Alarm-Information)
 
