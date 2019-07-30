@@ -1,3 +1,5 @@
+This is a living document that lists conferences, community outreach, and funding sources that past and present lab members recommend.  
+
 # Conferences & pertinent travel grants 
 
 1. [National Shellfisheries Association (NSA) annual meeting](https://www.shellfish.org/annual-meeting). March, USA, location changes annually.  Travel grant: [NSA Student Endowment Fund](https://www.shellfish.org/sef-student-presentation-and-travel-awards) 
