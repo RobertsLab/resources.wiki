@@ -3,10 +3,10 @@
 - Pacific Shellfish Growers' Association / Pacific Coast NSA chapter annual meeting 
 - Aquaculture America 
 - Salish Sea 
-- Western Society of Naturalist
+- Western Society of Naturalists
 - Association of the Sciences of Limnology and Oceanography  
-- ESA 
-- AFS 
+- Ecological Society of America
+- American Fisheries Society
 - Puget Sound Shellfish Growers 
 - Plant and Animal Genome Conference 
 
