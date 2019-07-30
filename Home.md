@@ -1,27 +1,33 @@
-Welcome to the resources wiki! All content is available via the "Pages" links on the right sidebar. 
+Welcome to the resources wiki! Pages: 
 
-[Alarm Information](https://github.com/RobertsLab/resources/wiki/Alarm-Information)
+- [Alarm Information](https://github.com/RobertsLab/resources/wiki/Alarm-Information)
 
-[Chemical Standard Operating Protocols (SOP)](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
+- [Chemical Standard Operating Protocols (SOP)](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
 
-[Computing Hardware](https://github.com/RobertsLab/resources/wiki/Computing-Hardware)
+- [Computing Hardware](https://github.com/RobertsLab/resources/wiki/Computing-Hardware)
 
-[Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
+- [Data Management](https://github.com/RobertsLab/resources/wiki/Data-Management)
 
-[Digital Media](https://github.com/RobertsLab/resources/wiki/Digital-Media)
+- [Digital Media](https://github.com/RobertsLab/resources/wiki/Digital-Media)
 
-[Experiment Database](https://github.com/RobertsLab/resources/wiki/Experiment-Database)
+- [Experiment Database](https://github.com/RobertsLab/resources/wiki/Experiment-Database)
 
-External Communication
+- [External Communication](https://github.com/RobertsLab/resources/wiki/External-Communication)
 
-Genomic Resources
+- [Genomic Resources](https://github.com/RobertsLab/resources/wiki/Genomic-Resources)
 
-Lab Inventory
+- [Lab Communication](https://github.com/RobertsLab/resources/wiki/Lab-Communication)
 
-Lab Notebooks
+- [Lab Inventory](https://github.com/RobertsLab/resources/wiki/Lab-Inventory)
 
-Lab Protocols
-Lab Safety
-Lab Software
-Pubathon
-Purchasing & Reimbursement
+- [Lab Notebooks](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks)
+
+- [Lab Protocols](https://github.com/RobertsLab/resources/tree/master/protocols)
+
+- [Lab Safety](https://github.com/RobertsLab/resources/wiki/Lab-Safety)
+
+- [Lab Software](https://github.com/RobertsLab/resources/wiki/Lab-Software)
+
+- [Pubathon](https://github.com/RobertsLab/resources/wiki/Pubathon)
+
+- [Purchasing & Reimbursement](https://github.com/RobertsLab/resources/wiki/Purchasing-&-Reimbursement)
