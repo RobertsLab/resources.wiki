@@ -45,7 +45,7 @@ General conference funding for UW Students:
 - Ocean Inquiry Project 
 -  
 
-# Fellowships, Research Grants, & Travel Grants 
+# Fellowships & Research Grants 
 The following are sources of funding, and people in the Roberts Lab who previously received them (with year)  
 
 ## Graduate Student 
