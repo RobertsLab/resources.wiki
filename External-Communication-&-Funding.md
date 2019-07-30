@@ -48,7 +48,7 @@ The following are sources of funding, and people in the Roberts Lab who previous
 [UW College of the Environment Hall Conservation Genetics Research Fund](https://environment.uw.edu/students/student-resources/scholarships-funding/graduate-scholarships-funding/hall-conservation-genetics-research-award/)
 - $6,000 to be used towards within one year of award.  
 - Deadline: ~March annually 
-- Recipients: Laura Spencer (2017), Yaamini Venkataraman (2017)
+- Recipients: James Dimond (2016), Laura Spencer (2017), Yaamini Venkataraman (2017)
 
 [National Shellfisheries Association research grants](https://www.shellfish.org/student-members): 
   - The Melbourne R. Carriker Student Research Grant, $1,250. Recipients: Laura Spencer (2017)
