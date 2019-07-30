@@ -15,10 +15,11 @@ Aquaculture America (need to google link)
 - April, Washington or British Columbia  
 
 [Western Society of Naturalists](https://www.wsn-online.org/)
--  U.S. west coast 
+-  October/November, U.S. west coast 
 - [Student travel award](https://www.wsn-online.org/student-travel-award-applications/)
 
-[Association for the Sciences of Limnology and Oceanography](https://www.aslo.org/page/meetings)  
+[Association for the Sciences of Limnology and Oceanography (ASLO) Aquatic Sciences](https://www.aslo.org/page/meetings)
+- February/March, international 
 
 [Ecological Society of America](https://www.esa.org/events/meetings/future-esa-meetings/)
 
