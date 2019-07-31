@@ -52,4 +52,26 @@ Reproducibility is of the utmost importance to your, and the Roberts Lab, succes
 
 The easiest and most robust means that we've found to aid in this goal is through the use of a [Jupyter Notebook](http://jupyter.org/). A Jupyter Notebook serves as a substitute for your Terminal (i.e. the place where you normally run your commands) and documents all commands that you run in a given session.
 
+
 - [Review our guide for using Jupyter Notebooks](https://github.com/RobertsLab/code/wiki/Jupyter-Notebook-Guide)
+
+### Learning & Other Resources
+#### Data Management, Reproducibility, and Collaboration
+Please be sure to read the article linked below. It is a great starting point on understanding how to properly manage and manipulate data.
+
+- [Good Enough Practices in Scientific Computing](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005510)
+
+#### Learning the Basics
+If you are new to using the command line (and/or other languages like R and Python), don't worry! We all were (and still are), so we know how you feel! The links below are lessons that take you through the basics - no prior experience needed!
+
+- [Software Carpentry Introduction to The Shell (command line)](http://swcarpentry.github.io/shell-novice)
+- [Software Carpentry Introduction to Python](http://swcarpentry.github.io/python-novice-inflammation)
+- [Software Carpentry Introduction to Python](http://swcarpentry.github.io/r-novice-inflammation)
+
+#### Roberts Lab Resources
+
+We have also compiled our own sets of useful bits of code (mostly "one-liners") for common tasks in our dedicated [code repo](https://github.com/RobertsLab/code). 
+
+This is a particularly handy resource if you're getting stuck trying to manipulate a file and/or extract some basic info from the file (decompressing, compressing, and counting words/lines/sequences).
+
+Additionally, the [code Wiki](https://github.com/RobertsLab/code/wiki) has in-depth guides on more complex, but commonly used, computing topics.
