@@ -1,5 +1,10 @@
 Welcome to the resources wiki! Use the following links to navigate to the page of interest. 
 
+##Just Getting Started?
+
+Be sure have a look at our [Onboarding Documentation](https://github.com/RobertsLab/resources/wiki/Onboarding), complete all [Lab Safety Training](https://github.com/RobertsLab/resources/wiki/Lab-Safety), as well as read and adhere to our [Code of Conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct)
+
+
 - [Alarm Information](https://github.com/RobertsLab/resources/wiki/Alarm-Information) - Description of active alarms in the lab, how to configure, and what phone calls mean.
 
 - [Chemical Standard Operating Protocols (SOP)](https://github.com/RobertsLab/resources/wiki/Chemical-Standard-Operating-Protocols-(SOP))
