@@ -50,6 +50,3 @@ Have a copy of your notebook in another location. This could be done in several 
 
 Periodically, you will be asked to show where your backup is and demonstrate that it is functional.
 
----
-This provides links to notebooks of [current](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#current-members-notebooks) and [past Roberts Lab members](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#alumni-notebooks), as well as [archived notebooks](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#backups--archives).
-
