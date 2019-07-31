@@ -1,121 +1,55 @@
-# Links to Roberts Lab Notebooks
+We have been using online lab notebooks since 2007 and the platforms and workflows have certainly changed over the years. Below is a compendium of best practices based on our experience and the particular research we do. This is intended for those in our lab group, however [comments and suggestions are welcome](https://github.com/RobertsLab/resources/issues). 
 
+### Lab Notebooks
+
+An online lab notebook is required of all lab members. Entries need to be organized by date and in reverse chronological order. 
+
+#### Platforms
+
+The preferred platform is GitHub. See [Laura's Notebook](laurahspencer.github.io/LabNotebook/), [Steven's Notebook](sr320.github.io), or [Yaamini's Notebook](yaaminiv.github.io).
+
+*Guide to creating a notebook on GitHub:* 
+
+One way to approach is simply to to follow the instructions at https://github.com/barryclark/jekyll-now. This is what our Notebooks are forks of.
+
+To leverage the modifications Steven has made...
+
+1) Fork his repository associated with his notebook: https://github.com/sr320/sr320.github.io.   
+[Screencast](http://owl.fish.washington.edu/scaphapoda/grace/Github-noteboook.mov)
+
+2) Change the user name associated the repository name in the Settings.
+
+3) Revise the config.xml file to include your own personal information 
+
+4) Alter line 49 of `your_username.github.io/_layouts/default.html` so clicking on "admin" link takes you to your `_posts` directory.
+
+5) Go to Disqus to set up comments for your website. Pick a page name, ignore instructions on adding code to your site. Complete registration. 
+
+6) Go back to config.xml file and add your Disqus shortname. This will magically alter code so comments will show up for each posts. 
+
+Note sometimes revisions take a few minutes to render on GitHub.
+
+
+—-
+
+Other options include:
+- [Open Notebook Science Network](http://onsnetwork.org/)(based on Wordpress). See [Sam's Notebook](http://onsnetwork.org/kubu4/).
+- [genefish.wordpress.com](genefish.wordpress.com) (ask Steven for an account). See [Grace's Notebook](https://genefish.wordpress.com/author/graceac9/)
+
+## Make sure it is reproducible
+Document in a fashion where someone could replicate your work.
+
+## Document daily
+A record of your work should be published the day of activity. Yep, daily! Even if you feel like you did nothing, post <em>something</em> to describe what you did that day. Did you read some papers? Great! Make a post that lists the papers you read. Did you spend all day searching the web? Also great! Make a post about what you were searching for and how successful you were in finding what you wanted.
+
+## Maintain backup
+Have a copy of your notebook in another location. This could be done in several ways.
+- composing in text editor and hosting on GitHub
+- using IFTTT to post/save entries elsewhere
+- run script (i.e. wget) to archive contents
+
+Periodically, you will be asked to show where your backup is and demonstrate that it is functional.
+
+---
 This provides links to notebooks of [current](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#current-members-notebooks) and [past Roberts Lab members](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#alumni-notebooks), as well as [archived notebooks](https://github.com/RobertsLab/resources/wiki/Lab-Notebooks#backups--archives).
 
-## CURRENT MEMBERS NOTEBOOKS
-
-Steven Roberts:
-- [GitHub](https://sr320.github.io/)
-- [ONS Network (Wordpress) (INACTIVE)](http://onsnetwork.org/halfshell/)
-- [IPython (INACTIVE)](http://sr320.github.io/ipython_nb/)
-- [Evernote (INACTIVE)](https://www.evernote.com/pub/sr320/lab#st=p&n=7005b7ab-f19c-4aa0-b24d-9cea4fe63423)
-- [genefish.wikispaces.com (INACTIVE)](http://genefish.wikispaces.com/sr320+Notebook)
-
-Grace Crandall:
-- [genefish.wordpress.com](https://genefish.wordpress.com/author/graceac9/)
-- [genefish.wikispaces.com (INACTIVE)](http://genefish.wikispaces.com/Grace%27s+Notebook)
-
-James Dimond: [ONS Network (Wordpress)](http://onsnetwork.org/jdimond)
-
-Kaitlyn Mitchell: [genefish.wordpress.com](https://genefish.wordpress.com/author/kaitlynrm/)
-
-Laura Spencer: [GitHub](https://laurahspencer.github.io/LabNotebook/)
-
-Shelly Trigg: [GitHub](https://shellytrigg.github.io/)
-
-Yaamini Venkataraman: [GitHub](https://yaaminiv.github.io/)
-
-Sam White: [GitHub](https://robertslab.github.io/sams-notebook/)
-
-## ALUMNI NOTEBOOKS
-
-### Graduate Students/Post-Docs
-Rhonda Elliot: [GitHub](https://ellior2.github.io/)
-
-Mackenzie Gavery:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Mac%27s+Notebook)
-- [Evernote](https://www.evernote.com/pub/mgavery/mgaverysnotebook)
-
-Jake Heare:
-- [Blogspot](http://heareresearch.blogspot.com/)
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Jake%27s+Notebook)
-
-Megan Hintz:
-- [Evernote](https://www.evernote.com/pub/meganhintz/labnotebook)
-
-Dave Metzger:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Dave%27s+Notebook)
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Dave%27s+Notebook+2)
-
-Claire Olson:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Claire%27s+Notebook)
-- [Evernote](https://www.evernote.com/pub/che625/che625snotebook)
-
-Hollie Putnam: [GitHub](https://hputnam.github.io/Putnam_Lab_Notebook/)
-
-Caroline Storer:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Caroline%27s+notebook)
-
-Emma Timmins-Schiffman:
-- [genefish.wikispaces.com](http://genefish.wikispaces.com/Emma%27s+Notebook)
-
-### Staff
-Sean Bennett:
-- [genefish.wordpress.com](https://genefish.wordpress.com/author/seanb80/)
-- [Rpubs](http://rpubs.com/seanb80)
-
-### Undergraduate Students
-Sonia Albin: [genefish.wikispaces.com](http://genefish.wikispaces.com/Sonia%27s+Work+Notebook)
-
-Jonathan Allen: [genefish.wikispaces.com](http://genefish.wikispaces.com/Jonathan%27s+Notebook)
-
-David Berman: NA
-
-Jessica Blanchette: [genefish.wikispaces.com](http://genefish.wikispaces.com/Jessica%27s+Notebook)
-
-Derek Brady: [genefish.wikispaces.com](http://genefish.wikispaces.com/Derek%27s+Notebook)
-
-Bradley Chi: [genefish.wikispaces.com](http://genefish.wikispaces.com/Bradley%27s+Notebook)
-
-Herschel Cox: [genefish.wikispaces.com](http://genefish.wikispaces.com/Herschel%27s+Notebook)
-
-Karissa Crawford: [genefish.wikispaces.com](http://genefish.wikispaces.com/Karissa%27s+Notebook)
-
-Samantha Davis: [genefish.wikispaces.com](http://genefish.wikispaces.com/Samantha%27s+Notebook)
-
-Charles Deuber: [genefish.wikispaces.com](http://genefish.wikispaces.com/Charles%27+Notebook)
-
-Anna Fabrizio: [genefish.wikispaces.com](http://genefish.wikispaces.com/Fabrizio+Captone)
-
-Katie Fulkerson: NA
-
-Katie Jackson: [genefish.wikispaces.com](http://genefish.wikispaces.com/Katie%27s+Notebook)
-
-Leslie Jensen: [genefish.wikispaces.com](http://genefish.wikispaces.com/Leslie%27s+Notebook)
-
-Kevin Jeong: [genefish.wikispaces.com](http://genefish.wikispaces.com/Kevin%27s+Notebook)
-
-Tatyana Marushchak: [genefish.wikispaces.com](http://genefish.wikispaces.com/Tatyana%27s+Notebook)
-
-Christin McLemore: [genefish.wikispaces.com](http://genefish.wikispaces.com/Christin%27s+Notebook)
-
-Christina Miller: [genefish.wikispaces.com](http://genefish.wikispaces.com/Christina%27s+Notebook)
-
-Lexie Miller: [genefish.wikispaces.com](http://genefish.wikispaces.com/Lexie%27s+Notebook)
-
-Tushara Saint Vitus: NA
-
-Stephannie Spurr: NA
-
-Cullen Taplin: NA
-
-Jason Tayag: [genefish.wikispaces.com](http://genefish.wikispaces.com/Jason%27s+Notebook)
-
-Rony Thi: [genefish.wikispaces.com](http://genefish.wikispaces.com/Rony%27s+Notebook)
-
-Rachel Thompson: [genefish.wikispaces.com](http://genefish.wikispaces.com/Rachel%27s+Notebook)
-
-Hannah Wear: [genefish.wikispaces.com](http://genefish.wikispaces.com/Hannah%27s+notebook)
-
-
-## BACKUPS & ARCHIVES
