@@ -271,6 +271,13 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
+
+  - GFF of all CpGs in the Pgenerosa_v074 assembly.
+
+  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/08/21/Data-Wrangling-Create-a-CpG-GFF-from-Pgenerosa_v074-using-EMBOSS-fuzznuc-on-Swoose.html)
+
 * [Pgenerosa_v074.fa.out.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff`
 
