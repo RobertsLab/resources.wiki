@@ -271,7 +271,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
-* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
+* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
 
   - GFF of all CpGs in the Pgenerosa_v074 assembly.
