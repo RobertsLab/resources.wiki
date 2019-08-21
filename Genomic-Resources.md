@@ -180,7 +180,6 @@ Here we try to compile genomic resources such that they are readily available an
 ## Genome:    
 
 
-
 * [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
 
   - Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k Mate-Pair library alignment.
@@ -271,6 +270,16 @@ Here we try to compile genomic resources such that they are readily available an
     - Creation details [here]()
 
 ## Genome Feature Tracks
+
+* [Pgenerosa_v070_top18_scaffolds.gene.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff)
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.gene.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.gene.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.gene.gff`
+  ```
 
 * [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff`
 
