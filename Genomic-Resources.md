@@ -271,6 +271,13 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+* [Pgenerosa_v074.fa.out.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff`
+
+  - Transposable elements via repeatmasker
+
+  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/06/26/RepeatMasker-Pgenerosa_v074-for-Transposable-Element-ID-on-Roadrunner.html)
+
 * [Pgenerosa_v070_top18_scaffolds.gene.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff`
 
