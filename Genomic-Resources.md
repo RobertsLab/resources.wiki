@@ -271,6 +271,13 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+* [Pgenerosa_v074.stringtie.gtf](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf`
+
+  - GTF of all transcripts and isoforms in Pgenerosa_v074 assembly.
+
+  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/23/Genome-Annotation-Pgenerosa_v074-Transcript-Isoform-ID-with-Stringtie-on-Mox.html)
+
 * [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
 
