@@ -276,6 +276,10 @@ Here we try to compile genomic resources such that they are readily available an
 
   - GTF of all transcripts and isoforms in Pgenerosa_v074 assembly.
 
+	- Sorted BAM (`*sorted.bam`) and corresponding BAM index files (`*sorted.bam.bai`) are here:
+
+	  - https://gannet.fish.washington.edu/Atumefaciens/20190723_stringtie_pgen_v074/
+
   - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/23/Genome-Annotation-Pgenerosa_v074-Transcript-Isoform-ID-with-Stringtie-on-Mox.html)
 
 * [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
