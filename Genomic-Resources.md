@@ -322,6 +322,34 @@ Here we try to compile genomic resources such that they are readily available an
 
   - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/06/26/RepeatMasker-Pgenerosa_v074-for-Transposable-Element-ID-on-Roadrunner.html)
 
+
+* [Pgenerosa_v070_top18_scaffolds.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) :
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.CDS.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.CDS.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.CDS.gff`
+
+* [Pgenerosa_v070_top18_scaffolds.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.exon.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.exon.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff) :
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.exon.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.exon.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.exon.gff`
+
+* [Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff) :
+`Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.five_prime_UTR.gff) :
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.five_prime_UTR.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
+
 * [Pgenerosa_v070_top18_scaffolds.gene.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff`
 
@@ -330,7 +358,24 @@ Here we try to compile genomic resources such that they are readily available an
   - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
   - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.gene.gff`
   - `while read -r line; do grep ${line} Pgenerosa_v070.gene.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.gene.gff`
-  ```
+
+* [Pgenerosa_v070_top18_scaffolds.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.mRNA.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.mRNA.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff)
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.mRNA.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.mRNA.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.mRNA.gff`
+
+* [Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
+
+  - The longest 18 scaffolds from [Pgenerosa_v070.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.three_prime_UTR.gff)
+
+  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
+  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
+  - `while read -r line; do grep ${line} Pgenerosa_v070.three_prime_UTR.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
 
 * [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff`
 
