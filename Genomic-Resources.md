@@ -271,6 +271,38 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+* [Pgenerosa_v074.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.CDS.gff```
+
+	* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
+	`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
+
+	  - GFF of all CpGs in the Pgenerosa_v074 assembly.
+
+	  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/08/21/Data-Wrangling-Create-a-CpG-GFF-from-Pgenerosa_v074-using-EMBOSS-fuzznuc-on-Swoose.html)
+
+* [Pgenerosa_v074.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.exon.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.exon.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.exon.gff```
+
+* [Pgenerosa_v074.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.five_prime_UTR.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.five_prime_UTR.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.three_prime_UTR.gff```
+
+* [Pgenerosa_v074.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.gene.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.gene.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.gene.gff```
+
+* [Pgenerosa_v074.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.three_prime_UTR.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.three_prime_UTR.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.three_prime_UTR.gff```
+
 * [Pgenerosa_v074.stringtie.gtf](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf`
 
@@ -282,17 +314,11 @@ Here we try to compile genomic resources such that they are readily available an
 
   - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/23/Genome-Annotation-Pgenerosa_v074-Transcript-Isoform-ID-with-Stringtie-on-Mox.html)
 
-* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
-
-  - GFF of all CpGs in the Pgenerosa_v074 assembly.
-
-  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/08/21/Data-Wrangling-Create-a-CpG-GFF-from-Pgenerosa_v074-using-EMBOSS-fuzznuc-on-Swoose.html)
 
 * [Pgenerosa_v074.fa.out.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff`
 
-  - Transposable elements via repeatmasker
+  - Transposable elements (TE) via repeatmasker
 
   - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/06/26/RepeatMasker-Pgenerosa_v074-for-Transposable-Element-ID-on-Roadrunner.html)
 
