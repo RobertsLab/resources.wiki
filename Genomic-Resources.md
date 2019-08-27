@@ -271,6 +271,41 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+#### Pgenerosa_v074.1
+
+- _These originate from [MAKER annotation with Stringtie on 20190819](https://robertslab.github.io/sams-notebook/2019/08/19/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox-with-Stringtie-Transcripts-GFF.html)_
+
+* [Pgenerosa_v074.1.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.CDS.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.CDS.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.CDS.gff```
+
+* [Pgenerosa_v074.1.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.exon.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.exon.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.exon.gff```
+
+* [Pgenerosa_v074.1.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.five_prime_UTR.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.five_prime_UTR.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.three_prime_UTR.gff```
+
+* [Pgenerosa_v074.1.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.gene.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.gene.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.gene.gff```
+
+* [Pgenerosa_v074.1.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.three_prime_UTR.gff) :
+`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.three_prime_UTR.gff`
+
+  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.three_prime_UTR.gff```
+
+---
+
+#### Pgenerosa_v074
+
+- _These originate from [MAKER annotation on 20190709](https://robertslab.github.io/sams-notebook/2019/07/01/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox.html)_
+
 * [Pgenerosa_v074.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff`
 
@@ -322,6 +357,9 @@ Here we try to compile genomic resources such that they are readily available an
 
   - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/06/26/RepeatMasker-Pgenerosa_v074-for-Transposable-Element-ID-on-Roadrunner.html)
 
+##### Pgenerosa_v070_top18_scaffolds
+
+- _These originate from the top 18 scaffolds of the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)
 
 * [Pgenerosa_v070_top18_scaffolds.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff`
