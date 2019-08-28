@@ -359,7 +359,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 ##### Pgenerosa_v070_top18_scaffolds
 
-- _These originate from the top 18 scaffolds of the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)
+- _These originate from the top 18 scaffolds of the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)_
 
 * [Pgenerosa_v070_top18_scaffolds.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff) :
 `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff`
@@ -414,6 +414,10 @@ Here we try to compile genomic resources such that they are readily available an
   - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
   - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
   - `while read -r line; do grep ${line} Pgenerosa_v070.three_prime_UTR.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
+
+	##### Pgenerosa_v070
+
+	- _These originate from the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)_
 
 * [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff`
 
