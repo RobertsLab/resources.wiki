@@ -304,6 +304,12 @@ Here we try to compile genomic resources such that they are readily available an
 
 #### Pgenerosa_v074
 
+- _These originate from [GenSAS annotation on 20190710]()_
+
+
+
+
+
 - _These originate from [MAKER annotation on 20190709](https://robertslab.github.io/sams-notebook/2019/07/01/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox.html)_
 
 * [Pgenerosa_v074.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff) :
