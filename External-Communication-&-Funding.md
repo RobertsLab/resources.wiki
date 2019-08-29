@@ -23,23 +23,23 @@ This is a living document that lists conferences, community outreach, and fundin
 10. Plant and Animal Genome Conference. January, San Diego. 
 
 ### General conference funding for UW Students: 
-- [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/). $750 for North America, $1,000 for international. Can only receive once during degree. **Post-docs are eligible.**
-- [UW Graduate School](https://grad.uw.edu/graduate-student-funding/funding-information-for-departments/awards-and-funding-resources/graduate-student-conference-travel-awards/). $300 for domestic, $500 for international.  SAFS provides matching funds. 
+- [College of the Environment Student Travel Award](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/): $750 for North America, $1,000 for international. Can only receive once during degree. **Post-docs are eligible.**
+- [UW Graduate School](https://grad.uw.edu/graduate-student-funding/funding-information-for-departments/awards-and-funding-resources/graduate-student-conference-travel-awards/): $300 for domestic, $500 for international.  SAFS provides matching funds.
+- [Fisheries Interdisciplinary Network of Students](https://safsfins.wordpress.com/travel-awards/): Funding for SAFS-affiliated graduate students for travel and/or poster printing and publication costs. Awards preferentially given to individuals who have not received it previously and those that are involved in the department.
 
 # Posters 
 - [How to print a poster](https://github.com/RobertsLab/resources/blob/master/protocols/poster-printing.md)
-- Traditional poster example HERE
-- Poster 2.0 example HERE 
+- Traditional poster example
+- [Poster 2.0 example](https://osf.io/ef53g/)
 
 # Community Outreach & Education 
-- SEAS 
+- [Students Explore Aquatic Sciences](https://sites.uw.edu/seasafs/): SEAS is an outreach program at UW. The program provides project-based learning activities, free of charge, for K-12 students in the Seattle area.
 - Ocean Inquiry Project 
--  
 
 # Fellowships & Research Grants 
 The following are sources of funding, and people in the Roberts Lab who previously received them (with year)  
 
-## Graduate Student 
+## Graduate Student Funding
 
 [National Science Foundation Graduate Research Fellowship Program](https://www.nsfgrfp.org/) (NSF GRFP)
 - 3 years of stipend funding
@@ -60,13 +60,11 @@ The following are sources of funding, and people in the Roberts Lab who previous
 [Libbie H. Hyman Memorial Scholarship](http://sicb.org/grants/hyman/) 
  - $1,840 towards invertebrate coursework or research at a field station (e.g. Friday Harbor Labs). Laura Spencer (2017)
 
-## Undergraduate 
+## Undergraduate Funding
 -  [Libbie H. Hyman Memorial Scholarship](http://sicb.org/grants/hyman/) - _see above_. 
 
-## Postdoc
-- 
+## Postdoc Funding
 
 ## Grants for study abroad / internships 
 - [NSF Graduate Research Opportunity Worldwide (GROW)](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=504876); only available to NSF GRFP recipients. Recipients: Laura Spencer (2018) 
 - [Australia-Americas PhD Research Internship program](https://www.science.org.au/opportunities/travel/grants-and-exchange/2018-australia-americas-phd-research-internship-program). Recipients: Laura Spencer (2018) 
-
