@@ -273,7 +273,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 #### Pgenerosa_v074.a3
 
-- _These originate from [GenSAS annotation on 20190710]()_
+- _These originate from [GenSAS annotation on 20190710](https://robertslab.github.io/sams-notebook/2019/07/10/Genome-Annotation-Pgenerosa_v074-Using-GenSAS.html)_
 
 - BUSCO:
 
