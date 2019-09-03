@@ -271,6 +271,87 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
+#### Pgenerosa_v074.a3
+
+- _These originate from [GenSAS annotation on 20190710]()_
+
+- BUSCO:
+
+  - 68.4% complete BUSCOs
+
+* [Panopea-generosa-vv0.74.a3.CDS.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3`
+
+  - ```shell
+	features_array=(CDS exon gene mRNA)
+
+	for feature in ${features_array[@]}
+	do
+	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
+	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
+	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
+	>> ${output}
+	awk -v feature="$feature" '$3 == feature {print}' ${input} \
+	>> ${output}
+	done
+	```
+
+
+* [Panopea-generosa-vv0.74.a3.exon.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3`
+
+  - ```shell
+	features_array=(CDS exon gene mRNA)
+
+	for feature in ${features_array[@]}
+	do
+	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
+	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
+	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
+	>> ${output}
+	awk -v feature="$feature" '$3 == feature {print}' ${input} \
+	>> ${output}
+	done
+	```
+
+
+* [Panopea-generosa-vv0.74.a3.gene.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3`
+
+  - ```shell
+	features_array=(CDS exon gene mRNA)
+
+	for feature in ${features_array[@]}
+	do
+	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
+	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
+	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
+	>> ${output}
+	awk -v feature="$feature" '$3 == feature {print}' ${input} \
+	>> ${output}
+	done
+	```
+
+
+* [Panopea-generosa-vv0.74.a3.mRNA.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3) :
+`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3`
+
+  - ```shell
+	features_array=(CDS exon gene mRNA)
+
+	for feature in ${features_array[@]}
+	do
+	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
+	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
+	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
+	>> ${output}
+	awk -v feature="$feature" '$3 == feature {print}' ${input} \
+	>> ${output}
+	done
+	```
+
+---
+
 #### Pgenerosa_v074.1
 
 - _These originate from [MAKER annotation with Stringtie on 20190819](https://robertslab.github.io/sams-notebook/2019/08/19/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox-with-Stringtie-Transcripts-GFF.html)_
@@ -301,13 +382,6 @@ Here we try to compile genomic resources such that they are readily available an
   - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.three_prime_UTR.gff```
 
 ---
-
-#### Pgenerosa_v074
-
-- _These originate from [GenSAS annotation on 20190710]()_
-
-
-
 
 
 - _These originate from [MAKER annotation on 20190709](https://robertslab.github.io/sams-notebook/2019/07/01/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox.html)_
