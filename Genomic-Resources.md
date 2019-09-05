@@ -271,7 +271,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
-#### Pgenerosa_v074.a3
+#### Panopea-generosa-vv0.74.a3
 
 - _These originate from [GenSAS annotation on 20190710](https://robertslab.github.io/sams-notebook/2019/07/10/Genome-Annotation-Pgenerosa_v074-Using-GenSAS.html)_
 
