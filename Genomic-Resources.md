@@ -333,7 +333,7 @@ Here we try to compile genomic resources such that they are readily available an
 	```
 
 
-* [Panopea-generosa-vv0.74.a3.mRNA.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3) :
+* [Panopea-generosa-vv0.74.a3.mRNA.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3`
 
   - ```shell
@@ -349,6 +349,12 @@ Here we try to compile genomic resources such that they are readily available an
 	>> ${output}
 	done
 	```
+
+* [Panopea-generosa-vv0.74.a3.TE.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.TE.gff3)
+
+  - Transposable elements via RepeatMasker
+
+  - Original filename: `t_5d25021b0d20b-5d250896def4c-repeatmasker.gensas.gff3`
 
 ---
 
