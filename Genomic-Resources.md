@@ -297,8 +297,19 @@ Manuscript: https://doi.org/10.1371/journal.pone.0074196
 
 ## Transcriptome:
 
- [QPX_transcriptome_v1_clean.fasta](http://eagle.fish.washington.edu/cnidarian/QPX_transcriptome_v1_clean.fasta)
+* [QPX_transcriptome_v1_clean.fasta](http://eagle.fish.washington.edu/cnidarian/QPX_transcriptome_v1_clean.fasta)
 
 QPX_Transcriptome v2.1
 
 Subset of version 1 (v1) that only includes sequences with e-value < 1E-20. Based on Swiss-Prot blastx output, all sequences are oriented 5' - 3'. nucleotides between stop codons; minimum size 200.
+
+
+---
+
+# _Chionoecetes bairdi_
+
+## Transcriptome
+
+* [Chionoecete_bairdi_trans_v1.fasta](http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta) : `http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta`
+
+  - md5: 189aee3ca982d3fd604b259ee05a42d4
