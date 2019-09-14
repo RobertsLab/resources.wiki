@@ -1,10 +1,12 @@
 Here we try to compile genomic resources such that they are readily available and somewhat described. An effort will be made to keep respective index files alongside so these files can be directly used in IGV _etc_.
 
 ##### Related Resources
+- Archived Versions of this page - [091319](http://htmlpreview.github.io/?https://github.com/RobertsLab/resources/blob/master/archive/Genomic-Resources.091419.html);  
 
 - [Nightingales (Google Sheet)](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit?usp=sharing) : Database of all raw high-throughput sequencing data
 
 - [Compilation of DNA Methylation Genome Feature Tracks (_Crassostrea gigas_)](https://figshare.com/articles/Compilation_of_DNA_Methylation_Genome_Feature_Tracks_Crassostrea_gigas_/1456226) _circa 2015_
+
 
 # _Crassostrea gigas_
 
@@ -14,9 +16,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = 6de9d1239eb10ea0545bed6c4e746d6c
 
-  - FastA index (```samtools faidx```)
-
-    - [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa.fai) :
+  - FastA index (```samtools faidx```) :
     `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa.fai`
 
 ## Bisulfite Genome:
@@ -201,55 +201,6 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome:    
 
-
-* [Pgenerosa_v070.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa`
-
-  - Version of genome provided by Phase Genomics, with Hi-C added to 10X. Further improved with 10k Mate-Pair library alignment.
-
-  - MD5 = de0958fec4b9f8845babf3717ce7168c
-
-  - BUSCO scores:
-
-    - `C:84.2%[S:78.5%,D:5.7%],F:9.4%,M:6.4%,n:978`
-    - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/10/Genome-Assessment-BUSCO-Metazoa-on-Pgenerosa_v070-on-Mox.html)
-
-  - FastA index (```samtools faidx```)
-
-    - [Pgenerosa_v070.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa.fai) :
-    `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.fa.fai`
-
-
-* [Pgenerosa_v071.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta`
-
-  - Version of 070 containing contigs >10Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
-
-  - MD5 = 35b6b653b543ebb7f3631e68523ab595
-
-  - BUSCO scores:
-
-    - `C:76.6%[S:73.3%,D:3.3%],F:5.2%,M:18.2%,n:978`
-    - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/03/02/Genome-Assessment-BUSCO-Metazoa-on-P.generosa-v071-on-Mox.html)
-
-  - FastA index (```samtools faidx```)
-
-    - [Pgenerosa_v071.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta.fai) :
-  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071.fasta.fai`
-
-
-* [Pgenerosa_v073.fasta](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta`
-
-  - Version of 070 containing contigs >30Kbp ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/02/11/Sequence-Subsetting-Pgenerosa_v70-Genome-Assembly-with-faidx.html))
-
-  - MD5 = ce81a0fc127e6cc0cbf216eb85b87749
-
-  - FastA index (```samtools faidx```)
-
-    - [Pgenerosa_v073.fasta.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai) :
-  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073.fasta.fai`
-
-
 * [Pgenerosa_v074.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa`
 
   - Version of 070 containing 18 largest scaffolds ([details on subsetting](https://robertslab.github.io/sams-notebook/2019/06/25/Data-Wrangling-FastA-Subsetting-of-Pgenerosa_v070.fa-Using-samtools-faidx.html))
@@ -265,14 +216,6 @@ Here we try to compile genomic resources such that they are readily available an
 
     - [Pgenerosa_v074.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
 
-
-
-
-* [Pgenerosa_v060.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v060.fa`
-
-  - MD5 = cd5fa3821e7ce54541320d5b26ad324b
-
-  - Version of genome provided by Phase Genomics, with Hi-C added to 10X.
 
 ## Bisulfite Genome:
 
