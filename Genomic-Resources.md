@@ -217,22 +217,8 @@ Here we try to compile genomic resources such that they are readily available an
     - [Pgenerosa_v074.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
 
 
-## Bisulfite Genome:
+## Bisulfite Genome
 
-  - [Pgenerosa_v070_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_bisulfite.tar.gz) :
-  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_bisulfite.tar.gz`
-    - Gzipped tarball of bisulfite genome for use with Bismark
-    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-Geoduck-Bisulfite-Genomes-with-Bismark-on-Mox.html)
-
-  - [Pgenerosa_v071_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_bisulfite.tar.gz) :
-  `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_bisulfite.tar.gz`
-    - Gzipped tarball of bisulfite genome for use with Bismark
-    - Creation details [here](https://robertslab.github.io/sams-notebook/2019/02/21/Data-Management-Create-Geoduck-Bisulfite-Genomes-with-Bismark-on-Mox.html)
-
-  - [Pgenerosa_v073_bisulfite.tar.gz](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073_bisulfite.tar.gz) :
-    `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v073_bisulfite.tar.gz`
-    - Gzipped tarball of bisulfite genome for use with Bismark
-    - Creation details [here]()
 
 ## Genome Feature Tracks
 
@@ -247,73 +233,25 @@ Here we try to compile genomic resources such that they are readily available an
 * [Panopea-generosa-vv0.74.a3.CDS.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3`
 
-  - ```shell
-	features_array=(CDS exon gene mRNA)
-
-	for feature in ${features_array[@]}
-	do
-	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
-	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
-	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
-	>> ${output}
-	awk -v feature="$feature" '$3 == feature {print}' ${input} \
-	>> ${output}
-	done
-	```
+  - [code](https://d.pr/n/RHThn4)
 
 
 * [Panopea-generosa-vv0.74.a3.exon.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3`
 
-  - ```shell
-	features_array=(CDS exon gene mRNA)
-
-	for feature in ${features_array[@]}
-	do
-	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
-	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
-	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
-	>> ${output}
-	awk -v feature="$feature" '$3 == feature {print}' ${input} \
-	>> ${output}
-	done
-	```
+  - [code](https://d.pr/n/RHThn4)
 
 
 * [Panopea-generosa-vv0.74.a3.gene.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3`
 
-  - ```shell
-	features_array=(CDS exon gene mRNA)
-
-	for feature in ${features_array[@]}
-	do
-	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
-	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
-	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
-	>> ${output}
-	awk -v feature="$feature" '$3 == feature {print}' ${input} \
-	>> ${output}
-	done
-	```
+  - [code](https://d.pr/n/RHThn4)
 
 
 * [Panopea-generosa-vv0.74.a3.mRNA.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3`
 
-  - ```shell
-	features_array=(CDS exon gene mRNA)
-
-	for feature in ${features_array[@]}
-	do
-	output="Panopea-generosa-vv0.74.a3.${feature}.gff3"
-	input="Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3"
-	head -n 3 Panopea-generosa-vv0.74.a3-merged-2019-09-03-6-14-33.gff3 \
-	>> ${output}
-	awk -v feature="$feature" '$3 == feature {print}' ${input} \
-	>> ${output}
-	done
-	```
+  - [code](https://d.pr/n/RHThn4)
 
 * [Panopea-generosa-vv0.74.a3.TE.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.TE.gff3)
 
@@ -323,184 +261,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 ---
 
-#### Pgenerosa_v074.1
 
-- _These originate from [MAKER annotation with Stringtie on 20190819](https://robertslab.github.io/sams-notebook/2019/08/19/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox-with-Stringtie-Transcripts-GFF.html)_
-
-* [Pgenerosa_v074.1.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.CDS.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.CDS.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.CDS.gff```
-
-* [Pgenerosa_v074.1.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.exon.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.exon.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.exon.gff```
-
-* [Pgenerosa_v074.1.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.five_prime_UTR.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.five_prime_UTR.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.three_prime_UTR.gff```
-
-* [Pgenerosa_v074.1.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.gene.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.gene.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.gene.gff```
-
-* [Pgenerosa_v074.1.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.three_prime_UTR.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.1.three_prime_UTR.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.1.three_prime_UTR.gff```
-
----
-
-
-- _These originate from [MAKER annotation on 20190709](https://robertslab.github.io/sams-notebook/2019/07/01/Genome-Annotation-Pgenerosa_v074-MAKER-on-Mox.html)_
-
-* [Pgenerosa_v074.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CDS.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.CDS.gff```
-
-	* [Pgenerosa_v074.CpG.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff) :
-	`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.CpG.gff`
-
-	  - GFF of all CpGs in the Pgenerosa_v074 assembly.
-
-	  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/08/21/Data-Wrangling-Create-a-CpG-GFF-from-Pgenerosa_v074-using-EMBOSS-fuzznuc-on-Swoose.html)
-
-* [Pgenerosa_v074.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.exon.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.exon.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.exon.gff```
-
-* [Pgenerosa_v074.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.five_prime_UTR.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.five_prime_UTR.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.three_prime_UTR.gff```
-
-* [Pgenerosa_v074.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.gene.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.gene.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.gene.gff```
-
-* [Pgenerosa_v074.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.three_prime_UTR.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.three_prime_UTR.gff`
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "three_prime_UTR" {print}' Pgenerosa_v074_genome_snap02.all.renamed.putative_function.domain_added.gff > Pgenerosa_v074.three_prime_UTR.gff```
-
-* [Pgenerosa_v074.stringtie.gtf](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.stringtie.gtf`
-
-  - GTF of all transcripts and isoforms in Pgenerosa_v074 assembly.
-
-	- Sorted BAM (`*sorted.bam`) and corresponding BAM index files (`*sorted.bam.bai`) are here:
-
-	  - https://gannet.fish.washington.edu/Atumefaciens/20190723_stringtie_pgen_v074/
-
-  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/23/Genome-Annotation-Pgenerosa_v074-Transcript-Isoform-ID-with-Stringtie-on-Mox.html)
-
-
-* [Pgenerosa_v074.fa.out.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.out.gff`
-
-  - Transposable elements (TE) via repeatmasker
-
-  - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/06/26/RepeatMasker-Pgenerosa_v074-for-Transposable-Element-ID-on-Roadrunner.html)
-
-##### Pgenerosa_v070_top18_scaffolds
-
-- _These originate from the top 18 scaffolds of the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)_
-
-* [Pgenerosa_v070_top18_scaffolds.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.CDS.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) :
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.CDS.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.CDS.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.CDS.gff`
-
-* [Pgenerosa_v070_top18_scaffolds.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.exon.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.exon.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff) :
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.exon.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.exon.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.exon.gff`
-
-* [Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff) :
-`Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.five_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.five_prime_UTR.gff) :
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.five_prime_UTR.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.five_prime_UTR.gff`
-
-* [Pgenerosa_v070_top18_scaffolds.gene.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.gene.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff)
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.gene.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.gene.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.gene.gff`
-
-* [Pgenerosa_v070_top18_scaffolds.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.mRNA.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.mRNA.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff)
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.mRNA.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.mRNA.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.mRNA.gff`
-
-* [Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff) :
-`http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
-
-  - The longest 18 scaffolds from [Pgenerosa_v070.three_prime_UTR.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.three_prime_UTR.gff)
-
-  - `sort -k1,1 Pgenerosa_v074.fa.fai | uniq | awk '{print $1}' > scaffold.list`
-  - `echo "##gff-version 3" > Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
-  - `while read -r line; do grep ${line} Pgenerosa_v070.three_prime_UTR.gff;  done < scaffold.list >> Pgenerosa_v070_top18_scaffolds.three_prime_UTR.gff`
-
-	##### Pgenerosa_v070
-
-	- _These originate from the [Pgenerosa_v70 MAKER annotation from 20190228](https://robertslab.github.io/sams-notebook/2019/02/28/Genome-Annotation-Pgenerosa_v070-MAKER-on-Mox.html)_
-
-* [Pgenerosa_v070.CDS.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.CDS.gff`
-
-  - MD5 = 1c4e0bd30579798948c8e1e32c7052e3
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "CDS" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.CDS.gff```
-
-* [Pgenerosa_v070.exon.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.exon.gff`
-
-  - MD5 = 6ea9360ea24ddfc4ed07486547c3319e
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "exon" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.exon.gff```
-
-* [Pgenerosa_v070.gene.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.gene.gff`
-
-  - MD5 = cdb2fff32712dd4d9223dd8674b03a92
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "gene" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.gene.gff```
-
-
-* [Pgenerosa_v070.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v070.mRNA.gff`
-
-  - MD5 = 1a6e0f4d9e515fa2b7d84c07f66cd8da
-
-  - ```awk 'BEGIN { print "##gff-version 3" ; } $3 == "mRNA" {print}' Pgenerosa_v070_genome_snap02.all.renamed.putative_function.gff > Pgenerosa_v070.mRNA.gff```
-
-
-* [Pgenerosa_v071_snap02.renamed.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v071_snap02.renamed.mRNA.gff`
-
-  - MD5 = 2778a3f268040a0b533fa086c6979fd2
-
-  - ```awk '$3 == "mRNA" {print}' Pgenerosa_v071_snap02.all.renamed.gff > Pgenerosa_v071_snap02.renamed.mRNA.gff```
 
 ## Transcriptome:
 
