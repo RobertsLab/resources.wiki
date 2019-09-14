@@ -212,9 +212,7 @@ Here we try to compile genomic resources such that they are readily available an
     - `C:71.6%[S:70.7%,D:0.9%],F:4.7%,M:23.7%,n:978`
     - [Notebook entry](https://robertslab.github.io/sams-notebook/2019/07/10/Genome-Assessment-BUSCO-Metazoa-on-Pgenerosa_v074-on-Mox.html)
 
-  - FastA index (```samtools faidx```)
-
-    - [Pgenerosa_v074.fa.fai](http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
+  - FastA index (```samtools faidx```) - `http://owl.fish.washington.edu/halfshell/genomic-databank/Pgenerosa_v074.fa.fai`
 
 
 ## Bisulfite Genome
@@ -230,34 +228,36 @@ Here we try to compile genomic resources such that they are readily available an
 
   - 68.4% complete BUSCOs
 
-* [Panopea-generosa-vv0.74.a3.CDS.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3`
 
-  - [code](https://d.pr/n/RHThn4)
+* [Panopea-generosa-vv0.74.a3.gene.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3) :
+  `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3`
 
+    - [code](https://d.pr/n/RHThn4)
 
 * [Panopea-generosa-vv0.74.a3.exon.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.exon.gff3`
 
   - [code](https://d.pr/n/RHThn4)
 
+* [Panopea-generosa-vv0.74.a3.intragenic.bed](https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.intragenic.bed) : `https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.intragenic.bed`
 
-* [Panopea-generosa-vv0.74.a3.gene.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3) :
-`https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.gene.gff3`
+* [Panopea-generosa-vv0.74.a3.intron.bed](https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.intron.bed) : `https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.intron.bed`
 
-  - [code](https://d.pr/n/RHThn4)
+* [Panopea-generosa-vv0.74.a3.rm.gff3](https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.rm.gff3) : `https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.rm.gff3`
 
+  - index: `https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Panopea-generosa-vv0.74.a3.rm.gff3.idx`
+
+* [Pgenerosa_v074.CpG.gff](https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Pgenerosa_v074.CpG.gff) : `https://gannet.fish.washington.edu/seashell/wd/091319/tracks/Pgenerosa_v074.CpG.gff`
+
+* [Panopea-generosa-vv0.74.a3.CDS.gff3](http://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3) :
+  `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.CDS.gff3`
+
+    - [code](https://d.pr/n/RHThn4)
 
 * [Panopea-generosa-vv0.74.a3.mRNA.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3) :
 `https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.mRNA.gff3`
 
   - [code](https://d.pr/n/RHThn4)
-
-* [Panopea-generosa-vv0.74.a3.TE.gff3](https://owl.fish.washington.edu/halfshell/genomic-databank/Panopea-generosa-vv0.74.a3.TE.gff3)
-
-  - Transposable elements via RepeatMasker
-
-  - Original filename: `t_5d25021b0d20b-5d250896def4c-repeatmasker.gensas.gff3`
 
 ---
 
