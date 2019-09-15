@@ -5,10 +5,15 @@ Here we try to compile genomic resources such that they are readily available an
 
 - [Nightingales (Google Sheet)](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit?usp=sharing) : Database of all raw high-throughput sequencing data
 
-- [Compilation of DNA Methylation Genome Feature Tracks (_Crassostrea gigas_)](https://figshare.com/articles/Compilation_of_DNA_Methylation_Genome_Feature_Tracks_Crassostrea_gigas_/1456226) _circa 2015_
+
 
 
 # _Crassostrea gigas_
+
+##### Related Resources
+- [Compilation of DNA Methylation Genome Feature Tracks (_Crassostrea gigas_)](https://figshare.com/articles/Compilation_of_DNA_Methylation_Genome_Feature_Tracks_Crassostrea_gigas_/1456226) _circa 2015_
+
+- [Re-defining Cgigas Canonical features](http://onsnetwork.org/halfshell/2015/02/27/re-defining-cgigas-canonical-features/) _circa 2015_
 
 ## Genome:
 
@@ -308,7 +313,7 @@ Subset of version 1 (v1) that only includes sequences with e-value < 1E-20. Base
 
 # _Chionoecetes bairdi_
 
-## Transcriptome
+## Transcriptome:
 
 * [Chionoecete_bairdi_trans_v1.fasta](http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta) : `http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta`
 
