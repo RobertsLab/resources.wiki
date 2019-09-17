@@ -17,7 +17,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 - [Gigaton](http://gigaton.sigenae.org/ngspipelines/#!/NGSpipelines/Crassostrea%20gigas%20-%20GIGATON)
 
-- [TJGR](http://owl.fish.washington.edu/halfshell/bu-wikispaces/genefish/mainSpace/crassostreome.html)
+- [TJGR](https://github.com/RobertsLab/resources/blob/master/html/tjgr.markdown)
 
 ## Genome:
 
