@@ -17,6 +17,8 @@ Here we try to compile genomic resources such that they are readily available an
 
 - [Gigaton](http://gigaton.sigenae.org/ngspipelines/#!/NGSpipelines/Crassostrea%20gigas%20-%20GIGATON)
 
+- [TJGR](http://owl.fish.washington.edu/halfshell/bu-wikispaces/genefish/mainSpace/crassostreome.html)
+
 ## Genome:
 
 * [Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa](http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Crassostrea_gigas.oyster_v9.dna_sm.toplevel.fa`
