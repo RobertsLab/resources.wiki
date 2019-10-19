@@ -14,30 +14,17 @@ Signing this document acknowledges the following:
 
 2) I have completed all required Lab Safety training (https://github.com/RobertsLab/resources/wiki/Lab-Safety) and provided the required documents to Sam White.
 
-
 3) Research supplies (and equipment) are purchased through my grants and are very expensive.
 
-4) You need to commit to at least 10 hours per week. This will include a variety of tasks including, but not limited to
+4) You need to commit to at least 10 hours per week.
 
-- maintaining glassware
+5) Always, Always ask Sam or Steven if you have any questions or are unsure about something. You are here to learn and you should take the initiative to make the most of your time here.
 
-- autoclaving
+6) You need to maintain an e-lab notebook / journal that is updated on a daily basis. The platform for this will be genefish.wordpress.com.
 
-- computer searches
+7) If you are expected (or tell someone you are) to be in lab, and for some reason cannot make it -let us know ASAP
 
-- bookkeeping
-
-5) Always, Always ask Sam or I if you have any questions or are unsure about something. You are here to learn and you should take the initiative to make the most of your time here.
-
-6) You need to maintain an e-lab notebook / journal that is updated on a daily basis.
-
-7) If you are expected (or tell someone you are) to be here, and for some reason cannot make it -let us know ASAP
-
-Steven: sr320@washington.edu; voicemail or TEXT: 774-238-7209
-
-Sam: samwhite@u.washington.edu; lab 209 number - 206.685.3273
-
-8) Your schedule of when you will be in the lab needs to be maintained on the lab calendar.
+8) Your schedule of when you will be in the lab needs to be maintained on the [lab calendar](https://calendar.google.com/calendar/embed?src=mrc305%40gmail.com&ctz=America%2FVancouver).
 
 9) Make an effort to attend all lab meetings.
 
