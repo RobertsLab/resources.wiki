@@ -12,7 +12,7 @@ Signing this document acknowledges the following:
 
 1) I have read through all components of *Onboarding*: https://github.com/RobertsLab/resources/wiki/Onboarding
 
-2) I have completed all required Lab Safety training (https://github.com/RobertsLab/onboarding/wiki/Lab-Safety) and provided the required documents to Sam White.
+2) I have completed all required Lab Safety training (https://github.com/RobertsLab/resources/wiki/Lab-Safety) and provided the required documents to Sam White.
 
 
 3) Research supplies (and equipment) are purchased through my grants and are very expensive.
