@@ -10,7 +10,7 @@ If there are any issues (e.g. allergies) or assistance you might need/want that 
 
 Signing this document acknowledges the following:
 
-1) I have read through all components listed on the RobertsLab GitHub Onboarding wiki: [https://github.com/RobertsLab/onboarding/wiki](https://github.com/RobertsLab/onboarding/wiki)
+1) I have read through all components of *Onboarding*: https://github.com/RobertsLab/resources/wiki/Onboarding
 
 2) I have completed all required Lab Safety training (https://github.com/RobertsLab/onboarding/wiki/Lab-Safety) and provided the required documents to Sam White.
 
