@@ -50,3 +50,14 @@ Have a copy of your notebook in another location. This could be done in several 
 
 Periodically, you will be asked to show where your backup is and demonstrate that it is functional.
 
+---
+
+## Archive
+
+#### 2019 snapshots
+Steven on github.io - `https://github.com/RobertsLab/resources/blob/master/archive/sr320.github.io-2019.zip`    
+Steven nb     
+Jay on ONS - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
+
+#### 2018 snapshots
+
