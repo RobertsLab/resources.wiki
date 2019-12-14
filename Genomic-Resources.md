@@ -181,19 +181,6 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
-* [Olurida_v081.mRNA.gff](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.mRNA.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081.mRNA.gff`
-
-  - MD5 = a77fb84e50b418302254fb1ce46e035f
-
-  - Derived from fully annotated genome: [20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff](http://gannet.fish.washington.edu/Atumefaciens/20190109_oly_maker_functional_annotation/20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff)
-
-  - ```awk '$3 == "mRNA" {print}' 20181127_oly_genome_snap02.all.renamed.putative_function.domain_added.gff > Olurida_v081.mRNA.gff```
-
-* [Olurida_v081-ks-blastn](http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-ks-blastn.gff`
-
-  - MD5 = 9f8f0e3e7a69ba15c14eef9b74849a34
-
-  - Gene track developed from blasting Silliman big transcriptome to genome.
 
 
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
