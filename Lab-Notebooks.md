@@ -58,6 +58,7 @@ Periodically, you will be asked to show where your backup is and demonstrate tha
 Steven on github.io - `https://github.com/RobertsLab/resources/blob/master/archive/sr320.github.io-2019.zip`    
 Steven nb     
 Jay on ONS - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
+Yaamini on github.io - `https://github.com/yaaminiv/yaaminiv.github.io/archive/v2019.zip`
 
 #### 2018 snapshots
 
