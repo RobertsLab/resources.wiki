@@ -1,14 +1,14 @@
-We have been using online lab notebooks since 2007 and the platforms and workflows have certainly changed over the years. Below is a compendium of best practices based on our experience and the particular research we do. This is intended for those in our lab group, however [comments and suggestions are welcome](https://github.com/RobertsLab/resources/issues). 
+We have been using online lab notebooks since 2007 and the platforms and workflows have certainly changed over the years. Below is a compendium of best practices based on our experience and the particular research we do. This is intended for those in our lab group, however [comments and suggestions are welcome](https://github.com/RobertsLab/resources/issues).
 
 ### Lab Notebooks
 
-An online lab notebook is required of all lab members. Entries need to be organized by date and in reverse chronological order. 
+An online lab notebook is required of all lab members. Entries need to be organized by date and in reverse chronological order.
 
 #### Platforms
 
 The preferred platform is GitHub. See [Laura's Notebook](laurahspencer.github.io/LabNotebook/), [Steven's Notebook](sr320.github.io), or [Yaamini's Notebook](yaaminiv.github.io).
 
-*Guide to creating a notebook on GitHub:* 
+*Guide to creating a notebook on GitHub:*
 
 One way to approach is simply to to follow the instructions at https://github.com/barryclark/jekyll-now. This is what our Notebooks are forks of.
 
@@ -19,13 +19,13 @@ To leverage the modifications Steven has made...
 
 2) Change the user name associated the repository name in the Settings.
 
-3) Revise the config.xml file to include your own personal information 
+3) Revise the config.xml file to include your own personal information
 
 4) Alter line 49 of `your_username.github.io/_layouts/default.html` so clicking on "admin" link takes you to your `_posts` directory.
 
-5) Go to Disqus to set up comments for your website. Pick a page name, ignore instructions on adding code to your site. Complete registration. 
+5) Go to Disqus to set up comments for your website. Pick a page name, ignore instructions on adding code to your site. Complete registration.
 
-6) Go back to config.xml file and add your Disqus shortname. This will magically alter code so comments will show up for each posts. 
+6) Go back to config.xml file and add your Disqus shortname. This will magically alter code so comments will show up for each posts.
 
 Note sometimes revisions take a few minutes to render on GitHub.
 
@@ -55,10 +55,19 @@ Periodically, you will be asked to show where your backup is and demonstrate tha
 ## Archive
 
 #### 2019 snapshots
-Steven on github.io - `https://github.com/RobertsLab/resources/blob/master/archive/sr320.github.io-2019.zip`    
-Steven nb     
-Jay on ONS - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
-Yaamini on github.io - `https://github.com/yaaminiv/yaaminiv.github.io/archive/v2019.zip`
+Steven:
+
+- github.io:
+  - `https://github.com/RobertsLab/resources/blob/master/archive/sr320.github.io-2019.zip`    
+
+Jay
+
+- ONS:
+  - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
+
+Yaamini:
+
+-  github.io:
+  - `https://github.com/yaaminiv/yaaminiv.github.io/archive/v2019.zip`
 
 #### 2018 snapshots
-
