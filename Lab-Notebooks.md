@@ -70,4 +70,9 @@ Yaamini:
 -  github.io:
   - `https://github.com/yaaminiv/yaaminiv.github.io/archive/v2019.zip`
 
+Sam:
+
+- github.io:
+  - `https://github.com/RobertsLab/sams-notebook/archive/v2019.zip`
+
 #### 2018 snapshots
