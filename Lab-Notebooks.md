@@ -60,10 +60,6 @@ Steven:
 - github.io:
   - `https://github.com/RobertsLab/resources/blob/master/archive/sr320.github.io-2019.zip`    
 
-Jay
-
-- ONS:
-  - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
 
 Yaamini:
 
@@ -76,3 +72,15 @@ Sam:
   - `https://github.com/RobertsLab/sams-notebook/archive/v2019.zip`
 
 #### 2018 snapshots
+
+Jay
+
+- ONS:
+  - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
+
+#### 2015 snapshots
+
+Jake
+
+- ONS:
+  - `https://eagle.fish.washington.edu/trilobite/notebooks/jake.zip`
