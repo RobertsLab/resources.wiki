@@ -71,6 +71,9 @@ Sam:
 - github.io:
   - `https://github.com/RobertsLab/sams-notebook/archive/v2019.zip`
 
+- Jupyter notebooks:
+  - `https://github.com/RobertsLab/code/archive/v2019.zip`
+
 #### 2018 snapshots
 
 Jay
