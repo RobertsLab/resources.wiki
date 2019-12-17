@@ -92,5 +92,5 @@ Steven:
 
 Jake
 
-- ONS:
+- Blogspot:
   - `https://eagle.fish.washington.edu/trilobite/notebooks/jake.zip`
