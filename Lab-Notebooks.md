@@ -78,6 +78,13 @@ Jay
 - ONS:
   - `https://eagle.fish.washington.edu/trilobite/notebooks/jay.zip`
 
+#### 2016 snapshots
+
+Steven:
+
+- ONS:
+  - `https://eagle.fish.washington.edu/trilobite/notebooks/steven.zip`   
+
 #### 2015 snapshots
 
 Jake
