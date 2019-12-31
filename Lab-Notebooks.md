@@ -33,7 +33,6 @@ Note sometimes revisions take a few minutes to render on GitHub.
 —-
 
 Other options include:
-- [Open Notebook Science Network](http://onsnetwork.org/)(based on Wordpress). See [Sam's Notebook](http://onsnetwork.org/kubu4/).
 - [genefish.wordpress.com](genefish.wordpress.com) (ask Steven for an account). See [Grace's Notebook](https://genefish.wordpress.com/author/graceac9/)
 
 ## Make sure it is reproducible
