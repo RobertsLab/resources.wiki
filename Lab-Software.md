@@ -169,14 +169,20 @@ trinity (2.3.2)
 
 ```
 $/home/shared
-abacus           bowtie2-2.3.4.1-linux-x86_64  hmmer-2.3                       lib                  ncbi-blast-2.6.0+-src  ReAdW                       samtools-1.8     tmhmm-2.0c
-bedtools-2.28.0  bsmap                         hmmer-3.1b2-linux-intel-x86_64  macau                nseg                   RECON-1.08                  seqkit.v0.9.3    TransDecoder-3.0.1
-BerkleyDB        BUSCO_v1.22                   igvtools                        methpipe             PBSuite_15.8.24        RepeatMasker-4.0.7          SGE6.2u5p2       TrimGalore-0.4.5
-bin              comet                         include                         MethylExtract_1.9.1  pecan                  RepeatModeler-open-1.0.11   share            Trimmomatic-0.36
-Bismark-0.19.1   doc                           isb-2.6.0+-changes-vers2.patch  miniconda2           pitchfork              RepeatScout-1.0.5           signalp-4.1      trinityrnaseq-Trinity-v2.4.0
-bissnp           etc                           jellyfish-2.2.6                 miniconda3           ProtDigSim             rmblast_2.6.0               SparseAssembler  trinityrnaseq-Trinity-v2.8.4
-BisSNP           fastqc_0.11.7                 kallisto                        MSFileReader         proteowiz              RNAMMER                     sra-toolkit      Trinotate-3.0.2
-blastdb          gsl                           last-658                        MultiQC              pyfaidx-0.5.5.2        salmon-0.11.3-linux_x86_64  src              var
+abacus                        doc                             jellyfish-2.2.6        nseg                       rmblast_2.6.0               tmhmm-2.0c
+bedtools-2.28.0               EMBOSS-6.6.0                    kallisto               PBSuite_15.8.24            RNAMMER                     TransDecoder-3.0.1
+BerkleyDB                     etc                             last-658               pecan                      salmon-0.11.3-linux_x86_64  TrimGalore-0.4.5
+bin                           fastqc_0.11.7                   lib                    pitchfork                  samtools-1.8                Trimmomatic-0.36
+Bismark-0.19.1                gsl                             macau                  ProtDigSim                 seqkit.v0.9.3               trinityrnaseq-Trinity-v2.4.0
+bissnp                        hmmer-2.3                       methpipe               proteowiz                  SGE6.2u5p2                  trinityrnaseq-Trinity-v2.8.4
+BisSNP                        hmmer-3.1b2-linux-intel-x86_64  MethylExtract_1.9.1    pyfaidx-0.5.5.2            share                       Trinotate-3.0.2
+blastdb                       IGV_Linux_2.6.1                 miniconda2             ReAdW                      Sibelia-3.0.7-Linux         var
+bowtie2-2.3.4.1-linux-x86_64  igvtools                        miniconda3             RECON-1.08                 signalp-4.1
+bsmap                         igv-webapp                      MSFileReader           RepeatMasker-4.0.7         SparseAssembler
+BUSCO_v1.22                   include                         MultiQC                RepeatModeler-open-1.0.11  sra-toolkit
+comet                         isb-2.6.0+-changes-vers2.patch  ncbi-blast-2.6.0+-src  RepeatScout-1.0.5          src
+
+
 
 ```
 
@@ -199,10 +205,12 @@ jupyter (with R Kernel)
 
 ```
 $/home/shared
-alpaca           bin                           bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7          kmergenie-1.7044   MultiQC                PBSuite_15.8.24     rmblast_2.6.0     TrimGalore-0.4.5
-anaconda3        Bismark-v0.17.0               BSMap                         IGVTools                Log-Log4perl-1.49  ncbi-blast-2.6.0+-src  pecan               samtools-1.6      wgs-assembler
-bbmap_38.44      BisSNP                        bwa-0.7.17                    jellyfish-2.2.6         meraculous-2.2.5   ncbi-blast-2.7.1+-src  pyfaidx-0.5.3.1     samtools-1.8
-bedtools-2.28.0  bowtie2-2.3.3.1-linux-x86_64  ectools-0.1                   kallisto_linux-v0.43.1  Meraculous-v2.2.5  parallel-20180422      RepeatMasker-4.0.7  SOAPdenovo2-r241
+alpaca           Bismark-v0.17.0               bwa-0.7.17      igv-webapp              macau                  ncbi-blast-2.7.1+-src  RepeatMasker-4.0.7  TrimGalore-0.4.5
+anaconda3        BisSNP                        ectools-0.1     jellyfish-2.2.6         meraculous-2.2.5       parallel-20180422      rmblast_2.6.0       wgs-assembler
+bbmap_38.44      bowtie2-2.3.3.1-linux-x86_64  EMBOSS-6.6.0    kallisto_linux-v0.43.1  Meraculous-v2.2.5      PBSuite_15.8.24        samtools-1.6
+bedtools-2.28.0  bowtie2-2.3.4.1-linux-x86_64  fastqc_v0.11.7  kmergenie-1.7044        MultiQC                pecan                  samtools-1.8
+bin              BSMap                         IGVTools        Log-Log4perl-1.49       ncbi-blast-2.6.0+-src  pyfaidx-0.5.3.1        SOAPdenovo2-r241
+
 
 ```
 
