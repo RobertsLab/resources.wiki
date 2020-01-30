@@ -73,6 +73,11 @@ Sam:
 - Jupyter notebooks and R Projects:
   - `https://github.com/RobertsLab/code/archive/v2019.zip`
 
+Laura: 
+
+- github.io: 
+  - `https://github.com/laurahspencer/LabNotebook/releases/tag/v2019`
+
 #### 2018 snapshots
 
 Jay
