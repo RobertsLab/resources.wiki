@@ -76,7 +76,7 @@ Sam:
 Laura: 
 
 - github.io: 
-  - `https://github.com/laurahspencer/LabNotebook/releases/tag/v2019`
+  - `https://github.com/laurahspencer/LabNotebook/archive/v2019.zip`
 
 #### 2018 snapshots
 
