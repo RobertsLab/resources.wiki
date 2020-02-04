@@ -191,13 +191,13 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genome Feature Tracks
 
-- [Olurida_v081-20190709.CDS.gff]((https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.CDS.gff)
+* [Olurida_v081-20190709.CDS.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.CDS.gff) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.CDS.gff`
 
-- [Olurida_v081-20190709.exon.gff]((https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.exon.gff)
+* [Olurida_v081-20190709.exon.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.exon.gff) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.exon.gff`
 
-- [Olurida_v081-20190709.gene.gff]((https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.gene.gff)
+* [Olurida_v081-20190709.gene.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.gene.gff) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.gene.gff`
 
-- [Olurida_v081-20190709.mRNA.gff]((https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.mRNA.gff)
+* [Olurida_v081-20190709.mRNA.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.mRNA.gff) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.mRNA.gff`
 
 * [Olurida_v081_TE-Cg.gff](http:/owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff) : `http://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_TE-Cg.gff`
 
