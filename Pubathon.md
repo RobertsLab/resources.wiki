@@ -1,15 +1,27 @@
 # Pub-a-thon 2020
 
-**Oyster larval proteomics - 2015**  -   _Grace_            
+1) **Oyster larval proteomics - 2015**  -   _Grace_            
 [Working draft](https://docs.google.com/document/d/1OaYNzlOJr5QibCYt8--GMNGvXlzHPR9_daCkNUVkj-U/edit)   
 [Rhonda's repo](https://github.com/RobertsLab/project-pacific.oyster-larvae)      
 [Paper repo (clean repo)](https://github.com/grace-ac/paper-pacific.oyster-larvae)           
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
-**Crab project - 2020**  -  _Grace_            
+2) **Crab project - 2020**  -  _Grace_            
 [Working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit)    
 [Crab project repo](https://github.com/RobertsLab/project-crab)   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+
+3) **Virginica gonad methylation** - _Yaamini_     
+[Working draft](https://docs.google.com/document/d/1gOMJrnhs4D-jCKWlJK2tm0Z27IrSqMkmc7K1pDBmqi0/edit?usp=sharing)
+[Repo](https://github.com/RobertsLab/paper-virginica-gonad-methylation)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal: Frontiers
+
+4) **Gigas/Virginica gonad/offspring methylation** - _Yaamini_ 
+_Associated repo and draft coming soon_
+
+5) **Gigas/Virginica multiple tissue/method** - _Yaamini_
+_Associated repo and draft coming soon_
 
 ---
 # Pub-a-thon 2019
