@@ -23,6 +23,16 @@ _Associated repo and draft coming soon_
 5) **Gigas/Virginica multiple tissue/method** - _Yaamini_
 _Associated repo and draft coming soon_
 
+5) **Oly larvae food and temp** - _Laura_     
+[draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)     
+[repo](https://github.com/laurahspencer/O.lurida_Temperature)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+
+6) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
+[draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
+[repo](https://github.com/sr320/paper-oly-mbdbs-gen)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  
+
 ---
 # Pub-a-thon 2019
 
@@ -55,7 +65,7 @@ d) **2016 Temperature treated C.gigas larvae**   - _Shelly_
 e) **Winter temp/pH affect Oly reproduction & larval viability (2017 exp.)**  - _Laura_     
 [Working Draft](https://docs.google.com/document/d/1w1Q96zWfGFVSOKLW7N-J044pljUdmaPQ9I7J7E-tS4A/edit?usp=sharing)  
 [Repo](https://github.com/laurahspencer/O.lurida_Stress)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
 
 d) **Oly larvae food and temp** - _Laura_     
 [draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)     
