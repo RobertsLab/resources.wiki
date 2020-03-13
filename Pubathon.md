@@ -17,7 +17,7 @@
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
 Journal: Frontiers
 
-4) **Gigas/Virginica gonad/offspring methylation** - _Yaamini_ 
+4) **Gigas/Virginica gonad/offspring methylation** - _Yaamini_
 _Associated repo and draft coming soon_
 
 5) **Gigas/Virginica multiple tissue/method** - _Yaamini_
@@ -29,9 +29,31 @@ _Associated repo and draft coming soon_
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 6) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
-[draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
-[repo](https://github.com/sr320/paper-oly-mbdbs-gen)  
+[Working Draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
+[GitHub](https://github.com/sr320/paper-oly-mbdbs-gen)  
 ![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  
+
+7) **Geoduck Env Memory Genome Paper** - Hollie et al    
+[Working draft](https://docs.google.com/document/d/10Wmr_ceODWreZfS8WPekvoBwD2xEqlq28iSitapHTHA/edit)   
+[OSF](https://osf.io/yem8n/)    
+[GitHub](https://github.com/hputnam/Geoduck_Meth)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 # Pub-a-thon 2019
