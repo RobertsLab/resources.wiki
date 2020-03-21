@@ -38,11 +38,14 @@ _Associated repo and draft coming soon_
 [OSF](https://osf.io/yem8n/)    
 [GitHub](https://github.com/hputnam/Geoduck_Meth)   
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
-Journal: 
+Journal:
 
 
 
 
+8)  **Hatchery Microbiome**   - _Emma_     
+[Working Draft](https://docs.google.com/document/d/1amaNX86VUDcXi0UGzgmHYt8QVe6fSuVcT1oYohlFCDM/edit?ts=5b918dab)    
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 
 
