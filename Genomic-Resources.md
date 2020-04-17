@@ -10,6 +10,8 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Transcriptomes
 
+* [RNA-seq sample list](https://docs.google.com/spreadsheets/d/1d17yg5F5gKKC66O8QkTIlPxljJeuX7ZsG46pkBr1lNQ/edit#gid=0)
+
 * [cbai_transcriptome_v1.5.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.5.fasta)
 
   - MD5 = e61d68c45728ffbb91e3d34c087d9aa9
