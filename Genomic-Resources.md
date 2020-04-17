@@ -37,6 +37,8 @@ Here we try to compile genomic resources such that they are readily available an
 
   - Initial Trinity assembly from [20200122](https://robertslab.github.io/sams-notebook/2020/01/22/Transcriptome-Assembly-C.bairdi-with-MEGAN6-Taxonomy-specific-Reads-with-Trinity-on-Mox.html)
 
+  - internal short-hand: includes 2018, 2019 with Arthropoda only reads.
+
 ---
 
 # _Crassostrea gigas_
