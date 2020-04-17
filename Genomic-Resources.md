@@ -23,6 +23,8 @@ Here we try to compile genomic resources such that they are readily available an
 
   - [Annotation](https://robertslab.github.io/sams-notebook/2020/04/08/Transcriptome-Annotation-C.bairdi-MEGAN-Trinity-Assembly-Using-DIAMOND-BLASTx-on-Mox.html)
 
+  - internal short-hand: includes 2018, 2019, 2020-GW with Arthropoda only reads.
+
 
 * [cbai_transcriptome_v1.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.0.fasta)
 
