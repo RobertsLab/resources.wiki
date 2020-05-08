@@ -18,6 +18,8 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = 01adbd54298495c147767b19ee5c0de9
 
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/08/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-v2.0-Transcriptome.html): C:98.8%[S:24.9%,D:73.9%],F:0.9%,M:0.3%,n:978
+
   - FastA index (```samtools faidx```)
 
     - [cbai_transcriptome_v2.0.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.0.fasta.fai)
