@@ -7,9 +7,10 @@
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 2) **Crab project - 2020**  -  _Grace_            
-[Working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit)    
+[First transcriptome working draft](https://docs.google.com/document/d/1xZjT_2ix39jhFGhPjUqjOIubCEZfnl9yDddIjR3nY38/edit)    
+[New transcriptome working draft](https://docs.google.com/document/d/1L2Iil705Qu-GeZOtdV5STjDevfpHHHWcrgMiqw1Wn7Y/edit?usp=sharing)             
 [Crab project repo](https://github.com/RobertsLab/project-crab)   
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 3) **Virginica gonad methylation** - _Yaamini_     
 [Working draft](https://docs.google.com/document/d/1gOMJrnhs4D-jCKWlJK2tm0Z27IrSqMkmc7K1pDBmqi0/edit?usp=sharing)
