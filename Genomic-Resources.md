@@ -12,6 +12,22 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [RNA-seq sample list](https://docs.google.com/spreadsheets/d/1d17yg5F5gKKC66O8QkTIlPxljJeuX7ZsG46pkBr1lNQ/edit#gid=0)
 
+* [cbai_transcriptome_v3.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta)
+
+  - Includes only pooled, unfiltered (i.e. no taxonomic selection) RNAseq data.
+
+  - MD5 =
+
+  - [BUSCOs]():
+
+  - FastA index (```samtools faidx```)
+
+    - [cbai_transcriptome_v3.0.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta.fai)
+
+  - [BLASTx annotation]()
+
+  - internal short-hand: includes 2018, 2019, 2020-UW with _no taxonomic filter_.
+
 * [cbai_transcriptome_v2.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.0.fasta)
 
   - Includes all, unfiltered (i.e. no taxonomic selection) RNAseq data.
