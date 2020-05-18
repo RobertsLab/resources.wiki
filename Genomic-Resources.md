@@ -30,7 +30,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [cbai_transcriptome_v2.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.0.fasta)
 
-  - Includes all, unfiltered (i.e. no taxonomic selection) RNAseq data.
+  - Also referred to as [`20200507.C_bairdi.Trinity.fasta`](https://robertslab.github.io/sams-notebook/2020/05/02/Transcriptome-Assembly-C.bairdi-All-RNAseq-Data-Without-Taxonomic-Filters-with-Trinity-on-Mox.html).
 
   - MD5 = 01adbd54298495c147767b19ee5c0de9
 
@@ -41,6 +41,11 @@ Here we try to compile genomic resources such that they are readily available an
     - [cbai_transcriptome_v2.0.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.0.fasta.fai)
 
   - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200508_cbai_diamond_blastx_transcriptome-v2.0/20200507.C_bairdi.Trinity.blastx.outfmt6)
+
+  - [GO Terms Annotation](https://gannet.fish.washington.edu/Atumefaciens/20200513_cbai_trinotate_transcriptome-v2.0/20200513.cbai.trinotate.go_annotations.txt) (Trinotate)
+
+  - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _no taxonomic filter_.
+
 
 * [cbai_transcriptome_v1.5.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.5.fasta)
 
