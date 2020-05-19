@@ -16,15 +16,15 @@ Here we try to compile genomic resources such that they are readily available an
 
   - Includes only pooled, unfiltered (i.e. no taxonomic selection) RNAseq data.
 
-  - MD5 =
+  - MD5 = `5516789cbad5fa9009c3566003557875`
 
-  - [BUSCOs]():
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/19/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v3.0.html): `C:97.6%[S:39.1%,D:58.5%],F:1.6%,M:0.8%,n:978`
 
   - FastA index (```samtools faidx```)
 
     - [cbai_transcriptome_v3.0.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta.fai)
 
-  - [BLASTx annotation]()
+  - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200519_cbai_diamond_blastx_transcriptome_v3.0/20200518.C_bairdi.Trinity.blastx.outfmt6)
 
   - internal short-hand: includes 2018, 2019, 2020-UW with _no taxonomic filter_.
 
@@ -32,9 +32,9 @@ Here we try to compile genomic resources such that they are readily available an
 
   - Also referred to as [`20200507.C_bairdi.Trinity.fasta`](https://robertslab.github.io/sams-notebook/2020/05/02/Transcriptome-Assembly-C.bairdi-All-RNAseq-Data-Without-Taxonomic-Filters-with-Trinity-on-Mox.html).
 
-  - MD5 = 01adbd54298495c147767b19ee5c0de9
+  - MD5 = `01adbd54298495c147767b19ee5c0de9`
 
-  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/08/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-v2.0-Transcriptome.html): C:98.8%[S:24.9%,D:73.9%],F:0.9%,M:0.3%,n:978
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/08/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-v2.0-Transcriptome.html): `C:98.8%[S:24.9%,D:73.9%],F:0.9%,M:0.3%,n:978`
 
   - FastA index (```samtools faidx```)
 
