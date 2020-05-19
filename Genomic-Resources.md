@@ -61,7 +61,7 @@ Here we try to compile genomic resources such that they are readily available an
   - [GO Terms Annotation]() (Trinotate)
 
   - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _Arthropoda_ only reads.
-  
+
 
 * [cbai_transcriptome_v1.5.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.5.fasta)
 
@@ -286,6 +286,10 @@ Here we try to compile genomic resources such that they are readily available an
 
 
 ## Genome Feature Tracks
+
+* [Olurida_v081_genome_snap02.all.renamed.putative_function.domain_added.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_genome_snap02.all.renamed.putative_function.domain_added.gff) (2.9GB) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081_genome_snap02.all.renamed.putative_function.domain_added.gff`
+
+  - MD5 = `f54512bd964f45645c34b1e8e403a2b0`
 
 * [Olurida_v081-20190709.CDS.gff](https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.CDS.gff) : `https://owl.fish.washington.edu/halfshell/genomic-databank/Olurida_v081-20190709.CDS.gff`
 
