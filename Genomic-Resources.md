@@ -14,8 +14,6 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [cbai_transcriptome_v3.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta)
 
-  - Includes only pooled, unfiltered (i.e. no taxonomic selection) RNAseq data.
-
   - MD5 = `5516789cbad5fa9009c3566003557875`
 
   - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/19/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v3.0.html): `C:97.6%[S:39.1%,D:58.5%],F:1.6%,M:0.8%,n:978`
@@ -24,7 +22,7 @@ Here we try to compile genomic resources such that they are readily available an
 
     - [cbai_transcriptome_v3.0.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta.fai)
 
-  - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200519_cbai_diamond_blastx_transcriptome_v3.0/20200518.C_bairdi.Trinity.blastx.outfmt6)
+  - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200519_cbai_diamond_blastx_transcriptome_v3.0/20200518.C_bairdi.Trinity.blastx.outfmt6) (outfmt6)
 
   - internal short-hand: includes 2018, 2019, 2020-UW with _no taxonomic filter_.
 
@@ -49,7 +47,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   * [cbai_transcriptome_v1.6.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.6.fasta)
 
-    - MD5 = 6d419f521de6a8d25d4f96eae9a23c06
+    - MD5 = `6d419f521de6a8d25d4f96eae9a23c06`
 
     - FastA index (```samtools faidx```)
 
@@ -62,13 +60,13 @@ Here we try to compile genomic resources such that they are readily available an
 
     - [GO Terms Annotation]() (Trinotate)
 
-    - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with Arthropoda only reads.
+    - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _Arthropoda_ only reads.
 
 * [cbai_transcriptome_v1.5.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.5.fasta)
 
-  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/04/07/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-MEGAN-Transcriptome.html): C:91.8%[S:64.0%,D:27.8%],F:5.9%,M:2.3%,n:978
+  - MD5 = `e61d68c45728ffbb91e3d34c087d9aa9`
 
-  - MD5 = e61d68c45728ffbb91e3d34c087d9aa9
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/04/07/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-MEGAN-Transcriptome.html): C:91.8%[S:64.0%,D:27.8%],F:5.9%,M:2.3%,n:978
 
   - FastA index (```samtools faidx```)
 
@@ -86,9 +84,9 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [cbai_transcriptome_v1.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.0.fasta)
 
-  - MD5 = fb28a203154b44b67ec2e2476d96d326
+  - MD5 = `fb28a203154b44b67ec2e2476d96d326`
 
-  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/02/07/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-MEGAN-Transcriptome.html): C:85.5%[S:64.7%,D:20.8%],F:9.3%,M:5.2%,n:978
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/02/07/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-MEGAN-Transcriptome.html): `C:85.5%[S:64.7%,D:20.8%],F:9.3%,M:5.2%,n:978`
 
   - FastA index (```samtools faidx```)
 
@@ -101,7 +99,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   - [GO Terms Annotation](https://gannet.fish.washington.edu/Atumefaciens/20200126_cbai_trinotate_megan/20200126.cbai.trinotate.go_annotations.txt) (Trinotate)
 
-  - internal short-hand: includes 2018, 2019 with Arthropoda only reads.
+  - internal short-hand: includes 2018, 2019 with _Arthropoda_ only reads.
 
 ---
 
