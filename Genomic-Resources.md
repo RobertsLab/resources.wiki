@@ -417,11 +417,3 @@ Subset of version 1 (v1) that only includes sequences with e-value < 1E-20. Base
 
 
 ---
-
-# _Chionoecetes bairdi_
-
-## Transcriptome:
-
-* [Chionoecete_bairdi_trans_v1.fasta](http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta) : `http://gannet.fish.washington.edu/seashell/snaps/Chionoecete_bairdi_trans_v1.fasta`
-
-  - md5: 189aee3ca982d3fd604b259ee05a42d4
