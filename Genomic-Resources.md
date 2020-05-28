@@ -48,6 +48,25 @@ Here we try to compile genomic resources such that they are readily available an
 
   - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _no taxonomic filter_.
 
+* [cbai_transcriptome_v1.7.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.7.fasta)
+
+  - MD5 = `af543720630e976ca41be3587dde242b`
+
+  - Assembly from [20200527](https://robertslab.github.io/sams-notebook/2020/05/27/Transcriptome-Assembly-C.bairdi-All-Pooled-Arthropoda-only-RNAseq-Data-with-Trinity-on-Mox.html)
+
+  - FastA index (```samtools faidx```)
+
+    - [cbai_transcriptome_v1.7.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.7.fasta.fai) :
+        `https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.7.fasta.fai`
+
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/05/27/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v1.7.html): `C:81.9%[S:66.9%,D:15.0%],F:11.1%,M:7.0%,n:978`
+
+  - [BLASTx Annotation](https://gannet.fish.washington.edu/Atumefaciens/20200527_cbai_diamond_blastx_transcriptome_v1.7/cbai_transcriptome_v1.7.blastx.outfmt6) (outfmt6)
+
+  - [GO Terms Annotation] (Trinotate)
+
+  - internal short-hand: includes 2018, 2019, 2020-UW with _Arthropoda_ only reads.
+
 
 * [cbai_transcriptome_v1.6.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.6.fasta)
 
