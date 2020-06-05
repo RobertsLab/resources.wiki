@@ -2,6 +2,17 @@
 
 ## In any emergency, dial 911 from any laboratory phone.
 
+
+## !! A CLOTH FACEMASK IS REQUIRED FOR ANY LAB WORK WHEN MORE THAN _ONE_ PERSON IS PRESENT !!
+
+Univ. of Washington Environmental Health & Safety guidance on facemasks:
+
+- [facemask-guidance-COVID-19.pdf](https://www.ehs.washington.edu/system/files/resources/facemask-guidance-COVID-19.pdf) (PDF)
+
+### All laboratory work must be _pre-approved_ by the SAFS Director (Andre Punt). Contact Steven for information on initiating the approval process.
+
+---
+
 #### Before beginning any work in the laboratory, please complete the following:
 
 1. Read through the Personal Protective Equipment (PPE) Hazard Assessment for our lab:
