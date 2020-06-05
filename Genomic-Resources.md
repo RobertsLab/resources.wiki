@@ -12,6 +12,22 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [RNA-seq sample list](https://docs.google.com/spreadsheets/d/1d17yg5F5gKKC66O8QkTIlPxljJeuX7ZsG46pkBr1lNQ/edit#gid=0)
 
+* [cbai_transcriptome_v3.1.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.1.fasta)
+
+  - MD5 = `aeec8ffbf8fa44fb1750caee6abaf68a`
+
+  - [BUSCOs](): `C:96.5%[S:40.3%,D:56.2%],F:2.2%,M:1.3%,n:978`
+
+  - FastA index (```samtools faidx```)
+
+    - [cbai_transcriptome_v3.1.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.1.fasta.fai)
+
+  - [BLASTx annotation]() (outfmt6)
+
+  - [GO Terms Annotation]() (Trinotate)
+
+  - internal short-hand: includes 2018, 2019, 2020-UW with _non_Alveolata_. Derived from `cbai_transcriptome_v3.0.fasta`
+
 * [cbai_transcriptome_v3.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.0.fasta)
 
   - Assembly from [20200518](https://robertslab.github.io/sams-notebook/2020/05/18/Transcriptome-Assembly-C.bairdi-All-Pooled-RNAseq-Data-Without-Taxonomic-Filters-with-Trinity-on-Mox.html)
