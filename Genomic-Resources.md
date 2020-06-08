@@ -16,7 +16,7 @@ Here we try to compile genomic resources such that they are readily available an
 
   - MD5 = `aeec8ffbf8fa44fb1750caee6abaf68a`
 
-  - [BUSCOs](): `C:96.5%[S:40.3%,D:56.2%],F:2.2%,M:1.3%,n:978`
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/06/05/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v3.1.html): `C:96.5%[S:40.3%,D:56.2%],F:2.2%,M:1.3%,n:978`
 
   - FastA index (```samtools faidx```)
 
@@ -50,7 +50,7 @@ Here we try to compile genomic resources such that they are readily available an
 
     - MD5 = `1fb788175f9bb7cd5145370a399ae857`
 
-    - [BUSCOs](): `C:98.3%[S:25.2%,D:73.1%],F:1.4%,M:0.3%,n:978`
+    - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/06/05/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v2.1.html): `C:98.3%[S:25.2%,D:73.1%],F:1.4%,M:0.3%,n:978`
 
     - FastA index (```samtools faidx```)
 
