@@ -22,7 +22,7 @@ Here we try to compile genomic resources such that they are readily available an
 
     - [cbai_transcriptome_v3.1.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v3.1.fasta.fai)
 
-  - [BLASTx annotation]() (outfmt6)
+  - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200608_cbai_diamond_blastx_v2.1_v3.1/cbai_transcriptome_v3.1.blastx.outfmt6) (outfmt6)
 
   - [GO Terms Annotation]() (Trinotate)
 
@@ -56,7 +56,7 @@ Here we try to compile genomic resources such that they are readily available an
 
       - [cbai_transcriptome_v2.1.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.1.fasta.fai)
 
-    - [BLASTx annotation]()
+    - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200608_cbai_diamond_blastx_v2.1_v3.1/cbai_transcriptome_v2.1.blastx.outfmt6)
 
 
     - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _non_Alveolata_. Derived from `cbai_transcriptome_v2.0.fasta`
