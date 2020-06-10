@@ -16,6 +16,8 @@ Everyone will follow the [code of conduct](https://github.com/RobertsLab/resourc
 
 There is a lot going on during your graduate education. Staying organized and not overwhelmed is key. In the same vein, time-management is key. There are several strategies for this. I suggest reading "Getting Things Done". Finding time outside of lab to recharge your mind and body is certainly encouraged.
 
+_Ideas to add_:
+- Expectations for students (and staff?) to participate in trainings/committees/self- and group-education to strive towards a more inclusive and equitable SAFS/STEM community  
 
 ### Research Methods
 A lot of our research [involves computational analysis](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. As might be evident, we using GitHub extensively and you will be using this to document code and data (and everything else).
