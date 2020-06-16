@@ -81,7 +81,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [cbai_transcriptome_v1.7.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.7.fasta)
 
-  - MD5 = `9ec94f059672054fa2b84fe33c4d1305`
+  - MD5 = `032d1f81c7744736ebeefe7f63ed6d95`
 
   - Assembly from [20200527](https://robertslab.github.io/sams-notebook/2020/05/27/Transcriptome-Assembly-C.bairdi-All-Pooled-Arthropoda-only-RNAseq-Data-with-Trinity-on-Mox.html)
 
