@@ -101,7 +101,7 @@ Here we try to compile genomic resources such that they are readily available an
 
 * [cbai_transcriptome_v1.6.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v1.6.fasta)
 
-  - MD5 = `6d419f521de6a8d25d4f96eae9a23c06`
+  - MD5 = `46d77ce86cdbbcac26bf1a6cb820651e`
 
   - FastA index (```samtools faidx```)
 
