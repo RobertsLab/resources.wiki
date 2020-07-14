@@ -7,7 +7,7 @@ See also:
 - https://d.pr/ods7R9 
 
 ## Plan
-This plan is currently maintained on the Lab GitHub Wiki and is also available via Slack and the SAFS SharePoint server.  It is updated by Roberts and any updates will also be circulated by email to the entire lab group. If the COVID situation changes, we may restrict access or expand access accordingly, designate new critical personnel or remove them, and thus will revise this document and recirculate. 
+This plan is currently maintained on the Lab GitHub Wiki and is also available via Slack and the SAFS SharePoint server, and [mirrored on Gdocs](https://docs.google.com/document/d/1UUBcdH3TZaXo-mOX_RXsrBZFwby0ctqShee4merHWPI/edit) It is updated by Roberts and any updates will also be circulated by email to the entire lab group. If the COVID situation changes, we may restrict access or expand access accordingly, designate new critical personnel or remove them, and thus will revise this document and recirculate. 
 
 No one is required to work in UW facilities; only do so if you feel comfortable doing so and meet essential personnel criteria. If you or someone else believes that the Health and Safety Plan is not being followed, notify Roberts immediately and remove yourself from the unsafe situation if able. Roberts will review the situation and adjust safety plan requirements and personnel designations accordingly.
 
