@@ -44,11 +44,11 @@ As of June 30,  the folks listed above are fully willing to come to work. YOU CA
 
 * You are willing to return to on campus work 
 * You have not tested positive for COVID-19
-* You do not have any new COVID-19 symptoms as defined by CDC
-* ou have completed the Working On-Site COVID-19 Symptom Attestation on Workday, and do so every day you come to work.
+* You do not have any new [COVID-19 symptoms](https://www.cdc.gov/coronavirus/2019-ncov/symptoms-testing/symptoms.html) as defined by CDC
+* You have completed the Working On-Site COVID-19 Symptom Attestation on [Workday](https://wd5.myworkday.com/uw/login.htmld), and do so every day you come to work.
 * Indicate on the lab calendar when and where you will be on campus.
 * Complete the the Daily Tracing Log - https://forms.gle/Pr8RauUYAkoH4zvD8
-* You have completed the EH&S COVID-19 Safety Training
+* You have completed the [EH&S COVID-19 Safety Training](https://www.ehs.washington.edu/training/covid-19-safety-training-back-workplace)
 * You adhere to the safety standards listed here. 
 
 
