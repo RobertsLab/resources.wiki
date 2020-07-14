@@ -12,10 +12,10 @@ This plan is currently maintained on the Lab GitHub Wiki and is also available v
 No one is required to work in UW facilities; only do so if you feel comfortable doing so and meet essential personnel criteria. If you or someone else believes that the Health and Safety Plan is not being followed, notify Roberts immediately and remove yourself from the unsafe situation if able. Roberts will review the situation and adjust safety plan requirements and personnel designations accordingly.
 
 ## Space
-Facilities include the labs FTR 209, FTR 213, and FTR 228, and conference space and offices in FTR 230, FTR 232, FTR 234, FTR 132, and FTR 134 (Appendix: Figures 1 & 2).  See also University Requirements for Covid-19 Prevention in the Workplace.
+Facilities include the labs FTR 209, FTR 213, and FTR 228, and conference space and offices in FTR 230, FTR 232, FTR 234, FTR 132, and FTR 134 (Appendix: Figures 1 & 2).  See also [University Requirements for Covid-19 Prevention in the Workplace](http://we.discover.uw.edu/Ma0R0r0zAt0jd00Wh0EH0I2)
 
 ## Personnel
-Only people in “critical research positions” are allowed on campus for the duration of Governor Inslee’s “Stay Home, Stay Healthy” order. Staff / students are not required to work on UW facilities. You have the option to opt out.  For our group the list of critical research employees includes people who are conducting “long-term experiments... for which a pause would cause undue harm and/or cost.” These people include:
+Only people in “critical research positions” are allowed on campus for the duration of [Governor Inslee’s “Stay Home, Stay Healthy” order](https://www.governor.wa.gov/sites/default/files/proclamations/20-25%20Coronovirus%20Stay%20Safe-Stay%20Healthy%20%28tmp%29%20%28002%29.pdf). Staff / students are not required to work on UW facilities. You have the option to opt-out.  For our group the list of critical research employees includes people who are conducting [“long-term experiments... for which a pause would cause undue harm and/or cost.”](https://www.washington.edu/coronavirus/2020/03/24/research-update-on-stay-home-stay-healthy-directive/) These people include:
 
 * Sam White
 
@@ -100,7 +100,7 @@ The UW will respond as described in https://www.washington.edu/coronavirus/#heal
 ## Mental health
 
 - We are living in uncertain, chaotic, scary times, and that can make it hard to manage mental health. If you're having mental health issues, you are not alone and UW has resources to support you! 
-- Here is a list of mental health resources available to you as a member of the UW community.
+- [Here](https://uwnetid.sharepoint.com/sites/safs/covid19/) is a list of mental health resources available to you as a member of the UW community.
 - Please also know that you can reach out to Steven (360-362-3626;  sr320@uw.edu) if you are struggling. I am not a counselor, but can help adjust your work assignments as needed and direct you to support resources. Prioritize your health before anything else.
 
 
