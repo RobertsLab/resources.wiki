@@ -62,7 +62,7 @@ The lab calendar (https://d.pr/WYJr2i) will be used to schedule time and locatio
 
 With reduced population density in academic buildings, we need to be extra vigilant about safety and security. If you are essential personnel and you will be working in a campus building, please:
 - Use the [UW SafeZone app](http://police.uw.edu/services/safe-zone-app/) to notify campus police when you arrive and depart from the building and to request assistance if you need it (e.g., if you arrive to find an exterior door open, if there is an unfamiliar person in the building).
-- Request a Husky NightWalk escort if you have any concerns about your safety as you leave the building to get to your car.
+- Request a [Husky NightWalk](http://police.uw.edu/services/safetyescortservices/) escort if you have any concerns about your safety as you leave the building to get to your car.
 - Keep lab doors LOCKED AT ALL TIMES.
 - Keep any windows in lab doors COVERED so that people in the hallway cannot see into the lab.
 - If you would like to carry pepper spray for self-defense, please let Steven know.
