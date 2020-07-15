@@ -8,28 +8,9 @@
 
 ##### Read the entirety of:
 
-- [Roberts Lab COVID-19 Health and Safety Plan](https://docs.google.com/document/d/1UUBcdH3TZaXo-mOX_RXsrBZFwby0ctqShee4merHWPI/edit?usp=sharing).
+- [Roberts Lab COVID-19 Health and Safety Plan](https://github.com/RobertsLab/resources/wiki/COVID-Health-and-Safety-Plan).
 
 In addition to required safety protocols, it also has links to other mental health and safety resources that may be useful.
-
-Key points:
-
-1. You are not required to work if you do not wish to. Accommodations will be made to complete any necessary lab work on your behalf.
-
-2. All laboratory work must be _pre-approved_ by the SAFS Director (Andre Punt). Contact Steven for information on initiating the approval process.
-
-3. Lab work must be scheduled with Steven in advance, and only _one person_ is permitted in a given lab space at any given time.
-
-4. A CLOTH FACEMASK IS REQUIRED FOR ANY LAB WORK.
-
-5. Complete the [UW Workday COVID-19 Symptom Attestation](https://wd5.myworkday.com/uw/login.htmld) _each day_ that you will be in lab.
-
-
-#### Univ. of Washington Environmental Health & Safety guidance on facemasks:
-
-- [facemask-guidance-COVID-19.pdf](https://www.ehs.washington.edu/system/files/resources/facemask-guidance-COVID-19.pdf) (PDF)
-
-
 
 ---
 
