@@ -83,10 +83,17 @@ _Please refrain from using any non alpha-numeric (including spaces) in file and 
 **Backup**    
 * The Google Docs spreadsheet [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit) is backed up on a regular basis? by downloading tab-delimited file and pushing to LabDocs Repository, with the file name `Nightingales.tsv`
 
+* `owl/nightingales` is automatically backed up to two locations, both managed by Synology apps:
+
+  - Amazon Glacier: Backup task occurs weekly on Mondays at 00:00.
+
+  - CloudSync to [UW Google Drive](https://drive.google.com/drive/folders/0BzKkDWZ6tIK4STQ5d2xQYVdyN28?usp=sharing): Backup occurs in real-time any time new files, or changes to existing files, are detected.
+
 
 
 **SRA Upload**
-...
+
+* Sam will upload all high-throughput sequencing data to the [NCBI Short Read Archive (SRA)](https://submit.ncbi.nlm.nih.gov/about/sra/). Once submitted, the BioProject accession and a link to the NCBI BioProject will be added to the `SRA` column in the [Nightingales Google Spreadsheet](https://docs.google.com/spreadsheets/d/1_XqIOPVHSBVGscnjzDSWUeRL7HUHXfaHxVzec-I-8Xk/edit).
 
 
 ---
