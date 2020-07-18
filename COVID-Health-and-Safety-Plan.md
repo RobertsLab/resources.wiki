@@ -42,7 +42,7 @@ As of June 30,  the folks listed above are fully willing to come to work. YOU CA
 
 **For those people in “critical research positions”, you may only come to campus if the following criteria are fulfilled:**
 
-* You have completed the [EH&S COVID-19 Safety Training](https://www.ehs.washington.edu/training/covid-19-safety-training-back-workplace)
+* You have completed the [EH&S COVID-19 Safety Training](https://www.ehs.washington.edu/training/covid-19-safety-training-back-workplace). Note that non-UW employees can complete the training material via https://forms.gle/JvsyXSFkvjX8oK8z8
 
 and DAILY...
 * You are willing to return to on-campus work
