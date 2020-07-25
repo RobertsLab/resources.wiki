@@ -26,8 +26,8 @@ _Associated repo and draft coming soon_
 
 5) **Oly larvae food and temp** - _Laura_     
 [draft](https://docs.google.com/document/d/1Z9RlHad5NFY4yJozZLaY_nmpBOuQMTijcu8BQDDleAI/edit?usp=sharing)     
-[repo](https://github.com/laurahspencer/O.lurida_Temperature)  
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal: Aquaculture  
 
 6) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
 [Working Draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
