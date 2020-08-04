@@ -30,7 +30,7 @@ The purpose of the lab group is to grow as scientists and as people. Our intent 
 
 To foster the intended lab environment, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule. 
 
-NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss a meeting). Science hour is optional, but highly encouraged!  
+NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss an occasional meeting). Science hour is optional, but highly encouraged!  
  
 - Biweekly Project Progress Lab Meetings (1 hour): All members discuss their activities since the last meeting, planned activities for the next two weeks, and to get help from lab members on project-related issues.  
 
@@ -38,6 +38,7 @@ NOTE: To enable attendance, all meetings are either held in person with the opti
 
 - Weekly Science Hour (Fridays, 1:30-4:30 but join when you can): A casual meeting to hang out, and sometimes tackle science issues/questions with the "hive mind" - e.g. we spenc time debugging a script, interpreting a statistical analysis, interpreting/providing feedback on figures, or discuss science concepts that require more time than is available during the biweekly lab meetings. 
 
+- Practice presentation meetings (occasionally): When members prepare a presentation for a conference or symposium (etc.), they are expected to give a practice presentation to the lab group. For a 15 minute presentation, we schedule at least 1hr to deliver it, then receive lots of feedback. This exercise is invaluable, and greatly improves presentations. 
 ---
 
 This should be enough to know what you have gotten in to.
