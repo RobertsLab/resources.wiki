@@ -24,6 +24,20 @@ Electronic Open Lab Notebooks are also central to the lab. You will be required 
 Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and I can completely reproduce it in 5 years.
 
 
+### Lab Environment
+
+The purpose of the lab group is to grow as scientists and as people. Our intent is to maintain an open, welcoming, and communicative environment among all lab members. You are encouraged to approach any member of the lab with questions or issues related to science or otherwise. As the old idiom goes, "there are no stupid questions". It is okay to make mistakes, but it is not okay to hide your mistakes from others - addressing them and learning from them is how we grow as scientists. Similarly, if you disagree with lab members on any issue you are encouraged to challenge them directly. 
+
+To foster the intended lab environment, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule. 
+
+NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss a meeting). Science hour is optional, but highly encouraged!  
+ 
+- Biweekly Project Progress Lab Meetings (1 hour): All members discuss their activities since the last meeting, planned activities for the next two weeks, and to get help from lab members on project-related issues.  
+
+- Biweekly Diversity, Equity and Inclusion Meetings (1 hour): This biweekly meeting provides space to learn, discuss, and engage in initiatives that further lab members' understanding about the institutionalized oppression present in academia. Example activities include reading articles prior to the meeting to discuss, tackling action items to improve DEI in the lab and/or department.  
+
+- Weekly Science Hour (Fridays, 1:30-4:30 but join when you can): A casual meeting to hang out, and sometimes tackle science issues/questions with the "hive mind" - e.g. we spenc time debugging a script, interpreting a statistical analysis, interpreting/providing feedback on figures, or discuss science concepts that require more time than is available during the biweekly lab meetings. 
+
 ---
 
 This should be enough to know what you have gotten in to.
