@@ -27,7 +27,7 @@ Only people in “critical research positions” are allowed on campus for the d
 
 * Sam Strauss (July 19 - August 19)
 
-* (July 19 - August 19)
+* Vivian Angrisani (July 19 - August 19)
 
 * Delaney Lawson
 
