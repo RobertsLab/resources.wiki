@@ -1,5 +1,3 @@
-# Roberts Lab COVID-19 Health and Safety Plan
-
 Last updated: 14 July 2020; in effect until further notice
 See also:
 - https://www.washington.edu/research/announcements/mitigating-impacts-to-research-activities-due-to-covid-19/
