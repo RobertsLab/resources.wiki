@@ -46,20 +46,19 @@ Here we try to compile genomic resources such that they are readily available an
 
   - internal short-hand: includes 2018, 2019, 2020-UW with _no taxonomic filter_.
 
-  * [cbai_transcriptome_v2.1.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.1.fasta)
+* [cbai_transcriptome_v2.1.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.1.fasta)
 
-    - MD5 = `1fb788175f9bb7cd5145370a399ae857`
+  - MD5 = `1fb788175f9bb7cd5145370a399ae857`
 
-    - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/06/05/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v2.1.html): `C:98.3%[S:25.2%,D:73.1%],F:1.4%,M:0.3%,n:978`
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/06/05/Transcriptome-Assessment-BUSCO-Metazoa-on-C.bairdi-Transcriptome-v2.1.html): `C:98.3%[S:25.2%,D:73.1%],F:1.4%,M:0.3%,n:978`
 
-    - FastA index (```samtools faidx```)
+  - FastA index (```samtools faidx```)
 
-      - [cbai_transcriptome_v2.1.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.1.fasta.fai)
+    - [cbai_transcriptome_v2.1.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.1.fasta.fai)
 
-    - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200608_cbai_diamond_blastx_v2.1_v3.1/cbai_transcriptome_v2.1.blastx.outfmt6)
+  - [BLASTx annotation](https://gannet.fish.washington.edu/Atumefaciens/20200608_cbai_diamond_blastx_v2.1_v3.1/cbai_transcriptome_v2.1.blastx.outfmt6)
 
-
-    - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _non_Alveolata_. Derived from `cbai_transcriptome_v2.0.fasta`
+  - internal short-hand: includes 2018, 2019, 2020-GW, 2020-UW with _non_Alveolata_. Derived from `cbai_transcriptome_v2.0.fasta`
 
 * [cbai_transcriptome_v2.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_transcriptome_v2.0.fasta)
 
