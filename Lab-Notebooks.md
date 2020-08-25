@@ -33,7 +33,7 @@ Note sometimes revisions take a few minutes to render on GitHub.
 —-
 
 Other options include:
-- [genefish.wordpress.com](genefish.wordpress.com) (ask Steven for an account). See [Grace's Notebook](https://genefish.wordpress.com/author/graceac9/)
+- [genefish.wordpress.com](https://genefish.wordpress.com) (ask Steven for an account). See [Grace's Notebook](https://genefish.wordpress.com/author/graceac9/)
 
 ## Make sure it is reproducible
 Document in a fashion where someone could replicate your work.
@@ -73,9 +73,9 @@ Sam:
 - Jupyter notebooks and R Projects:
   - `https://github.com/RobertsLab/code/archive/v2019.zip`
 
-Laura: 
+Laura:
 
-- github.io: 
+- github.io:
   - `https://github.com/laurahspencer/LabNotebook/archive/v2019.zip`
 
 #### 2018 snapshots
