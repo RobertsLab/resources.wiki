@@ -4,7 +4,7 @@ Onboarding to the [Roberts Lab](https://faculty.washington.edu/sr320) at the [Un
 
 The purpose of the lab group is to grow as scientists and as people. Our intent is to maintain an open, welcoming, and communicative environment among all lab members. You are encouraged to approach any member of the lab with questions or issues related to science or otherwise. As the old idiom goes, "there are no stupid questions". It is okay to make mistakes, but it is not okay to hide your mistakes from others - addressing them and learning from them is how we grow as scientists. Similarly, if you disagree with lab members on any issue you are encouraged to challenge them directly. 
 
-To foster the intended lab environment, everyone follows the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Additionally, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
+To foster the intended lab environment, everyone must follow the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Additionally, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
 
 NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss an occasional meeting). Science hour is optional, but highly encouraged!  
 
