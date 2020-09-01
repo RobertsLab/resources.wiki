@@ -1,34 +1,10 @@
 Onboarding to the [Roberts Lab](https://faculty.washington.edu/sr320) at the [University of Washington](https://www.washington.edu/).
 
-
-### Roberts Mentoring Approach
-My mentoring approach will be somewhat specific per student, however generally I view my role as providing you the resources to succeed in **your** educational experience. There will be regular lab meetings where we primarily address any challenges members might be having while reaching their goals. Goals are important and I will working with you in developing long-term goals, however you will need to develop monthly goals. You might not always achieve them, but this helps you stay focused. Beyond lab meetings we have established a [number means of communication](https://github.com/RobertsLab/resources/wiki/Lab-Communication).
-
-Utmostly important as you get into research, is to communicate issues and challenges. I will work with you to address, though often we might find that the most effective solutions are resources outside of the lab.
-
-I will provide honest feedback in an effort to push you to be your best. This will include pushing you to consistently be stepping back to re-evaluate your work in a larger context, and consider areas of improvement.
-
-
-### Expectations of Students
-Graduate school is not easy, and not for everyone. Graduate school will be very challenging, and for most, very rewarding. Graduate school is not a job where you check-in and check-out each day, but rather an educational endevour where you gain a deep understanding of a scientific area and complete your tenure by contributing a valuable research product, that substantially advances knowledge. Understanding this fact might help you deal with the challenges and frustrations you will face.
-
-Everyone will follow the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Following this will contribute to a environment to succeed. Graduate students will complete a [Graduate Research Plan](https://fish.uw.edu/wp-content/uploads/sites/29/2020/06/GSAR.pdf) that will be updated on a quarterly basis.
-
-There is a lot going on during your graduate education. Staying organized and not overwhelmed is key. In the same vein, time-management is key. There are several strategies for this. I suggest reading "Getting Things Done". Finding time outside of lab to recharge your mind and body is essential.
-
-### Research Methods
-A lot of our research [involves computational analysis](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. As might be evident, we using GitHub extensively and you will be using this to document code and data (and everything else).
-
-Electronic Open Lab Notebooks are also central to the lab. You will be required to document your activity _in real time_. This will include not only benchwork and computational work, but also reflections, questions, and monthly goals.
-
-Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and a stranger can completely reproduce it in 5 years.
-
-
 ### Lab Environment
 
-The purpose of the lab group is to grow as scientists and as people. Our intent is to maintain an open, welcoming, and communicative environment among all lab members. You are encouraged to approach any member of the lab with questions or issues related to science or otherwise. As the old idiom goes, "there are no stupid questions". It is okay to make mistakes, but it is not okay to hide your mistakes from others - addressing them and learning from them is how we grow as scientists. Similarly, if you disagree with lab members on any issue you are encouraged to challenge them directly.
+The purpose of the lab group is to grow as scientists and as people. Our intent is to maintain an open, welcoming, and communicative environment among all lab members. You are encouraged to approach any member of the lab with questions or issues related to science or otherwise. As the old idiom goes, "there are no stupid questions". It is okay to make mistakes, but it is not okay to hide your mistakes from others - addressing them and learning from them is how we grow as scientists. Similarly, if you disagree with lab members on any issue you are encouraged to challenge them directly. 
 
-To foster the intended lab environment, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
+To foster the intended lab environment, everyone follows the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Additionally, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
 
 NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss an occasional meeting). Science hour is optional, but highly encouraged!  
 
@@ -39,6 +15,34 @@ NOTE: To enable attendance, all meetings are either held in person with the opti
 - **Weekly Science Hour** (Fridays, 1:30-4:30 but join when you can): A casual meeting to hang out, and sometimes tackle science issues/questions with the "hive mind" - e.g. we spend time debugging a script, interpreting a statistical analysis, interpreting/providing feedback on figures, or discuss science concepts that require more time than is available during the biweekly lab meetings.
 
 - **Practice presentation meetings** (occasionally): When members prepare a presentation for a conference or symposium (etc.), they are expected to give a practice presentation to the lab group. For a 15 minute presentation, we schedule at least 1hr to deliver it, then receive lots of feedback. This exercise is invaluable, and greatly improves presentations.
+
+### Roberts Mentoring Approach
+
+My mentoring approach will be somewhat specific per person, however generally I view my role as providing you the resources to succeed in **your** educational experience. There will be regular lab meetings where we primarily address any challenges members might be having while reaching their goals. Goals are important and I will working with you in developing long-term goals, however you will need to develop monthly goals. You might not always achieve them, but this helps you stay focused. Beyond lab meetings we have established a [number means of communication](https://github.com/RobertsLab/resources/wiki/Lab-Communication).
+
+Utmostly important as you get into research, is to communicate issues and challenges. I will work with you to address, though often we might find that the most effective solutions are resources outside of the lab.
+
+I will provide honest feedback in an effort to push you to be your best. This will include pushing you to consistently be stepping back to re-evaluate your work in a larger context, and consider areas of improvement.
+
+### Expectations of Students
+
+Graduate school is not easy, and not for everyone. Graduate school will be very challenging, and for most, very rewarding. Graduate school is not a job where you check-in and check-out each day, but rather an educational endevour where you gain a deep understanding of a scientific area and complete your tenure by contributing a valuable research product, that substantially advances knowledge. Understanding this fact might help you deal with the challenges and frustrations you will face.
+
+Graduate students will complete a [Graduate Research Plan](https://fish.uw.edu/wp-content/uploads/sites/29/2020/06/GSAR.pdf) that will be updated on a quarterly basis.
+
+There is a lot going on during your graduate education. Staying organized and not overwhelmed is key. In the same vein, time-management is key. There are several strategies for this. I suggest reading "Getting Things Done". Finding time outside of lab to recharge your mind and body is essential.
+
+
+### Research Methods
+
+A lot of our research [involves computational analysis](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. As might be evident, we using GitHub extensively and you will be using this to document code and data (and everything else).
+
+Electronic Open Lab Notebooks are also central to the lab. You will be required to document your activity _in real time_. This will include not only benchwork and computational work, but also reflections, questions, and monthly goals.
+
+Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and a stranger can completely reproduce it in 5 years.
+
+
+
 ---
 
 This should be enough to know what you have gotten in to.
