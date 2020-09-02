@@ -48,7 +48,7 @@ Undergraduates must review and sign the [Undergraduate Commitment Contract](http
 
 ### Postdocs
 
-Postdocs should complete an Individual Development Plan (e.g. [https://myidp.sciencecareers.org/](https://myidp.sciencecareers.org/)) that should be updated on a quarterly basis.
+Postdocs should complete an Individual Development Plan (e.g. [https://myidp.sciencecareers.org/](https://myidp.sciencecareers.org/)) that should be reviewed and updated on a quarterly basis.
 
 
 ---
