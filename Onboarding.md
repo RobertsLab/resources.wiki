@@ -37,7 +37,7 @@ At the University of Washington, there are a number of departments, schools, pro
 - [UW SAFS Postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
 	- [join SAFS postdoc channel on slack](https://safs-community.slack.com/archives/C011APE89FE)
 	- listservs
-		- SAFS Postdocs safspostdocs@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs)
-		- SAFS social safssocial@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safssocial](http://mailman13.u.washington.edu/mailman/listinfo/safssocial)
-		- SAFS job postings safsjobs@uw.edu: [http://mailman11.u.washington.edu/mailman/listinfo/safsjobs](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs)
+		- SAFS Postdocs safspostdocs@uw.edu: [click here to join](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs)
+		- SAFS social safssocial@uw.edu: [click here to join](http://mailman13.u.washington.edu/mailman/listinfo/safssocial)
+		- SAFS job postings safsjobs@uw.edu: [click here to join](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs)
 		- if you experience any problems in joining these listservs, email SAFS computing administrator, Michael Parker (safshelp@uw.edu)
