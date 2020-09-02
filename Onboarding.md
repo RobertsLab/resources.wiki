@@ -22,19 +22,19 @@ At the University of Washington, there are a number of departments, schools, pro
 #### Graduate students
 
 #### Postdocs
-[UW Office of Postdoctoral Affairs](https://grad.uw.edu/for-students-and-post-docs/office-of-postdoctoral-affairs/)
+- [UW Office of Postdoctoral Affairs](https://grad.uw.edu/for-students-and-post-docs/office-of-postdoctoral-affairs/)
 	- UW Office of Postdoctoral Affairs listserv: to join, send an email request to [uwopa@uw.edu](uwopa@uw.edu) 
 	- UW Postdoc Association Twitter: [@UWPostDocs](https://twitter.com/uwpostdocs?lang=en)
 	- UW Postdoc Association Slack channel: to join, send an email request to [uwpa@uw.edu](uwpa@uw.edu)
 	- [Postdoc Parenting Group](uwpa@uw.edu)
 	- [Postdoc Diversity Alliance](https://sites.uw.edu/uwpda) 
 
-[UW College of the Envrionment postdocs](https://environment.uw.edu/research/postdoctoral-fellows/)
+- [UW College of the Envrionment postdocs](https://environment.uw.edu/research/postdoctoral-fellows/)
 	- more COEnv postdoc resources: [https://environment.uw.edu/intranet/academics/postdoctoral-resources/](https://environment.uw.edu/intranet/academics/postdoctoral-resources/) 
 	- listserv environment_postdocs@uw.edu : Stay in the loop on career preparation seminars, career panels, opportunities to give practice talks, etc. To join, email the COEnv Graduate Student and Postdoctoral Services Specialist, Anthony Salazar (asalazar@uw.edu)
 	- [COenv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
 
-[UW SAFS postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
+- [UW SAFS postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
 	- [join SAFS postdoc channel on slack](https://safs-community.slack.com/archives/C011APE89FE)
 	- listservs
 		- SAFS postdocs safspostdocs@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs)
