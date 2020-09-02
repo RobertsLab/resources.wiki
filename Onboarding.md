@@ -29,15 +29,15 @@ At the University of Washington, there are a number of departments, schools, pro
 	- [Postdoc Parenting Group](uwpa@uw.edu)
 	- [Postdoc Diversity Alliance](https://sites.uw.edu/uwpda) 
 
-- [UW College of the Envrionment postdocs](https://environment.uw.edu/research/postdoctoral-fellows/)
-	- more COEnv postdoc resources: [https://environment.uw.edu/intranet/academics/postdoctoral-resources/](https://environment.uw.edu/intranet/academics/postdoctoral-resources/) 
+- [UW College of the Envrionment Postdocs](https://environment.uw.edu/research/postdoctoral-fellows/)
+	- more COEnv Postdoc resources: [https://environment.uw.edu/intranet/academics/postdoctoral-resources/](https://environment.uw.edu/intranet/academics/postdoctoral-resources/) 
 	- listserv environment_postdocs@uw.edu : Stay in the loop on career preparation seminars, career panels, opportunities to give practice talks, etc. To join, email the COEnv Graduate Student and Postdoctoral Services Specialist, Anthony Salazar (asalazar@uw.edu)
-	- [COenv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
+	- [COEnv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
 
-- [UW SAFS postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
+- [UW SAFS Postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
 	- [join SAFS postdoc channel on slack](https://safs-community.slack.com/archives/C011APE89FE)
 	- listservs
-		- SAFS postdocs safspostdocs@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs)
+		- SAFS Postdocs safspostdocs@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs)
 		- SAFS social safssocial@uw.edu: [http://mailman13.u.washington.edu/mailman/listinfo/safssocial](http://mailman13.u.washington.edu/mailman/listinfo/safssocial)
 		- SAFS job postings safsjobs@uw.edu: [http://mailman11.u.washington.edu/mailman/listinfo/safsjobs](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs)
 		- if you experience any problems in joining these listservs, email SAFS computing administrator, Michael Parker (safshelp@uw.edu)
