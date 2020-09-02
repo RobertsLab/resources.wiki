@@ -24,6 +24,14 @@ Utmostly important as you get into research, is to communicate issues and challe
 
 I will provide honest feedback in an effort to push you to be your best. This will include pushing you to consistently be stepping back to re-evaluate your work in a larger context, and consider areas of improvement.
 
+### Research Methods
+
+A lot of our research [involves computational analysis](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. As might be evident, we using GitHub extensively and you will be using this to document code and data (and everything else).
+
+Electronic Open Lab Notebooks are also central to the lab. You will be required to document your activity _in real time_. This will include not only benchwork and computational work, but also reflections, questions, and monthly goals.
+
+Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and a stranger can completely reproduce it in 5 years.
+
 ### Expectations of Students
 
 Graduate school is not easy, and not for everyone. Graduate school will be very challenging, and for most, very rewarding. Graduate school is not a job where you check-in and check-out each day, but rather an educational endevour where you gain a deep understanding of a scientific area and complete your tenure by contributing a valuable research product, that substantially advances knowledge. Understanding this fact might help you deal with the challenges and frustrations you will face.
@@ -34,14 +42,10 @@ Graduate students will complete a [Graduate Research Plan](https://fish.uw.edu/w
 
 **Prospective students** interested in graduate school and joining the lab, please [submit this form](https://goo.gl/forms/kqG2jtVa0xWwKcW23). Please feel free to [contact current graduate students](http://faculty.washington.edu/sr320/?page_id=505) for more information.
 
+### Postdocs
 
-### Research Methods
+Postdocs should complete an Individual Development Plan (e.g. [https://myidp.sciencecareers.org/](https://myidp.sciencecareers.org/)) that should be updated on a quarterly basis.
 
-A lot of our research [involves computational analysis](https://github.com/RobertsLab/resources/wiki/Computing-Hardware) of large, novel datasets. You will need to be competent in computing skills including basics of bash and R. A common task you should be able to accomplish is installing and running Blast on your own computer. You should also be familiar with Jupyter Notebooks. As might be evident, we using GitHub extensively and you will be using this to document code and data (and everything else).
-
-Electronic Open Lab Notebooks are also central to the lab. You will be required to document your activity _in real time_. This will include not only benchwork and computational work, but also reflections, questions, and monthly goals.
-
-Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and a stranger can completely reproduce it in 5 years.
 
 ---
 
