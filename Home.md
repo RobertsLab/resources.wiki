@@ -2,7 +2,7 @@ Welcome to the resources wiki! Use the following links to navigate to the page o
 
 ## Just Getting Started?
 
-Be sure have a look at our [Onboarding Documentation](https://github.com/RobertsLab/resources/wiki/Onboarding), complete all [Lab Safety Training](https://github.com/RobertsLab/resources/wiki/Lab-Safety), as well as read and adhere to our [Code of Conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct)
+Be sure have a look at our [Onboarding Documentation](https://github.com/RobertsLab/resources/wiki/Onboarding), complete all [Lab Safety Trainings](https://github.com/RobertsLab/resources/wiki/Lab-Safety), as well as read and adhere to our [Code of Conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct) and [Lab Environment and Expectations](https://github.com/RobertsLab/resources/wiki/Environment-and-Expectations).
 
 - [Lab Communication](https://github.com/RobertsLab/resources/wiki/Lab-Communication) - digital and scheduling tools that we use to stay connected. 
 
