@@ -32,17 +32,30 @@ Electronic Open Lab Notebooks are also central to the lab. You will be required 
 
 Writing. Always be doing it. Do not wait until you have completed a project but rather write the methods as you carry them out (or preferably before). This goes hand in hand with the lab notebook. Document your work in a detail that you and a stranger can completely reproduce it in 5 years.
 
-### Expectations of Students
+### Personnel Expectations 
 
+#### Graduate Students
 Graduate school is not easy, and not for everyone. Graduate school will be very challenging, and for most, very rewarding. Graduate school is not a job where you check-in and check-out each day, but rather an educational endevour where you gain a deep understanding of a scientific area and complete your tenure by contributing a valuable research product, that substantially advances knowledge. Understanding this fact might help you deal with the challenges and frustrations you will face.
 
 There is a lot going on during your graduate education. Staying organized and not overwhelmed is key. In the same vein, time-management is key. There are several strategies for this. I suggest reading "Getting Things Done". Finding time outside of lab to recharge your mind and body is essential.
 
 Graduate students will complete a [Graduate Research Plan](https://fish.uw.edu/wp-content/uploads/sites/29/2020/06/GSAR.pdf) that will be updated on a quarterly basis.
 
-**Prospective students** interested in graduate school and joining the lab, please [submit this form](https://goo.gl/forms/kqG2jtVa0xWwKcW23). Please feel free to [contact current graduate students](http://faculty.washington.edu/sr320/?page_id=505) for more information.
+**Prospective graduate students** interested in graduate school and joining the lab, please [submit this form](https://goo.gl/forms/kqG2jtVa0xWwKcW23). Please feel free to [contact current graduate students](http://faculty.washington.edu/sr320/?page_id=505) for more information.
 
-### Postdocs
+#### Undergraduate students
+
+Fulfill hours
+
+Communicate effectively
+
+Show up when you say your going to show up
+
+I enjoy having the opportunity to provide motivated undergraduate students with a chance to gain hands-on lab experience and get a better understanding of an array of approaches that can be used to study aquatic organisms. I feel this is an important component of your education. Depending on your status (i.e. intern, work-study, course credit, capstone etc.) there will likely be specific details that will need to be discussed. 
+
+Undergraduates must review and sign the [Undergraduate Commitment Contract](https://github.com/RobertsLab/resources/wiki/Undergraduate-contract) prior to starting in the lab.
+
+#### Postdocs
 
 Postdocs should complete an Individual Development Plan (e.g. [https://myidp.sciencecareers.org/](https://myidp.sciencecareers.org/)) that should be updated on a quarterly basis.
 
