@@ -2,7 +2,7 @@
 
 The purpose of the lab group is to grow as scientists and as people. Our intent is to maintain an open, welcoming, and communicative environment among all lab members. You are encouraged to approach any member of the lab with questions or issues related to science or otherwise. As the old idiom goes, "there are no stupid questions". It is okay to make mistakes, but it is not okay to hide your mistakes from others - addressing them and learning from them is how we grow as scientists. Similarly, if you disagree with lab members on any issue you are encouraged to challenge them directly. 
 
-To foster the intended lab environment, everyone must follow the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Additionally, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
+To foster the intended lab environment, everyone must follow the [code of conduct](https://github.com/RobertsLab/resources/wiki/Code-of-Conduct). Lab  members are also expected and encouraged to participate in trainings, committees, and self or group education to strive towards a more equitable, inclusive, and just lab and departmental community. Additionally, all members of the lab meet ~2x per week to discuss project progress, diversity, equity, and inclusion issues, and to get help from others. Here is an example of our weekly meeting schedule.
 
 NOTE: To enable attendance, all meetings are either held in person with the option to call in virtually (via Zoom), or entirely virtually. You are expected to attend all lab meetings, within reason (but no need to ask permission to miss an occasional meeting). Science hour is optional, but highly encouraged!  
 
@@ -21,6 +21,8 @@ My mentoring approach will be somewhat specific per person, however generally I 
 Utmostly important as you get into research, is to communicate issues and challenges. I will work with you to address, though often we might find that the most effective solutions are resources outside of the lab.
 
 I will provide honest feedback in an effort to push you to be your best. This will include pushing you to consistently be stepping back to re-evaluate your work in a larger context, and consider areas of improvement.
+
+The predominantly white and cis/het, amongst other factors, community at SAFS may not meet everyone's needs. For this reason, you are encouraged to seek mentorship and community in the way that is best for you.
 
 ## Personnel Expectations 
 
