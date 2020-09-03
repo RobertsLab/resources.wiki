@@ -26,20 +26,25 @@ If you experience any problems in joining these listservs, email SAFS computing 
 
 - SAFS social safssocial@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safssocial) to join
 - SAFS job postings safsjobs@uw.edu: click [here](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs) to join
-
-#### Undergraduate students
-
-- SAFS Undergraduate resources for [Research, Internships, and Study Abroad](https://fish.uw.edu/students/undergraduate-program/degree-overview-new/research-internships-study-abroad/)
-- SAFS Undergraduate [Funding](https://fish.uw.edu/students/undergraduate-program/scholarships-funding/)
-- [Undergraduate Research Symposium](https://www.washington.edu/undergradresearch/symposium/)
-- College of the Environment's undergraduate research journal, [FieldNotes](https://fieldnotesjournal.org/)
+- SAFS community Slack: click [here](https://join.slack.com/t/safs-community/shared_invite/zt-he8uinsg-yd_BzsR8hnST~G4UtNZ_bw) to join. If you have trouble joining, email Steven Roberts (sr320@uw.edu)
 
 #### Graduate students
 
-- Campus-wide resources
-- UW College of the Environment
-- SAFS Graduate Students
+- [UW Graduate School](https://grad.uw.edu)
+  - [Graduate Opportunities and Minority Achievement Program (GO-MAP)](https://grad.uw.edu/equity-inclusion-and-diversity/go-map/): Community for graduate students of color across the three UW campuses
+  - [Graduate and Professional Student Senate (GPSS)](http://depts.washington.edu/gpss/)
 
+- UW College of the Environment
+  - [Graduate student resources](https://environment.uw.edu/students/student-resources/graduate-student-resources/)
+  - listserv environment_grads@uw.edu : Stay updated on graduate student opportunities and seminars. Click [here](http://mailman11.u.washington.edu/mailman/listinfo/environment_grads) to join
+  - [CoEnv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
+
+- [SAFS Graduate Students](https://fish.uw.edu/students/graduate-program/)
+  - [Graduate Program Adviser Amy Fox](https://fish.uw.edu/students/advising/): amyfox@uw.edu
+  - [Fisheries Interdisciplinary Network of Students (FINS)](https://fish.uw.edu/students/graduate-program/fins-fisheries-interdisciplinary-network-of-students/): Graduate student organization within the School of Aquatic and Fishery Sciences. In addition to serving as an umbrella organization for several graduate student committees, FINS also raises funds to support student travel to conferences and organizes academic and social events throughout the year.
+    - [Student travel and conference awards](https://fish.uw.edu/students/graduate-program/fins-fisheries-interdisciplinary-network-of-students/student-awards/)
+  - listserv safsgrads@uw.edu: click [here](http://mailman11.u.washington.edu/mailman/listinfo/safsgrads) to join
+  - SAFS Graduate Student Slack: click [here](https://join.slack.com/t/safsgrads/shared_invite/zt-fq8maniu-e3JNso80fuqnLzrhdiyAzA) to join
 
 #### Postdocs
 
