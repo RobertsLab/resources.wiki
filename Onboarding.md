@@ -27,6 +27,13 @@ If you experience any problems in joining these listservs, email SAFS computing 
 - SAFS social safssocial@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safssocial) to join
 - SAFS job postings safsjobs@uw.edu: click [here](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs) to join
 
+#### Undergraduate students
+
+- SAFS Undergraduate resources for [Research, Internships, and Study Abroad](https://fish.uw.edu/students/undergraduate-program/degree-overview-new/research-internships-study-abroad/)
+- SAFS Undergraduate [funding](https://fish.uw.edu/students/undergraduate-program/scholarships-funding/)
+- [Undergraduate Research Symposium](https://www.washington.edu/undergradresearch/symposium/)
+- College of the Environment's undergraduate research journal, [FieldNotes](https://fieldnotesjournal.org/)
+
 #### Graduate students
 
 - Campus-wide resources
