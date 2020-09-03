@@ -7,8 +7,13 @@
 
 - SAFS DEI Slack channel: [https://safs-community.slack.com/archives/C014S0RHT0F](https://safs-community.slack.com/archives/C014S0RHT0F)
 
+- SAFS 360: https://fish.uw.edu/about/diversity-equity-and-inclusion/safs-360/
+
+- College of the Environment Community Equity Initiative: Organizational information TBA
+  - click [here](https://join.slack.com/t/coecei/shared_invite/zt-h4o8hvbn-Fkro5tyYpusr5LjLqGcHpw) to join the Slack channel
+
 - College of the Environment DEI Committee: [https://environment.uw.edu/about/diversity-equity-inclusion/college-diversity-committee/](https://environment.uw.edu/about/diversity-equity-inclusion/college-diversity-committee/)
-     - COEnv diversity events: [https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/](https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/)
+     - CoEnv diversity events: [https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/](https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/)
 
 - Departmental Diversity Committees: 
 [https://grad.uw.edu/equity-inclusion-and-diversity/programs-resources/for-faculty-and-staff/departmental-diversity-committees/](https://grad.uw.edu/equity-inclusion-and-diversity/programs-resources/for-faculty-and-staff/departmental-diversity-committees/)
@@ -28,7 +33,6 @@
 
 - Center for International Relations & Cultural Leadership Exchange (CIRCLE) [https://www.washington.edu/circle/](https://www.washington.edu/circle/)
      - Events calendar: [https://www.washington.edu/circle/calendar/](https://www.washington.edu/circle/calendar/)
-
 
 ## Training & Continuing Education
 
