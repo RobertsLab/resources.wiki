@@ -31,6 +31,12 @@
 
 
 ## Training & Continuing Education
-- Various DEI trainings available offered by UW:  [https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/](https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/)
-     - These do cost money, but department budget codes are available to offset that cost. If you're interested contact the SAFS Jonas Louie at jinl@uw.edu for budget code and sign up information
 
+- Various DEI trainings available offered by UW:  [https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/](https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/)
+     - These do cost money, but department budget codes are available to offset that cost. If you're interested contact the SAFS administrator Jonas Louie at <jinl@uw.edu> for budget code and sign up information.
+
+- "Strategies to address unconscious bias" [https://diversity.ucsf.edu/resources/strategies-address-unconscious-bias](https://diversity.ucsf.edu/resources/strategies-address-unconscious-bias)
+
+- "Eight tactics to identify and reduce your implicit biases" [https://www.aafp.org/journals/fpm/blogs/inpractice/entry/implicit_bias.html](https://www.aafp.org/journals/fpm/blogs/inpractice/entry/implicit_bias.html)
+
+- Implicit bias test from Harvard: [https://implicit.harvard.edu/implicit/takeatest.html](https://implicit.harvard.edu/implicit/takeatest.html)
