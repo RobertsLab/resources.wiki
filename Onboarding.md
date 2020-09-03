@@ -17,11 +17,25 @@ For newcomers, please read the following pages. Please read carefully, complete 
 6. [Computing](https://github.com/RobertsLab/resources/wiki/Computing)
 
 ### Getting connected at the University of Washington
+
 At the University of Washington, there are a number of departments, schools, programs, institutes, and people that you may find beneficial to connect with. Below are some resources to help get you connected.
+
+#### Listservs
+
+If you experience any problems in joining these listservs, email SAFS computing administrator, Michael Parker (safshelp@uw.edu)
+
+- SAFS social safssocial@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safssocial) to join
+- SAFS job postings safsjobs@uw.edu: click [here](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs) to join
 
 #### Graduate students
 
+- Campus-wide resources
+- UW College of the Environment
+- SAFS Graduate Students
+
+
 #### Postdocs
+
 - [UW Office of Postdoctoral Affairs](https://grad.uw.edu/for-students-and-post-docs/office-of-postdoctoral-affairs/)
 	- UW Office of Postdoctoral Affairs listserv: to join, send an email request to [uwopa@uw.edu](uwopa@uw.edu) 
 	- UW Postdoc Association Twitter: [@UWPostDocs](https://twitter.com/uwpostdocs?lang=en)
@@ -30,14 +44,10 @@ At the University of Washington, there are a number of departments, schools, pro
 	- [Postdoc Diversity Alliance](https://sites.uw.edu/uwpda) 
 
 - [UW College of the Envrionment Postdocs](https://environment.uw.edu/research/postdoctoral-fellows/)
-	- more COEnv Postdoc resources: [https://environment.uw.edu/intranet/academics/postdoctoral-resources/](https://environment.uw.edu/intranet/academics/postdoctoral-resources/) 
-	- listserv environment_postdocs@uw.edu : Stay in the loop on career preparation seminars, career panels, opportunities to give practice talks, etc. To join, email the COEnv Graduate Student and Postdoctoral Services Specialist, Anthony Salazar (asalazar@uw.edu)
-	- [COEnv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
+	- more CoEnv Postdoc resources: [https://environment.uw.edu/intranet/academics/postdoctoral-resources/](https://environment.uw.edu/intranet/academics/postdoctoral-resources/) 
+	- listserv environment_postdocs@uw.edu : Stay in the loop on career preparation seminars, career panels, opportunities to give practice talks, etc. To join, email the CoEnv Graduate Student and Postdoctoral Services Specialist, Anthony Salazar (asalazar@uw.edu)
+	- [CoEnv travel funding](https://environment.uw.edu/students/student-resources/scholarships-funding/student-travel-meeting-fund/)
 
 - [UW SAFS Postdocs](https://fish.uw.edu/faculty-research/research/postdoctoralscholars/)
 	- [join SAFS postdoc channel on slack](https://safs-community.slack.com/archives/C011APE89FE)
-	- listservs
-		- SAFS Postdocs safspostdocs@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs) to join
-		- SAFS social safssocial@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safssocial) to join
-		- SAFS job postings safsjobs@uw.edu: click [here](http://mailman11.u.washington.edu/mailman/listinfo/safsjobs) to join
-		- if you experience any problems in joining these listservs, email SAFS computing administrator, Michael Parker (safshelp@uw.edu)
+	- join the SAFS Postdocs listserv safspostdocs@uw.edu: click [here](http://mailman13.u.washington.edu/mailman/listinfo/safspostdocs) to join
