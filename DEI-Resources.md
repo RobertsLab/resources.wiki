@@ -22,11 +22,15 @@
 - List of organizations that are striving to bring more diversity to the outdoors. [https://www.adventure-journal.com/2020/06/these-orgs-could-use-your-help-to-bring-more-diversity-to-the-outdoors/](https://www.adventure-journal.com/2020/06/these-orgs-could-use-your-help-to-bring-more-diversity-to-the-outdoors/)
      - The College of the Environment communities are often consisting of people who enjoy and spend time in nature. Gatekeeping “outdoorsy-ness” is a serious issue that often excludes women, people of color, lower income individuals, and more. This can often make it difficult to participate in casual conversations at work/school or after-work/weekend activities, which can create a feeling of exclusion from the community as a whole. 
   
-## Centers
+## UW Centers
 
 - Kelly Ethnic Cultural Center. ECC frequently has talks, film showings, and more that are centered around DEI issues or celebrating different cultures. See there website for upcoming events: [https://depts.washington.edu/ecc/event/](https://depts.washington.edu/ecc/event/)
 
 - Center for International Relations & Cultural Leadership Exchange (CIRCLE) [https://www.washington.edu/circle/](https://www.washington.edu/circle/)
      - Events calendar: [https://www.washington.edu/circle/calendar/](https://www.washington.edu/circle/calendar/)
 
+
+## Training & Continuing Education
+- Various DEI trainings available offered by UW:  [https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/](https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/)
+     - These do cost money, but department budget codes are available to offset that cost. If you're interested contact the SAFS Jonas Louie at jinl@uw.edu for budget code and sign up information
 
