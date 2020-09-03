@@ -1,0 +1,32 @@
+## Groups and Committees 
+
+- GO-MAP: Supporting Graduate Students of Color at the University of Washington [https://grad.uw.edu/equity-inclusion-and-diversity/go-map/](https://grad.uw.edu/equity-inclusion-and-diversity/go-map/)
+
+- SAFS DEI Committee: [https://fish.uw.edu/about/diversity-equity-and-inclusion/safs-equity-inclusion-committee/](https://fish.uw.edu/about/diversity-equity-and-inclusion/safs-equity-inclusion-committee/)
+     - SAFS DEI Committee GitHub for suggested action items: [https://github.com/OARS-SAFS/DEI/issues](https://github.com/OARS-SAFS/DEI/issues)
+
+- SAFS DEI Slack channel: [https://safs-community.slack.com/archives/C014S0RHT0F](https://safs-community.slack.com/archives/C014S0RHT0F)
+
+- College of the Environment DEI Committee: [https://environment.uw.edu/about/diversity-equity-inclusion/college-diversity-committee/](https://environment.uw.edu/about/diversity-equity-inclusion/college-diversity-committee/)
+     - COEnv diversity events: [https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/](https://environment.uw.edu/about/diversity-equity-inclusion/news-and-events/)
+
+- Departmental Diversity Committees: 
+[https://grad.uw.edu/equity-inclusion-and-diversity/programs-resources/for-faculty-and-staff/departmental-diversity-committees/](https://grad.uw.edu/equity-inclusion-and-diversity/programs-resources/for-faculty-and-staff/departmental-diversity-committees/)
+
+- UW Postdoc Diversity Alliance: [https://sites.uw.edu/uwpda](https://sites.uw.edu/uwpda)
+
+- Peaks and professors club: hike with UW faculty members to network while enjoying the outdoors.
+     - Facebook page: [https://www.facebook.com/peaksandprofessorsuw/](https://www.facebook.com/peaksandprofessorsuw/)
+     - Send a request to join the mailing list: <peaksandprofessorsuw@gmail.com>
+
+- List of organizations that are striving to bring more diversity to the outdoors. [https://www.adventure-journal.com/2020/06/these-orgs-could-use-your-help-to-bring-more-diversity-to-the-outdoors/](https://www.adventure-journal.com/2020/06/these-orgs-could-use-your-help-to-bring-more-diversity-to-the-outdoors/)
+     - The College of the Environment communities are often consisting of people who enjoy and spend time in nature. Gatekeeping “outdoorsy-ness” is a serious issue that often excludes women, people of color, lower income individuals, and more. This can often make it difficult to participate in casual conversations at work/school or after-work/weekend activities, which can create a feeling of exclusion from the community as a whole. 
+  
+## Centers
+
+- Kelly Ethnic Cultural Center. ECC frequently has talks, film showings, and more that are centered around DEI issues or celebrating different cultures. See there website for upcoming events: [https://depts.washington.edu/ecc/event/](https://depts.washington.edu/ecc/event/)
+
+- Center for International Relations & Cultural Leadership Exchange (CIRCLE) [https://www.washington.edu/circle/](https://www.washington.edu/circle/)
+     - Events calendar: [https://www.washington.edu/circle/calendar/](https://www.washington.edu/circle/calendar/)
+
+
