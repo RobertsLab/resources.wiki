@@ -20,6 +20,9 @@ For newcomers, please read the following pages. Please read carefully, complete 
 
 At the University of Washington, there are a number of departments, schools, programs, institutes, and people that you may find beneficial to connect with. Below are some resources to help get you connected.
 
+#### DEI Groups, Committees, Centers, and Resources
+This is a list (non-exhaustive) of DEI groups, committees, centers, and resources available to you at UW and beyond: [https://github.com/RobertsLab/resources/wiki/DEI-Resources](https://github.com/RobertsLab/resources/wiki/DEI-Resources)
+
 #### Listservs
 
 If you experience any problems in joining these listservs, email SAFS computing administrator, Michael Parker (safshelp@uw.edu)
