@@ -49,6 +49,13 @@
 - Center for International Relations & Cultural Leadership Exchange (CIRCLE) [https://www.washington.edu/circle/](https://www.washington.edu/circle/)
      - Events calendar: [https://www.washington.edu/circle/calendar/](https://www.washington.edu/circle/calendar/)
 
+## Indigenous Resources and Land Acknowledgement
+- Text your zip code or your city and state (separated by a comma) to (907) 312-5085 and a bot will respond with the names of the Native lands that correspond to that region
+- Duwamish Tribe [Land Acknowledgement](https://www.duwamishtribe.org/land-acknowledgement)
+- âpihtawikosisân [Beyond Territorial Acknowledgements](https://apihtawikosisan.com/2016/09/beyond-territorial-acknowledgments/)
+- U.S. Department of Arts and Culture - [Honor Native Land: 
+A Guide and Call to Acknowledgement](https://usdac.us/nativeland)
+
 ## Training & Continuing Education
 
 - Various DEI trainings available offered by UW:  [https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/](https://hr.uw.edu/diversity/dei-related-trainings/pod-trainings/)
