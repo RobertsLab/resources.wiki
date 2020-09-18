@@ -8,6 +8,23 @@ Here we try to compile genomic resources such that they are readily available an
 
 # _Chionoecetes bairdi_
 
+## Genomes
+
+* [cbai_genome_v1.0.fasta]()
+
+  - MD5 = ``
+
+  - [BUSCOs]():
+  ``
+
+  - FastA index (```samtools faidx```)
+
+    - [cbai_genome_v1.0.fasta]()
+
+  - Assembly from [20200917]()
+
+    - Q7-filtered NanoPore data. Includes _Hematodinium_-infected sample.
+
 ## Transcriptomes
 
 * [RNA-seq sample list](https://docs.google.com/spreadsheets/d/1d17yg5F5gKKC66O8QkTIlPxljJeuX7ZsG46pkBr1lNQ/edit#gid=0)
