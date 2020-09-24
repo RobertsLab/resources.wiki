@@ -10,6 +10,23 @@ Here we try to compile genomic resources such that they are readily available an
 
 ## Genomes
 
+* [cbai_genome_v1.01.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_genome_v1.01.fasta) (18MB)
+
+  - MD5 = `5a08d8b0651484e3ff75fcf032804596`
+
+  - [BUSCOs](https://robertslab.github.io/sams-notebook/2020/09/24/Assembly-Assessment-BUSCO-C.bairdi-Genome-v1.01-on-Mox.html):
+  `C:0.4%[S:0.3%,D:0.1%],F:0.2%,M:99.4%,n:978`
+
+  - FastA index (```samtools faidx```)
+
+    - [cbai_genome_v1.01.fasta.fai](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_genome_v1.01.fasta.fai)
+
+  - Assembly from [20200923](https://robertslab.github.io/sams-notebook/2020/09/23/Data-Wrangling-Subsetting-cbai_genome_v1.0-Assembly-with-faidx.html)
+
+    - Q7-filtered NanoPore data. Includes _Hematodinium_-infected sample.
+
+    - Subset of `cbai_genome_v1.0.fasta` with contigs >1000bp
+
 * [cbai_genome_v1.0.fasta](https://owl.fish.washington.edu/halfshell/genomic-databank/cbai_genome_v1.0.fasta) (19MB)
 
   - MD5 = `2f3b651bb0b875b0287e71e315cad59a`
