@@ -90,7 +90,7 @@ c) **Oyster larval proteomics - 2015**  -   _Grace_
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
 
 d) **2016 Temperature treated C.gigas larvae**   - _Shelly_   
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
 [BioRxiv](https://www.biorxiv.org/content/10.1101/2020.06.05.137059v1)
 [Clean Manuscript Repo](https://github.com/shellytrigg/paper-OysterSeed-TimeXTemp)  
 [Working Draft](https://docs.google.com/document/d/1OusRSi9W5qLRcc3nuJm-kyQYrTQb7yPFiCBtqZIKNpQ/edit?usp=sharing)      
