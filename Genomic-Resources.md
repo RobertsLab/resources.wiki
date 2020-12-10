@@ -364,6 +364,25 @@ Here we try to compile genomic resources such that they are readily available an
 
   - internal short-hand: includes 2018, 2019 with _Alveolata_ only reads.
 
+---
+
+# _Metacarcinus magister_ (_Cancer magister_)
+
+## Genome:
+
+* `mmag_pilon_scaffolds.fasta`
+
+  - MD5 = 5dfa2ba11edf0ff8191f112e0b1378d1
+
+  - Not shared publicly until permission received from NOAA.
+
+  - Roberts Lab members can access on Owl: `/web/halfshell/genomic-databank/mmag_pilon_scaffolds.fasta`
+
+  - Original filename: `pilon_scaffolds.fasta`
+
+  - FastA index (```samtools faidx```)
+
+    - `mmag_pilon_scaffolds.fasta.fai`
 
 ---
 
