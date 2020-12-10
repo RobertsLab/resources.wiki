@@ -25,6 +25,10 @@ Only people in “critical research positions” are allowed on campus for the d
 
 * Jackson Roberts
 
+* Grace Crandall
+
+* Arianna H
+
 
 As of June 30,  the folks listed above are fully willing to come to work. YOU CAN CHANGE YOUR MIND AT ANY TIME. If at any point you feel unsafe or uncomfortable working on campus, tell Steven immediately and we will figure out.
 
