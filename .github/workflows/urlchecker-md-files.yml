@@ -1,0 +1,12 @@
+name: URLChecker
+on: [push]
+
+jobs:
+  check-urls:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v2
+    - name: urlchecker-action
+      uses: urlstechie/urlchecker-action@0.2.1
+      with:
+        file_types: .md
