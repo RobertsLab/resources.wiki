@@ -18,7 +18,7 @@ Data, including intermediate analysis, needs to have a url. This most often mean
 
 Gannet is a Synology RS3618xs NAS :
 
-- RS3618xs uses 8TB HDDs (n = 12)
+- RS3618xs uses 16TB HDDs (n = 12)
 
 ## Data on Gannet is backed up in the following ways:
 
