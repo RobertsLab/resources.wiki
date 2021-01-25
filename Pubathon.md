@@ -7,8 +7,9 @@
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
 Journal:
 
-
-
+2) **Coupled Microbiome Analyses Highlights Relative Functional Roles of Bacteria in a Bivalve Hatchery** - Emma et al    
+https://www.researchsquare.com/article/rs-90268/v1    
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
 
 
 ---
