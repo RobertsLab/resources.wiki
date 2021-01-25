@@ -1,5 +1,11 @@
 # Pub-a-thon 2021
 
+1) **Geoduck Env Memory Genome Paper** - Hollie et al    
+[Working draft](https://docs.google.com/document/d/10Wmr_ceODWreZfS8WPekvoBwD2xEqlq28iSitapHTHA/edit)   
+[OSF](https://osf.io/yem8n/)    
+[GitHub](https://github.com/hputnam/Geoduck_Meth)   
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal:
 
 
 
