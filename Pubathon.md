@@ -63,7 +63,7 @@ Journal:
 [WSG Final Report](https://d.pr/f/jDzhoA)    
 [Megan Files](https://app.sparkmailapp.com/web-share/loJcna4ywGWcWsnmOZ9L2GGv2-ioeexS6jolWxv-)    
 [Megan Publications](https://www.evernote.com/shard/s242/client/snv?noteGuid=1e50a5bc-f0a2-4464-8a34-abd754ca20ff&noteKey=7aec24396e90d82d&sn=https%3A%2F%2Fwww.evernote.com%2Fshard%2Fs242%2Fsh%2F1e50a5bc-f0a2-4464-8a34-abd754ca20ff%2F7aec24396e90d82d&title=MEGAN%2Bapplied%2Bto%2Bmeta%2527omics%2Bpublications)    
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
 
 9) **Polydora risk to WA aquaculture** - _Laura_  
 [Submitted Draft (pre-reviewer edits)](https://drive.google.com/file/d/1kd0XlhLKqw57hG3teD_lGqglvWEx7wA1/view?usp=sharing)  
