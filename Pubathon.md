@@ -29,7 +29,7 @@ Journal:
 3) **Virginica gonad methylation** - _Yaamini_     
 [Working draft](https://docs.google.com/document/d/1gOMJrnhs4D-jCKWlJK2tm0Z27IrSqMkmc7K1pDBmqi0/edit?usp=sharing)
 [Repo](https://github.com/RobertsLab/paper-virginica-gonad-methylation)   
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)    
 Journal: Frontiers
 
 4) **Gigas/Virginica gonad/offspring methylation** - _Yaamini_
@@ -67,7 +67,7 @@ Journal:
 
 9) **Polydora risk to WA aquaculture** - _Laura_  
 [Submitted Draft (pre-reviewer edits)](https://drive.google.com/file/d/1kd0XlhLKqw57hG3teD_lGqglvWEx7wA1/view?usp=sharing)  
-![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+![status](https://img.shields.io/badge/pub--a--thon%20status-ACCEPTED!!-blue.svg)
 
 10) **Oly pCO2 Carryover Gene Expression via QuantSeq** - _Laura_  
 [DRAFT LINK COMING SOON]()  
