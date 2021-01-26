@@ -29,6 +29,19 @@ Journal:
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
 Journal:
 
+6) **Oly larvae food and temp** - _Laura_     
+[draft](https://docs.google.com/document/d/1ELHOIK-iJ1UgnKi9aF_SdoqmLVe2UM9bi2G-fOuQ3RA/edit?usp=sharing)     
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal: TBD  
+
+7) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
+[Working Draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
+[GitHub](https://github.com/sr320/paper-oly-mbdbs-gen)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+
+8) **Oly pCO2 Carryover Gene Expression via QuantSeq** - _Laura_  
+[DRAFT LINK COMING SOON]()  
+![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  
 
 
 ---
