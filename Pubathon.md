@@ -11,6 +11,25 @@ Journal:
 https://www.researchsquare.com/article/rs-90268/v1    
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)   
 
+3) **Geoduck OA and reproductive development** - Shelly et al
+[Working draft](https://docs.google.com/document/d/1YRoMQprj-cUQzBWzJ9lwSXrLbU3UYlutvDPb2QNlcMQ/edit)
+[Paper repo](https://github.com/shellytrigg/paper-GeoduckReproDev_pH)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal:
+
+4) **Geoduck OA transgenerational effects** - Shelly et al
+[Working draft](https://docs.google.com/document/d/1aIho7R27-cXpDpuRKlQY_p-3Bi7-HlZMNQcTtH_bigI/edit)
+[Paper repo](https://github.com/shellytrigg/paper-GeoduckTransgen_var.pH)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal:
+
+5) **Temp and Salinity effects on Salmon with sea lice** - Shelly et al
+[Working draft](https://docs.google.com/document/d/1BJiqCxBNu4nk1PmfB3TC9gjyU5WTciRStQPSKUYVnug/edit)
+[Paper repo](https://github.com/shellytrigg/Salmon_sealice)
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
+Journal:
+
+
 
 ---
 # Pub-a-thon 2020
