@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 This page is intended to document all aspects of data management, from the day-to-day, formal NGS and proteomics plans, and general archiving options. Inspiration for this has been provided by Tim Essington and Gordon Holtgrieve who have developed similar documentation.
 
 

@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 
 ## Graduate Research Plan
 Reviewed each Quarter

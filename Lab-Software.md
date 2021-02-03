@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 TOC   
 * [hummingbird](https://github.com/RobertsLab/resources/wiki/Lab-Software#computer-hummingbird)    
 * [roadrunner](https://github.com/RobertsLab/resources/wiki/Lab-Software/#computer-roadrunner)

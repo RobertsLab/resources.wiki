@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 Onboarding to the [Roberts Lab](https://faculty.washington.edu/sr320) at the [University of Washington](https://www.washington.edu/).
 
 Welcome to the [Roberts Lab](http://faculty.washington.edu/sr320/)!

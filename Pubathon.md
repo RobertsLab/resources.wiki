@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 # Pub-a-thon 2021
 
 1) **Geoduck Env Memory Genome Paper** - Hollie et al    

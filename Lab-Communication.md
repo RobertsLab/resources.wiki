@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 The core list is below, but we are always open to trying out new tools (e.g. Slack, Gitter). If you're interested in something new, feel free to start it up, share it with the rest of the lab, and we'll kick the tires!
 
 An overarching philosophy on lab communication is inclusivity and leveraging the common wisdom. Further, the intent is that prior conversations and issues (hopefully resolved) can be found by others (and future you). To that end, email is often considered a last resort. A side benefit is this should reduce email anxiety and overload.

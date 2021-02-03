@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 Last updated: 14 July 2020; in effect until further notice
 See also:
 - https://www.washington.edu/research/announcements/mitigating-impacts-to-research-activities-due-to-covid-19/

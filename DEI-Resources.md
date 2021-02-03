@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 ## Support Resources at UW
 
 - [Title IX office](https://compliance.uw.edu/titleIX) (federal gender equity law)

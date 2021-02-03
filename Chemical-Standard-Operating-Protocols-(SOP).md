@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 ## Roberts Lab SOPs
 
 ### [University of Washington Lab Safety Manual](https://www.ehs.washington.edu/manuals/lsm/index.shtm)

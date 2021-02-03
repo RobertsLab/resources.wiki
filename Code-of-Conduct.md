@@ -1,3 +1,9 @@
+# These pages no longer updated, as of 20210126.
+
+# Please visit [https://robertslab.github.io/resources/](https://robertslab.github.io/resources/) instead.
+
+---
+
 All members of the lab, along with visitors, are expected to agree with the following code of conduct. We expect cooperation from all members to help ensure a safe environment for everybody.
 
 In our lab we:
