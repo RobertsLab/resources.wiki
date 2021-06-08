@@ -36,9 +36,10 @@ Journal:
 Journal:
 
 6) **Oly larvae food and temp** - _Laura_     
+[github repo (public facing)](https://github.com/laurahspencer/Paper-olurida-latent-effects)
 [draft](https://docs.google.com/document/d/1ELHOIK-iJ1UgnKi9aF_SdoqmLVe2UM9bi2G-fOuQ3RA/edit?usp=sharing)     
-![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
-Journal: TBD  
+![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
+Journal: Journal of Experimental Marine Biology and Ecology  
 
 7) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
 [Working Draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
@@ -46,8 +47,10 @@ Journal: TBD
 ![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)    
 
 8) **Oly pCO2 Carryover Gene Expression via QuantSeq** - _Laura_  
-[DRAFT LINK COMING SOON]()  
-![status](https://img.shields.io/badge/pub--a--thon%20status-early%20draft-yellow.svg)  
+[github repo (working)](https://github.com/laurahspencer/O.lurida_QuantSeq-2020)  
+[draft](https://docs.google.com/document/d/1Ccr1R8VcWDKP-ScJo0lCpHHlxpMRm0Thso1cMA577Mo/edit?usp=sharing)  
+![status](https://img.shields.io/badge/pub--a--thon%20status-in%20progress-orange.svg)     
+
 
 9) **Single cell RNA-seq** - _Mac_    
 [Working Draft](https://docs.google.com/document/d/1GCqD_4S4TlIMhTGUpCOzE29-FqbBzPrJ3yyT4V2ONb0/edit)     
