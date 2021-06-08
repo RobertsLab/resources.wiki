@@ -36,10 +36,10 @@ Journal:
 Journal:
 
 6) **Oly larvae food and temp** - _Laura_     
-[github repo (public facing)](https://github.com/laurahspencer/Paper-olurida-latent-effects)
-[draft](https://docs.google.com/document/d/1ELHOIK-iJ1UgnKi9aF_SdoqmLVe2UM9bi2G-fOuQ3RA/edit?usp=sharing)     
+[github repo (public facing)](https://github.com/laurahspencer/Paper-olurida-latent-effects)  
+[draft](https://docs.google.com/document/d/1ELHOIK-iJ1UgnKi9aF_SdoqmLVe2UM9bi2G-fOuQ3RA/edit?usp=sharing)      
 ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)    
-Journal: Journal of Experimental Marine Biology and Ecology  
+Journal: Journal of Experimental Marine Biology and Ecology   
 
 7) **Oly epigenetics by population** - _Laura, Katherine, Steven_     
 [Working Draft](https://docs.google.com/document/d/1HKIAAIzJ2-t86US8GY5PD12z7aNsKZSnt25u8QJOiaY/edit?usp=sharing)     
